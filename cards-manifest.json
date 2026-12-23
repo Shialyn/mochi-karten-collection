@@ -2904,9 +2904,9 @@
     "emoji": "🐑",
     "description": "",
     "image_file": "art_esdeath_v1.webp",
-    "source_file": "karte_art_rare_20261115_174323_seed407259639.webp",
+    "source_file": "esdeath_9224095.png",
     "pack": "anime_anfall",
-    "size_bytes": 608476
+    "size_bytes": 359672
   },
   {
     "id": "extra_esdeath_ultra_rare_v1",
@@ -2928,9 +2928,9 @@
     "emoji": "🐑",
     "description": "Frostige Verführung",
     "image_file": "extra_esdeath_super_rare_v1.webp",
-    "source_file": "Esdeath_super_rare_20261115_174048_seed354588680.webp",
+    "source_file": "esdeath_7400959.png",
     "pack": "anime_anfall",
-    "size_bytes": 615838
+    "size_bytes": 669834
   },
   {
     "id": "extra_esdeath_rare_v1",
@@ -3804,9 +3804,9 @@
     "emoji": "🐑",
     "description": "Kurz vor dem Knall",
     "image_file": "extra_reze_ultra_rare_v1.webp",
-    "source_file": "Reze_ultra_rare_20261222_200227_seed638211852.webp",
+    "source_file": "reze_chainsaw_man_6381312.png",
     "pack": "anime_anfall",
-    "size_bytes": 486340
+    "size_bytes": 453486
   },
   {
     "id": "extra_reze_super_rare_v1",

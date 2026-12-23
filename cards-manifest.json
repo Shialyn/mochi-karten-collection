@@ -3588,9 +3588,9 @@
     "emoji": "🐑",
     "description": "",
     "image_file": "wix_uebel_v1.webp",
-    "source_file": "karte_wix_rare_20261222_203154_seed924322850.webp",
+    "source_file": "ubel_sousou_no_frieren_9785358.png",
     "pack": "anime_anfall",
-    "size_bytes": 778016
+    "size_bytes": 675704
   },
   {
     "id": "art_uebel_v1",
@@ -3600,9 +3600,9 @@
     "emoji": "🐑",
     "description": "",
     "image_file": "art_uebel_v1.webp",
-    "source_file": "karte_art_rare_20261222_203023_seed1084872615.webp",
+    "source_file": "ubel_sousou_no_frieren_7411789.png",
     "pack": "anime_anfall",
-    "size_bytes": 566696
+    "size_bytes": 468922
   },
   {
     "id": "extra_uebel_ultra_rare_v1",
@@ -3648,9 +3648,9 @@
     "emoji": "🐑",
     "description": "Reelseiden",
     "image_file": "extra_uebel_rare_v1.webp",
-    "source_file": "Übel_rare_20261222_202404_seed1065245328.webp",
+    "source_file": "ubel_sousou_no_frieren_7384703.png",
     "pack": "anime_anfall",
-    "size_bytes": 437366
+    "size_bytes": 380584
   },
   {
     "id": "extra_uebel_uncommon_v1",
@@ -3660,9 +3660,9 @@
     "emoji": "🐑",
     "description": "Einfühlung",
     "image_file": "extra_uebel_uncommon_v1.webp",
-    "source_file": "Übel_uncommon_20261222_202234_seed2095386896.webp",
+    "source_file": "ubel_sousou_no_frieren_7343794.png",
     "pack": "anime_anfall",
-    "size_bytes": 647532
+    "size_bytes": 431042
   },
   {
     "id": "extra_uebel_common_v1",
@@ -3684,9 +3684,9 @@
     "emoji": "🐑",
     "description": "",
     "image_file": "wix_lucy_v1.webp",
-    "source_file": "karte_wix_rare_20261222_201927_seed636557981.webp",
+    "source_file": "lucy_cyberpunk_5760123.png",
     "pack": "anime_anfall",
-    "size_bytes": 643526
+    "size_bytes": 1037778
   },
   {
     "id": "art_lucy_v1",
@@ -3696,9 +3696,9 @@
     "emoji": "🐑",
     "description": "",
     "image_file": "art_lucy_v1.webp",
-    "source_file": "karte_art_rare_20261222_201736_seed1718144583.webp",
+    "source_file": "lucy_cyberpunk_9252102.png",
     "pack": "anime_anfall",
-    "size_bytes": 533592
+    "size_bytes": 469336
   },
   {
     "id": "extra_lucy_ultra_rare_v1",
@@ -3708,9 +3708,9 @@
     "emoji": "🐑",
     "description": "Überladung",
     "image_file": "extra_lucy_ultra_rare_v1.webp",
-    "source_file": "Lucy_ultra_rare_20261222_201551_seed232949811.webp",
+    "source_file": "lucy_cyberpunk_6302756.png",
     "pack": "anime_anfall",
-    "size_bytes": 564036
+    "size_bytes": 383396
   },
   {
     "id": "extra_lucy_super_rare_v1",
@@ -3876,9 +3876,9 @@
     "emoji": "🐑",
     "description": "",
     "image_file": "wix_touka_kirishima_v1.webp",
-    "source_file": "karte_wix_rare_20261222_195257_seed1850329327.webp",
+    "source_file": "kirishima_touka_5424922.png",
     "pack": "anime_anfall",
-    "size_bytes": 637014
+    "size_bytes": 473306
   },
   {
     "id": "art_touka_kirishima_v1",
@@ -3936,9 +3936,9 @@
     "emoji": "🐑",
     "description": "Flügel der Nacht",
     "image_file": "extra_touka_kirishima_rare_v1.webp",
-    "source_file": "Touka_Kirishima_rare_20261222_194451_seed1954355303.webp",
+    "source_file": "kirishima_touka_8047457.png",
     "pack": "anime_anfall",
-    "size_bytes": 580258
+    "size_bytes": 899886
   },
   {
     "id": "extra_touka_kirishima_uncommon_v1",
@@ -3948,9 +3948,9 @@
     "emoji": "🐑",
     "description": "Anteiku",
     "image_file": "extra_touka_kirishima_uncommon_v1.webp",
-    "source_file": "Touka_Kirishima_uncommon_20261222_194256_seed1953951906.webp",
+    "source_file": "kirishima_touka_2939058.png",
     "pack": "anime_anfall",
-    "size_bytes": 593476
+    "size_bytes": 410114
   },
   {
     "id": "extra_touka_kirishima_common_v1",

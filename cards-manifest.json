@@ -3636,9 +3636,9 @@
     "emoji": "🐑",
     "description": "Scharfe Kante",
     "image_file": "extra_uebel_super_rare_v2.webp",
-    "source_file": "Übel_super_rare_20261222_202537_seed1595012213.webp",
+    "source_file": "ubel_sousou_no_frieren_7354149.png",
     "pack": "anime_anfall",
-    "size_bytes": 526752
+    "size_bytes": 430884
   },
   {
     "id": "extra_uebel_rare_v1",
@@ -4071,5 +4071,291 @@
     "source_file": "FSThiccPresetTest_art_rare_20261217_135241_seed424242.webp",
     "pack": "anime_anfall",
     "size_bytes": 363112
+  },
+  {
+    "id": "extra_boa_hancock_super_rare_v1",
+    "name": "Boa Hancock",
+    "rarity": "SUPER RARE",
+    "price": 1500,
+    "emoji": "🐑",
+    "description": "Heimliche Schwäche",
+    "image_file": "extra_boa_hancock_super_rare_v1.webp",
+    "source_file": "Boa_Hancock_super_rare_20261224_203811_seed1773373292.webp",
+    "size_bytes": 629242
+  },
+  {
+    "id": "extra_boa_hancock_rare_v1",
+    "name": "Boa Hancock",
+    "rarity": "RARE",
+    "price": 850,
+    "emoji": "🐑",
+    "description": "Unantastbar",
+    "image_file": "extra_boa_hancock_rare_v1.webp",
+    "source_file": "Boa_Hancock_rare_20261224_203625_seed947785342.webp",
+    "size_bytes": 694544
+  },
+  {
+    "id": "extra_boa_hancock_uncommon_v1",
+    "name": "Boa Hancock",
+    "rarity": "UNCOMMON",
+    "price": 450,
+    "emoji": "🐑",
+    "description": "Schlangenkaiserin",
+    "image_file": "extra_boa_hancock_uncommon_v1.webp",
+    "source_file": "Boa_Hancock_uncommon_20261224_203415_seed1104846964.webp",
+    "size_bytes": 572982
+  },
+  {
+    "id": "extra_boa_hancock_common_v1",
+    "name": "Boa Hancock",
+    "rarity": "COMMON",
+    "price": 250,
+    "emoji": "🐑",
+    "description": "Hoheit",
+    "image_file": "extra_boa_hancock_common_v1.webp",
+    "source_file": "Boa_Hancock_common_20261224_203230_seed614832885.webp",
+    "size_bytes": 521254
+  },
+  {
+    "id": "wix_nico_robin_v1",
+    "name": "Nico Robin",
+    "rarity": "WIX RARE",
+    "price": 10000,
+    "emoji": "🐑",
+    "description": "",
+    "image_file": "wix_nico_robin_v1.webp",
+    "source_file": "karte_wix_rare_20261224_203041_seed25317877.webp",
+    "size_bytes": 688528
+  },
+  {
+    "id": "art_nico_robin_v1",
+    "name": "Nico Robin",
+    "rarity": "ART RARE",
+    "price": 10000,
+    "emoji": "🐑",
+    "description": "",
+    "image_file": "art_nico_robin_v1.webp",
+    "source_file": "karte_art_rare_20261224_202850_seed1003528748.webp",
+    "size_bytes": 534758
+  },
+  {
+    "id": "extra_nico_robin_ultra_rare_v1",
+    "name": "Nico Robin",
+    "rarity": "ULTRA RARE",
+    "price": 2500,
+    "emoji": "🐑",
+    "description": "Verbotenes Wissen",
+    "image_file": "extra_nico_robin_ultra_rare_v1.webp",
+    "source_file": "Nico_Robin_ultra_rare_20261224_202652_seed2098496943.webp",
+    "size_bytes": 484658
+  },
+  {
+    "id": "extra_nico_robin_super_rare_v1",
+    "name": "Nico Robin",
+    "rarity": "SUPER RARE",
+    "price": 1500,
+    "emoji": "🐑",
+    "description": "Späte Forschung",
+    "image_file": "extra_nico_robin_super_rare_v1.webp",
+    "source_file": "Nico_Robin_super_rare_20261224_202509_seed526573708.webp",
+    "size_bytes": 514110
+  },
+  {
+    "id": "extra_nico_robin_rare_v1",
+    "name": "Nico Robin",
+    "rarity": "RARE",
+    "price": 850,
+    "emoji": "🐑",
+    "description": "Schwarze Blüte",
+    "image_file": "extra_nico_robin_rare_v1.webp",
+    "source_file": "Nico_Robin_rare_20261224_202326_seed1057447316.webp",
+    "size_bytes": 529384
+  },
+  {
+    "id": "extra_nico_robin_uncommon_v1",
+    "name": "Nico Robin",
+    "rarity": "UNCOMMON",
+    "price": 450,
+    "emoji": "🐑",
+    "description": "Inschrift",
+    "image_file": "extra_nico_robin_uncommon_v1.webp",
+    "source_file": "Nico_Robin_uncommon_20261224_202120_seed1163892534.webp",
+    "size_bytes": 622796
+  },
+  {
+    "id": "extra_nico_robin_common_v1",
+    "name": "Nico Robin",
+    "rarity": "COMMON",
+    "price": 250,
+    "emoji": "🐑",
+    "description": "Vergessene Zeit",
+    "image_file": "extra_nico_robin_common_v1.webp",
+    "source_file": "Nico_Robin_common_20261224_201924_seed1607675547.webp",
+    "size_bytes": 474208
+  },
+  {
+    "id": "extra_tsunade_ultra_rare_v1",
+    "name": "Tsunade",
+    "rarity": "ULTRA RARE",
+    "price": 2500,
+    "emoji": "🐑",
+    "description": "Verlorener Einsatz",
+    "image_file": "extra_tsunade_ultra_rare_v1.webp",
+    "source_file": "Tsunade_ultra_rare_20261224_201459_seed37382487.webp",
+    "size_bytes": 479092
+  },
+  {
+    "id": "extra_tsunade_super_rare_v1",
+    "name": "Tsunade",
+    "rarity": "SUPER RARE",
+    "price": 1500,
+    "emoji": "🐑",
+    "description": "Warmer Rausch",
+    "image_file": "extra_tsunade_super_rare_v1.webp",
+    "source_file": "Tsunade_super_rare_20261224_201332_seed1754833023.webp",
+    "size_bytes": 555566
+  },
+  {
+    "id": "extra_tsunade_rare_v1",
+    "name": "Tsunade",
+    "rarity": "RARE",
+    "price": 850,
+    "emoji": "🐑",
+    "description": "Glückssträhne",
+    "image_file": "extra_tsunade_rare_v1.webp",
+    "source_file": "Tsunade_rare_20261224_201159_seed731688835.webp",
+    "size_bytes": 548370
+  },
+  {
+    "id": "extra_tsunade_uncommon_v1",
+    "name": "Tsunade",
+    "rarity": "UNCOMMON",
+    "price": 450,
+    "emoji": "🐑",
+    "description": "Nächste Runde",
+    "image_file": "extra_tsunade_uncommon_v1.webp",
+    "source_file": "Tsunade_uncommon_20261224_201016_seed2140940951.webp",
+    "size_bytes": 530584
+  },
+  {
+    "id": "extra_tsunade_common_v1",
+    "name": "Tsunade",
+    "rarity": "COMMON",
+    "price": 250,
+    "emoji": "🐑",
+    "description": "Alles auf Rot",
+    "image_file": "extra_tsunade_common_v1.webp",
+    "source_file": "Tsunade_common_20261224_200831_seed549206022.webp",
+    "size_bytes": 452362
+  },
+  {
+    "id": "extra_kaguya_otsutsuki_super_rare_v1",
+    "name": "Kaguya Otsutsuki",
+    "rarity": "SUPER RARE",
+    "price": 1500,
+    "emoji": "🐑",
+    "description": "Himmlische Gabe",
+    "image_file": "extra_kaguya_otsutsuki_super_rare_v1.webp",
+    "source_file": "Kaguya_Otsutsuki_super_rare_20261223_154150_seed252873004.webp",
+    "size_bytes": 603716
+  },
+  {
+    "id": "wix_kaguya_otsutsuki_v1",
+    "name": "Kaguya Otsutsuki",
+    "rarity": "WIX RARE",
+    "price": 10000,
+    "emoji": "🐑",
+    "description": "",
+    "image_file": "wix_kaguya_otsutsuki_v1.webp",
+    "source_file": "karte_wix_rare_20261223_154031_seed443636855.webp",
+    "size_bytes": 648840
+  },
+  {
+    "id": "wix_tsunade_v1",
+    "name": "Tsunade",
+    "rarity": "WIX RARE",
+    "price": 10000,
+    "emoji": "🐑",
+    "description": "",
+    "image_file": "wix_tsunade_v1.webp",
+    "source_file": "karte_wix_rare_20261224_201756_seed661263867.webp",
+    "size_bytes": 609546
+  },
+  {
+    "id": "art_tsunade_v1",
+    "name": "Tsunade",
+    "rarity": "ART RARE",
+    "price": 10000,
+    "emoji": "🐑",
+    "description": "",
+    "image_file": "art_tsunade_v1.webp",
+    "source_file": "karte_art_rare_20261224_201629_seed463460503.webp",
+    "size_bytes": 443558
+  },
+  {
+    "id": "art_kaguya_otsutsuki_v1",
+    "name": "Kaguya Otsutsuki",
+    "rarity": "ART RARE",
+    "price": 10000,
+    "emoji": "🐑",
+    "description": "",
+    "image_file": "art_kaguya_otsutsuki_v1.webp",
+    "source_file": "karte_art_rare_20261223_153911_seed197311396.webp",
+    "size_bytes": 600150
+  },
+  {
+    "id": "extra_kaguya_otsutsuki_ultra_rare_v1",
+    "name": "Kaguya Otsutsuki",
+    "rarity": "ULTRA RARE",
+    "price": 2500,
+    "emoji": "🐑",
+    "description": "Absolute Unterwerfung",
+    "image_file": "extra_kaguya_otsutsuki_ultra_rare_v1.webp",
+    "source_file": "Kaguya_Otsutsuki_ultra_rare_20261223_153749_seed1588000032.webp",
+    "size_bytes": 564966
+  },
+  {
+    "id": "extra_kaguya_otsutsuki_super_rare_v2",
+    "name": "Kaguya Otsutsuki",
+    "rarity": "SUPER RARE",
+    "price": 1500,
+    "emoji": "🐑",
+    "description": "Brav sein",
+    "image_file": "extra_kaguya_otsutsuki_super_rare_v2.webp",
+    "source_file": "Kaguya_Otsutsuki_super_rare_20261223_153632_seed2138021860.webp",
+    "size_bytes": 587104
+  },
+  {
+    "id": "extra_kaguya_otsutsuki_rare_v1",
+    "name": "Kaguya Otsutsuki",
+    "rarity": "RARE",
+    "price": 850,
+    "emoji": "🐑",
+    "description": "Mutter allen Chakras",
+    "image_file": "extra_kaguya_otsutsuki_rare_v1.webp",
+    "source_file": "Kaguya_Otsutsuki_rare_20261223_153511_seed1624589285.webp",
+    "size_bytes": 663802
+  },
+  {
+    "id": "extra_kaguya_otsutsuki_uncommon_v1",
+    "name": "Kaguya Otsutsuki",
+    "rarity": "UNCOMMON",
+    "price": 450,
+    "emoji": "🐑",
+    "description": "Knie nieder",
+    "image_file": "extra_kaguya_otsutsuki_uncommon_v1.webp",
+    "source_file": "Kaguya_Otsutsuki_uncommon_20261223_153350_seed1274252431.webp",
+    "size_bytes": 610872
+  },
+  {
+    "id": "extra_kaguya_otsutsuki_common_v1",
+    "name": "Kaguya Otsutsuki",
+    "rarity": "COMMON",
+    "price": 250,
+    "emoji": "🐑",
+    "description": "Göttlicher Blick",
+    "image_file": "extra_kaguya_otsutsuki_common_v1.webp",
+    "source_file": "Kaguya_Otsutsuki_common_20261223_153232_seed1082352440.webp",
+    "size_bytes": 660730
   }
 ]

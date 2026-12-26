@@ -5864,9 +5864,12 @@
     "emoji": "🐑",
     "description": "",
     "image_file": "wix_akame_v1.webp",
-    "source_file": "karte_wix_rare_20261225_194224_seed1889478540.webp",
+    "source_file": "akame_akame_ga_kill_4777106.png",
     "pack": "anime_anfall",
-    "size_bytes": 763502
+    "size_bytes": 621898,
+    "prev_source_files": [
+      "karte_wix_rare_20261225_194224_seed1889478540.webp"
+    ]
   },
   {
     "id": "art_akame_v1",
@@ -5876,9 +5879,12 @@
     "emoji": "🐑",
     "description": "",
     "image_file": "art_akame_v1.webp",
-    "source_file": "karte_art_rare_20261225_194018_seed861025360.webp",
+    "source_file": "akame_akame_ga_kill_12289533.png",
     "pack": "anime_anfall",
-    "size_bytes": 729588
+    "size_bytes": 657642,
+    "prev_source_files": [
+      "karte_art_rare_20261225_194018_seed861025360.webp"
+    ]
   },
   {
     "id": "extra_akame_ultra_rare_v1",
@@ -5888,9 +5894,12 @@
     "emoji": "🐑",
     "description": "Scharfe Klinge",
     "image_file": "extra_akame_ultra_rare_v1.webp",
-    "source_file": "Akame_ultra_rare_20261225_193827_seed306941205.webp",
+    "source_file": "akame_akame_ga_kill_1867687.png",
     "pack": "anime_anfall",
-    "size_bytes": 681014
+    "size_bytes": 412672,
+    "prev_source_files": [
+      "Akame_ultra_rare_20261225_193827_seed306941205.webp"
+    ]
   },
   {
     "id": "extra_akame_super_rare_v1",
@@ -5900,9 +5909,12 @@
     "emoji": "🐑",
     "description": "Nach dem Auftrag",
     "image_file": "extra_akame_super_rare_v1.webp",
-    "source_file": "Akame_super_rare_20261225_193634_seed481104706.webp",
+    "source_file": "akame_akame_ga_kill_4777104.png",
     "pack": "anime_anfall",
-    "size_bytes": 751936
+    "size_bytes": 502494,
+    "prev_source_files": [
+      "Akame_super_rare_20261225_193634_seed481104706.webp"
+    ]
   },
   {
     "id": "extra_akame_rare_v1",
@@ -5912,9 +5924,12 @@
     "emoji": "🐑",
     "description": "Eliminieren",
     "image_file": "extra_akame_rare_v1.webp",
-    "source_file": "Akame_rare_20261225_193458_seed1514026906.webp",
+    "source_file": "akame_akame_ga_kill_5465155.png",
     "pack": "anime_anfall",
-    "size_bytes": 727848
+    "size_bytes": 474848,
+    "prev_source_files": [
+      "Akame_rare_20261225_193458_seed1514026906.webp"
+    ]
   },
   {
     "id": "extra_akame_uncommon_v1",
@@ -5924,9 +5939,12 @@
     "emoji": "🐑",
     "description": "Lautloser Schnitt",
     "image_file": "extra_akame_uncommon_v1.webp",
-    "source_file": "Akame_uncommon_20261225_193322_seed965145405.webp",
+    "source_file": "akame_akame_ga_kill_12703601.png",
     "pack": "anime_anfall",
-    "size_bytes": 826702
+    "size_bytes": 491326,
+    "prev_source_files": [
+      "Akame_uncommon_20261225_193322_seed965145405.webp"
+    ]
   },
   {
     "id": "extra_akame_common_v1",
@@ -5936,9 +5954,12 @@
     "emoji": "🐑",
     "description": "Nachtwache",
     "image_file": "extra_akame_common_v1.webp",
-    "source_file": "Akame_common_20261225_193140_seed751432089.webp",
+    "source_file": "akame_akame_ga_kill_9035494.png",
     "pack": "anime_anfall",
-    "size_bytes": 687080
+    "size_bytes": 350960,
+    "prev_source_files": [
+      "Akame_common_20261225_193140_seed751432089.webp"
+    ]
   },
   {
     "id": "wix_yumeko_jabami_v1",

@@ -4253,18 +4253,18 @@
   },
   {
     "id": "extra_kaguya_otsutsuki_super_rare_v1",
-    "name": "Kaguya Otsutsuki",
+    "name": "Kakuya Autschki",
     "rarity": "SUPER RARE",
     "price": 1500,
     "emoji": "🐑",
     "description": "Himmlische Gabe",
     "image_file": "extra_kaguya_otsutsuki_super_rare_v1.webp",
     "source_file": "Kaguya_Otsutsuki_super_rare_20261223_154150_seed252873004.webp",
-    "size_bytes": 603716
+    "size_bytes": 603184
   },
   {
     "id": "wix_kaguya_otsutsuki_v1",
-    "name": "Kaguya Otsutsuki",
+    "name": "Kakuya Autschki",
     "rarity": "WIX RARE",
     "price": 10000,
     "emoji": "🐑",
@@ -4297,7 +4297,7 @@
   },
   {
     "id": "art_kaguya_otsutsuki_v1",
-    "name": "Kaguya Otsutsuki",
+    "name": "Kakuya Autschki",
     "rarity": "ART RARE",
     "price": 10000,
     "emoji": "🐑",
@@ -4308,18 +4308,18 @@
   },
   {
     "id": "extra_kaguya_otsutsuki_ultra_rare_v1",
-    "name": "Kaguya Otsutsuki",
+    "name": "Kakuya Autschki",
     "rarity": "ULTRA RARE",
     "price": 2500,
     "emoji": "🐑",
     "description": "Absolute Unterwerfung",
     "image_file": "extra_kaguya_otsutsuki_ultra_rare_v1.webp",
     "source_file": "Kaguya_Otsutsuki_ultra_rare_20261223_153749_seed1588000032.webp",
-    "size_bytes": 564966
+    "size_bytes": 564132
   },
   {
     "id": "extra_kaguya_otsutsuki_super_rare_v2",
-    "name": "Kaguya Otsutsuki",
+    "name": "Kakuya Autschki",
     "rarity": "SUPER RARE",
     "price": 1500,
     "emoji": "🐑",
@@ -4330,29 +4330,29 @@
   },
   {
     "id": "extra_kaguya_otsutsuki_rare_v1",
-    "name": "Kaguya Otsutsuki",
+    "name": "Kakuya Autschki",
     "rarity": "RARE",
     "price": 850,
     "emoji": "🐑",
     "description": "Mutter allen Chakras",
     "image_file": "extra_kaguya_otsutsuki_rare_v1.webp",
     "source_file": "Kaguya_Otsutsuki_rare_20261223_153511_seed1624589285.webp",
-    "size_bytes": 663802
+    "size_bytes": 663008
   },
   {
     "id": "extra_kaguya_otsutsuki_uncommon_v1",
-    "name": "Kaguya Otsutsuki",
+    "name": "Kakuya Autschki",
     "rarity": "UNCOMMON",
     "price": 450,
     "emoji": "🐑",
     "description": "Knie nieder",
     "image_file": "extra_kaguya_otsutsuki_uncommon_v1.webp",
     "source_file": "Kaguya_Otsutsuki_uncommon_20261223_153350_seed1274252431.webp",
-    "size_bytes": 610872
+    "size_bytes": 609918
   },
   {
     "id": "extra_kaguya_otsutsuki_common_v1",
-    "name": "Kaguya Otsutsuki",
+    "name": "Kakuya Autschki",
     "rarity": "COMMON",
     "price": 250,
     "emoji": "🐑",
@@ -4789,9 +4789,12 @@
     "emoji": "🐑",
     "description": "",
     "image_file": "wix_mitsuri_kanroji_v1.webp",
-    "source_file": "karte_wix_rare_20261224_215759_seed719965518.webp",
+    "source_file": "kanroji_mitsuri_6272217.png",
     "pack": "anime_anfall",
-    "size_bytes": 629794
+    "size_bytes": 498538,
+    "prev_source_files": [
+      "karte_wix_rare_20261224_215759_seed719965518.webp"
+    ]
   },
   {
     "id": "art_mitsuri_kanroji_v1",
@@ -4801,9 +4804,12 @@
     "emoji": "🐑",
     "description": "",
     "image_file": "art_mitsuri_kanroji_v1.webp",
-    "source_file": "karte_art_rare_20261224_215625_seed971916131.webp",
+    "source_file": "kanroji_mitsuri_4720954.png",
     "pack": "anime_anfall",
-    "size_bytes": 459164
+    "size_bytes": 388162,
+    "prev_source_files": [
+      "karte_art_rare_20261224_215625_seed971916131.webp"
+    ]
   },
   {
     "id": "extra_mitsuri_kanroji_ultra_rare_v1",
@@ -4813,9 +4819,12 @@
     "emoji": "🐑",
     "description": "Heiße Quelle",
     "image_file": "extra_mitsuri_kanroji_ultra_rare_v1.webp",
-    "source_file": "Mitsuri_Kanroji_ultra_rare_20261224_215455_seed865444527.webp",
+    "source_file": "kanroji_mitsuri_6170299.png",
     "pack": "anime_anfall",
-    "size_bytes": 681346
+    "size_bytes": 523516,
+    "prev_source_files": [
+      "Mitsuri_Kanroji_ultra_rare_20261224_215455_seed865444527.webp"
+    ]
   },
   {
     "id": "extra_mitsuri_kanroji_super_rare_v1",
@@ -4825,9 +4834,12 @@
     "emoji": "🐑",
     "description": "Herzklopfen",
     "image_file": "extra_mitsuri_kanroji_super_rare_v1.webp",
-    "source_file": "Mitsuri_Kanroji_super_rare_20261224_215334_seed250411204.webp",
+    "source_file": "kanroji_mitsuri_7587307.png",
     "pack": "anime_anfall",
-    "size_bytes": 547148
+    "size_bytes": 472304,
+    "prev_source_files": [
+      "Mitsuri_Kanroji_super_rare_20261224_215334_seed250411204.webp"
+    ]
   },
   {
     "id": "extra_mitsuri_kanroji_rare_v1",
@@ -4837,9 +4849,12 @@
     "emoji": "🐑",
     "description": "Kirschblüten-Tanz",
     "image_file": "extra_mitsuri_kanroji_rare_v1.webp",
-    "source_file": "Mitsuri_Kanroji_rare_20261224_215201_seed502732864.webp",
+    "source_file": "kanroji_mitsuri_9033185.png",
     "pack": "anime_anfall",
-    "size_bytes": 945304
+    "size_bytes": 773334,
+    "prev_source_files": [
+      "Mitsuri_Kanroji_rare_20261224_215201_seed502732864.webp"
+    ]
   },
   {
     "id": "extra_mitsuri_kanroji_uncommon_v1",
@@ -4849,9 +4864,12 @@
     "emoji": "🐑",
     "description": "Sonnenplatz",
     "image_file": "extra_mitsuri_kanroji_uncommon_v1.webp",
-    "source_file": "Mitsuri_Kanroji_uncommon_20261224_215016_seed863217459.webp",
+    "source_file": "kanroji_mitsuri_5219581.png",
     "pack": "anime_anfall",
-    "size_bytes": 653256
+    "size_bytes": 832756,
+    "prev_source_files": [
+      "Mitsuri_Kanroji_uncommon_20261224_215016_seed863217459.webp"
+    ]
   },
   {
     "id": "extra_mitsuri_kanroji_common_v1",

@@ -5734,9 +5734,13 @@
     "emoji": "🐑",
     "description": "Überstundensatz",
     "image_file": "extra_mei_mei_ultra_rare_v1.webp",
-    "source_file": "Mei_Mei_ultra_rare_20261225_203806_seed2036046248.webp",
+    "source_file": "mei_mei_jujutsu_kaisen_7403974.png",
     "pack": "anime_anfall",
-    "size_bytes": 442392
+    "size_bytes": 765316,
+    "prev_source_files": [
+      "Mei_Mei_ultra_rare_20261225_203806_seed2036046248.webp",
+      "mei_mei_jujutsu_kaisen_6682063.png"
+    ]
   },
   {
     "id": "extra_mei_mei_super_rare_v1",

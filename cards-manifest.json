@@ -6531,8 +6531,11 @@
     "emoji": "🐑",
     "description": "Große Bühne",
     "image_file": "art_jessie_v1.webp",
-    "source_file": "Jessie_art_rare_20261226_140453_seed332366368.webp",
-    "size_bytes": 320546
+    "source_file": "jessie_pokemon_8509254.png",
+    "size_bytes": 593374,
+    "prev_source_files": [
+      "Jessie_art_rare_20261226_140453_seed332366368.webp"
+    ]
   },
   {
     "id": "extra_jessie_ultra_rare_v1",

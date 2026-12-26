@@ -1846,7 +1846,7 @@
     "description": "",
     "image_file": "wix_bananen_mochi_v1.webp",
     "source_file": "karte_wix_rare_20261025_123343_seed2109526441.webp",
-    "size_bytes": 717936
+    "size_bytes": 518220
   },
   {
     "id": "art_bananen_mochi_v1",
@@ -1923,7 +1923,7 @@
     "description": "",
     "image_file": "wix_woll_wolke_v1.webp",
     "source_file": "karte_wix_rare_20261025_100047_seed1519122203.webp",
-    "size_bytes": 591916
+    "size_bytes": 387112
   },
   {
     "id": "art_woll_wolke_v1",
@@ -1956,7 +1956,7 @@
     "description": "",
     "image_file": "wix_strawberry_mochi_v1.webp",
     "source_file": "karte_wix_rare_20261025_172206_seed904305812.webp",
-    "size_bytes": 617972
+    "size_bytes": 409334
   },
   {
     "id": "art_strawberry_mochi_v1",
@@ -2033,7 +2033,7 @@
     "description": "",
     "image_file": "wix_yuzu_v1.webp",
     "source_file": "karte_wix_rare_20261025_171337_seed1575686782.webp",
-    "size_bytes": 875538
+    "size_bytes": 697730
   },
   {
     "id": "art_yuzu_v1",
@@ -2110,7 +2110,7 @@
     "description": "",
     "image_file": "wix_vanilla_mochi_v1.webp",
     "source_file": "karte_wix_rare_20261025_170501_seed578612439.webp",
-    "size_bytes": 662002
+    "size_bytes": 457900
   },
   {
     "id": "art_vanilla_mochi_v1",
@@ -2187,7 +2187,7 @@
     "description": "",
     "image_file": "wix_vanilla_mochi_v2.webp",
     "source_file": "karte_wix_rare_20261025_165557_seed573132649.webp",
-    "size_bytes": 678886
+    "size_bytes": 480504
   },
   {
     "id": "art_vanilla_mochi_v2",
@@ -2209,7 +2209,7 @@
     "description": "",
     "image_file": "wix_tinten_mochi_v1.webp",
     "source_file": "karte_wix_rare_20261025_164027_seed1277131390.webp",
-    "size_bytes": 663432
+    "size_bytes": 460514
   },
   {
     "id": "art_tinten_mochi_v1",
@@ -2286,7 +2286,7 @@
     "description": "",
     "image_file": "wix_neko_mochi_v1.webp",
     "source_file": "karte_wix_rare_20261025_144954_seed11057154.webp",
-    "size_bytes": 622136
+    "size_bytes": 416518
   },
   {
     "id": "art_neko_mochi_v1",
@@ -2363,7 +2363,7 @@
     "description": "",
     "image_file": "wix_neko_mochi_v2.webp",
     "source_file": "karte_wix_rare_20261025_144057_seed2043656392.webp",
-    "size_bytes": 663286
+    "size_bytes": 473394
   },
   {
     "id": "art_neko_mochi_v2",
@@ -2440,7 +2440,7 @@
     "description": "",
     "image_file": "wix_aurora_mochi_v1.webp",
     "source_file": "karte_wix_rare_20261025_142714_seed1389581619.webp",
-    "size_bytes": 708428
+    "size_bytes": 517674
   },
   {
     "id": "art_aurora_mochi_v1",
@@ -2517,7 +2517,7 @@
     "description": "",
     "image_file": "wix_aurora_mochi_v2.webp",
     "source_file": "karte_wix_rare_20261025_141606_seed769177503.webp",
-    "size_bytes": 671636
+    "size_bytes": 446936
   },
   {
     "id": "art_aurora_mochi_v2",
@@ -2606,7 +2606,7 @@
     "image_file": "wix_lucy_heartfilia_v1.webp",
     "source_file": "karte_wix_rare_20261115_181847_seed644530146.webp",
     "pack": "anime_anfall",
-    "size_bytes": 658562
+    "size_bytes": 462110
   },
   {
     "id": "art_lucy_heartfilia_v1",
@@ -2678,7 +2678,7 @@
     "image_file": "wix_fern_v1.webp",
     "source_file": "karte_wix_rare_20261115_180920_seed1824503090.webp",
     "pack": "anime_anfall",
-    "size_bytes": 711688
+    "size_bytes": 519710
   },
   {
     "id": "art_fern_v1",
@@ -2750,7 +2750,7 @@
     "image_file": "wix_nami_v1.webp",
     "source_file": "karte_wix_rare_20261115_180039_seed962466495.webp",
     "pack": "anime_anfall",
-    "size_bytes": 661210
+    "size_bytes": 480216
   },
   {
     "id": "art_nami_v1",
@@ -2822,7 +2822,7 @@
     "image_file": "wix_rem_v1.webp",
     "source_file": "karte_wix_rare_20261115_175232_seed375874479.webp",
     "pack": "anime_anfall",
-    "size_bytes": 657150
+    "size_bytes": 452784
   },
   {
     "id": "art_rem_v1",
@@ -2894,7 +2894,7 @@
     "image_file": "wix_esdeath_v1.webp",
     "source_file": "karte_wix_rare_20261115_174437_seed1190294225.webp",
     "pack": "anime_anfall",
-    "size_bytes": 696138
+    "size_bytes": 483858
   },
   {
     "id": "art_esdeath_v1",
@@ -2966,7 +2966,7 @@
     "image_file": "wix_mikasa_ackerman_v1.webp",
     "source_file": "karte_wix_rare_20261115_173646_seed1882098627.webp",
     "pack": "anime_anfall",
-    "size_bytes": 790800
+    "size_bytes": 595384
   },
   {
     "id": "art_mikasa_ackerman_v1",
@@ -3038,7 +3038,7 @@
     "image_file": "wix_frieren_v1.webp",
     "source_file": "karte_wix_rare_20261115_172851_seed943331956.webp",
     "pack": "anime_anfall",
-    "size_bytes": 762000
+    "size_bytes": 589924
   },
   {
     "id": "art_frieren_v1",
@@ -3110,7 +3110,7 @@
     "image_file": "wix_marin_kitagawa_v1.webp",
     "source_file": "karte_wix_rare_20261115_172040_seed88204463.webp",
     "pack": "anime_anfall",
-    "size_bytes": 650276
+    "size_bytes": 450052
   },
   {
     "id": "art_marin_kitagawa_v1",
@@ -3182,7 +3182,7 @@
     "image_file": "wix_yor_forger_v1.webp",
     "source_file": "karte_wix_rare_20261115_171218_seed1633842350.webp",
     "pack": "anime_anfall",
-    "size_bytes": 662636
+    "size_bytes": 468298
   },
   {
     "id": "art_yor_forger_v1",
@@ -3254,7 +3254,7 @@
     "image_file": "wix_makima_v1.webp",
     "source_file": "karte_wix_rare_20261115_170355_seed1714059367.webp",
     "pack": "anime_anfall",
-    "size_bytes": 624458
+    "size_bytes": 426948
   },
   {
     "id": "art_makima_v1",
@@ -3326,7 +3326,7 @@
     "image_file": "wix_rangiku_matsumoto_v1.webp",
     "source_file": "karte_wix_rare_20261115_165528_seed966303707.webp",
     "pack": "anime_anfall",
-    "size_bytes": 716630
+    "size_bytes": 537644
   },
   {
     "id": "art_rangiku_matsumoto_v1",
@@ -3398,7 +3398,7 @@
     "image_file": "wix_yoruichi_shihouin_v1.webp",
     "source_file": "karte_wix_rare_20261115_164715_seed687314670.webp",
     "pack": "anime_anfall",
-    "size_bytes": 797216
+    "size_bytes": 605940
   },
   {
     "id": "art_yoruichi_shihouin_v1",
@@ -3470,7 +3470,7 @@
     "image_file": "wix_taiga_aisaka_v1.webp",
     "source_file": "karte_wix_rare_20261108_184414_seed1070757452.webp",
     "pack": "anime_anfall",
-    "size_bytes": 782224
+    "size_bytes": 609324
   },
   {
     "id": "art_taiga_aisaka_v1",
@@ -3593,7 +3593,7 @@
     "image_file": "wix_uebel_v1.webp",
     "source_file": "ubel_sousou_no_frieren_9785358.png",
     "pack": "anime_anfall",
-    "size_bytes": 675704
+    "size_bytes": 475692
   },
   {
     "id": "art_uebel_v1",
@@ -3689,7 +3689,7 @@
     "image_file": "wix_lucy_v1.webp",
     "source_file": "lucy_cyberpunk_5760123.png",
     "pack": "anime_anfall",
-    "size_bytes": 1037778
+    "size_bytes": 889478
   },
   {
     "id": "art_lucy_v1",
@@ -3785,7 +3785,7 @@
     "image_file": "wix_reze_v1.webp",
     "source_file": "karte_wix_rare_20261222_200542_seed1929852584.webp",
     "pack": "anime_anfall",
-    "size_bytes": 607638
+    "size_bytes": 416560
   },
   {
     "id": "art_reze_v1",
@@ -3881,7 +3881,7 @@
     "image_file": "wix_touka_kirishima_v1.webp",
     "source_file": "kirishima_touka_5424922.png",
     "pack": "anime_anfall",
-    "size_bytes": 473306
+    "size_bytes": 263320
   },
   {
     "id": "art_touka_kirishima_v1",
@@ -3977,7 +3977,7 @@
     "image_file": "wix_yamada_v1.webp",
     "source_file": "yamada_super_no_ura_de_yani_suu_futari_9203882.png",
     "pack": "anime_anfall",
-    "size_bytes": 593748
+    "size_bytes": 382864
   },
   {
     "id": "art_yamada_v1",
@@ -4128,7 +4128,7 @@
     "description": "",
     "image_file": "wix_nico_robin_v1.webp",
     "source_file": "karte_wix_rare_20261224_203041_seed25317877.webp",
-    "size_bytes": 688528
+    "size_bytes": 490170
   },
   {
     "id": "art_nico_robin_v1",
@@ -4271,7 +4271,7 @@
     "description": "",
     "image_file": "wix_kaguya_otsutsuki_v1.webp",
     "source_file": "karte_wix_rare_20261223_154031_seed443636855.webp",
-    "size_bytes": 648840
+    "size_bytes": 462908
   },
   {
     "id": "wix_tsunade_v1",
@@ -4282,7 +4282,7 @@
     "description": "",
     "image_file": "wix_tsunade_v1.webp",
     "source_file": "karte_wix_rare_20261224_201756_seed661263867.webp",
-    "size_bytes": 609546
+    "size_bytes": 392930
   },
   {
     "id": "art_tsunade_v1",
@@ -4371,7 +4371,7 @@
     "image_file": "wix_saber_v1.webp",
     "source_file": "karte_wix_rare_20261224_225211_seed277227321.webp",
     "pack": "anime_anfall",
-    "size_bytes": 549576
+    "size_bytes": 346768
   },
   {
     "id": "art_saber_v1",
@@ -4455,7 +4455,7 @@
     "image_file": "wix_rias_gremory_v1.webp",
     "source_file": "karte_wix_rare_20261224_224140_seed1906817447.webp",
     "pack": "anime_anfall",
-    "size_bytes": 624532
+    "size_bytes": 421878
   },
   {
     "id": "art_rias_gremory_v1",
@@ -4539,7 +4539,7 @@
     "image_file": "wix_revy_v1.webp",
     "source_file": "karte_wix_rare_20261224_223101_seed1042071166.webp",
     "pack": "anime_anfall",
-    "size_bytes": 487780
+    "size_bytes": 292444
   },
   {
     "id": "art_revy_v1",
@@ -4623,7 +4623,7 @@
     "image_file": "wix_mai_sakurajima_v1.webp",
     "source_file": "karte_wix_rare_20261224_222008_seed1985690197.webp",
     "pack": "anime_anfall",
-    "size_bytes": 491464
+    "size_bytes": 304976
   },
   {
     "id": "art_mai_sakurajima_v1",
@@ -4707,7 +4707,7 @@
     "image_file": "wix_albedo_v1.webp",
     "source_file": "karte_wix_rare_20261224_220945_seed304656464.webp",
     "pack": "anime_anfall",
-    "size_bytes": 573926
+    "size_bytes": 368914
   },
   {
     "id": "art_albedo_v1",
@@ -4791,7 +4791,7 @@
     "image_file": "wix_mitsuri_kanroji_v1.webp",
     "source_file": "kanroji_mitsuri_6272217.png",
     "pack": "anime_anfall",
-    "size_bytes": 498538,
+    "size_bytes": 296152,
     "prev_source_files": [
       "karte_wix_rare_20261224_215759_seed719965518.webp"
     ]
@@ -4893,7 +4893,7 @@
     "image_file": "wix_mirko_v1.webp",
     "source_file": "karte_wix_rare_20261224_214716_seed790123017.webp",
     "pack": "anime_anfall",
-    "size_bytes": 566218
+    "size_bytes": 395766
   },
   {
     "id": "art_mirko_v1",
@@ -4977,7 +4977,7 @@
     "image_file": "wix_megumin_v1.webp",
     "source_file": "Megumin_wix_rare_20261225_220444_seed62186344.webp",
     "pack": "anime_anfall",
-    "size_bytes": 589976
+    "size_bytes": 394806
   },
   {
     "id": "art_megumin_v1",
@@ -5061,7 +5061,7 @@
     "image_file": "wix_megumin_v2.webp",
     "source_file": "Megumin_wix_rare_20261225_215521_seed137272627.webp",
     "pack": "anime_anfall",
-    "size_bytes": 646338
+    "size_bytes": 435430
   },
   {
     "id": "art_megumin_v2",
@@ -5145,7 +5145,7 @@
     "image_file": "wix_dear_santa_v1.webp",
     "source_file": "Dear_Santa_wix_rare_20261225_214547_seed1093109275.webp",
     "pack": "anime_anfall",
-    "size_bytes": 725936
+    "size_bytes": 546058
   },
   {
     "id": "art_dear_santa_v1",
@@ -5229,7 +5229,7 @@
     "image_file": "wix_rebecca_v1.webp",
     "source_file": "Rebecca_wix_rare_20261225_213553_seed818229064.webp",
     "pack": "anime_anfall",
-    "size_bytes": 715120
+    "size_bytes": 504654
   },
   {
     "id": "art_rebecca_v1",
@@ -5313,7 +5313,7 @@
     "image_file": "wix_pochita_v1.webp",
     "source_file": "Pochita_wix_rare_20261225_212551_seed140577273.webp",
     "pack": "anime_anfall",
-    "size_bytes": 801890
+    "size_bytes": 654796
   },
   {
     "id": "art_pochita_v1",
@@ -5397,7 +5397,7 @@
     "image_file": "wix_kuroka_v1.webp",
     "source_file": "Kuroka_wix_rare_20261225_211408_seed693279903.webp",
     "pack": "anime_anfall",
-    "size_bytes": 733008
+    "size_bytes": 535620
   },
   {
     "id": "art_kuroka_v1",
@@ -5481,7 +5481,7 @@
     "image_file": "wix_konan_v1.webp",
     "source_file": "Konan_wix_rare_20261225_210357_seed1079470912.webp",
     "pack": "anime_anfall",
-    "size_bytes": 732404
+    "size_bytes": 537108
   },
   {
     "id": "art_konan_v1",
@@ -5565,7 +5565,7 @@
     "image_file": "wix_hinata_hyuga_v1.webp",
     "source_file": "Hinata_Hyuga_wix_rare_20261225_204831_seed1447441919.webp",
     "pack": "anime_anfall",
-    "size_bytes": 587452
+    "size_bytes": 379548
   },
   {
     "id": "art_hinata_hyuga_v1",
@@ -5649,7 +5649,7 @@
     "image_file": "wix_power_v1.webp",
     "source_file": "Power_wix_rare_20261225_204345_seed1768623618.webp",
     "pack": "anime_anfall",
-    "size_bytes": 633234
+    "size_bytes": 436930
   },
   {
     "id": "art_power_v1",
@@ -5733,7 +5733,7 @@
     "image_file": "wix_mei_mei_v1.webp",
     "source_file": "mei_mei_jujutsu_kaisen_6998971.png",
     "pack": "anime_anfall",
-    "size_bytes": 484338,
+    "size_bytes": 271164,
     "prev_source_files": [
       "Mei_Mei_wix_rare_20261225_203921_seed949064339.webp"
     ]
@@ -5884,7 +5884,7 @@
     "image_file": "wix_akame_v1.webp",
     "source_file": "akame_akame_ga_kill_4777106.png",
     "pack": "anime_anfall",
-    "size_bytes": 621898,
+    "size_bytes": 431502,
     "prev_source_files": [
       "karte_wix_rare_20261225_194224_seed1889478540.webp"
     ]
@@ -5989,7 +5989,7 @@
     "image_file": "wix_yumeko_jabami_v1.webp",
     "source_file": "karte_wix_rare_20261225_192943_seed1632886550.webp",
     "pack": "anime_anfall",
-    "size_bytes": 778772
+    "size_bytes": 612438
   },
   {
     "id": "art_yumeko_jabami_v1",
@@ -6073,7 +6073,7 @@
     "image_file": "wix_faye_valentine_v1.webp",
     "source_file": "karte_wix_rare_20261225_191445_seed1650491592.webp",
     "pack": "anime_anfall",
-    "size_bytes": 842816
+    "size_bytes": 677352
   },
   {
     "id": "art_faye_valentine_v1",
@@ -6157,7 +6157,7 @@
     "image_file": "wix_sakura_haruno_v1.webp",
     "source_file": "Sakura_Haruno_wix_rare_20261225_190049_seed288131115.webp",
     "pack": "anime_anfall",
-    "size_bytes": 801528
+    "size_bytes": 633514
   },
   {
     "id": "art_sakura_haruno_v1",
@@ -6252,7 +6252,7 @@
     "description": "Kristallrein",
     "image_file": "wix_emilia_v1.webp",
     "source_file": "Emilia_wix_rare_20261226_153736_seed337828966.webp",
-    "size_bytes": 657442
+    "size_bytes": 445794
   },
   {
     "id": "art_emilia_v1",
@@ -6329,7 +6329,7 @@
     "description": "Süßes Geheimnis",
     "image_file": "wix_shampoo_v1.webp",
     "source_file": "Shampoo_wix_rare_20261226_151441_seed755196480.webp",
-    "size_bytes": 605120
+    "size_bytes": 390574
   },
   {
     "id": "art_shampoo_v1",
@@ -6406,7 +6406,7 @@
     "description": "Verfluchte Quelle",
     "image_file": "wix_ranma_v1.webp",
     "source_file": "Ranma_wix_rare_20261226_144835_seed527868323.webp",
-    "size_bytes": 700744
+    "size_bytes": 516672
   },
   {
     "id": "art_ranma_v1",
@@ -6483,7 +6483,7 @@
     "description": "Mein Darling",
     "image_file": "wix_zero_two_v1.webp",
     "source_file": "Zero_Two_wix_rare_20261226_142554_seed1411622280.webp",
-    "size_bytes": 508748
+    "size_bytes": 321830
   },
   {
     "id": "art_zero_two_v1",
@@ -6560,7 +6560,7 @@
     "description": "Über den Wolken",
     "image_file": "wix_jessie_v1.webp",
     "source_file": "Jessie_wix_rare_20261226_140755_seed636304649.webp",
-    "size_bytes": 717080
+    "size_bytes": 520770
   },
   {
     "id": "art_jessie_v1",
@@ -6640,7 +6640,7 @@
     "description": "Keine Widerrede",
     "image_file": "wix_delia_ketchum_v1.webp",
     "source_file": "Delia_Ketchum_wix_rare_20261226_134812_seed769391662.webp",
-    "size_bytes": 611774
+    "size_bytes": 387900
   },
   {
     "id": "art_delia_ketchum_v1",
@@ -6717,7 +6717,7 @@
     "description": "Unverhüllt",
     "image_file": "wix_ryuko_matoi_v1.webp",
     "source_file": "Ryuko_Matoi_wix_rare_20261226_132547_seed1794876586.webp",
-    "size_bytes": 549778
+    "size_bytes": 332140
   },
   {
     "id": "art_ryuko_matoi_v1",
@@ -6827,7 +6827,7 @@
     "description": "Naschkatze",
     "image_file": "wix_koneko_toujou_v1.webp",
     "source_file": "Koneko_Toujou_wix_rare_20261226_115515_seed1091096072.webp",
-    "size_bytes": 591378
+    "size_bytes": 374386
   },
   {
     "id": "art_koneko_toujou_v1",
@@ -6904,7 +6904,7 @@
     "description": "Keine Widerrede",
     "image_file": "wix_delia_ketchum_v2.webp",
     "source_file": "Delia_Ketchum_wix_rare_20261226_115026_seed936073373.webp",
-    "size_bytes": 594374
+    "size_bytes": 382096
   },
   {
     "id": "art_delia_ketchum_v2",
@@ -6981,7 +6981,7 @@
     "description": "Mitternacht",
     "image_file": "wix_nazuna_nanakusa_v1.webp",
     "source_file": "Nazuna_Nanakusa_wix_rare_20261226_114535_seed653643435.webp",
-    "size_bytes": 666214
+    "size_bytes": 462462
   },
   {
     "id": "art_nazuna_nanakusa_v1",
@@ -7048,5 +7048,313 @@
     "image_file": "extra_nazuna_nanakusa_common_v1.webp",
     "source_file": "Nazuna_Nanakusa_common_20261226_114126_seed1859691353.webp",
     "size_bytes": 495416
+  },
+  {
+    "id": "art_asuka_langley_v1",
+    "name": "Asuka Langley",
+    "rarity": "ART RARE",
+    "price": 10000,
+    "emoji": "🐑",
+    "description": "AT-Feld",
+    "image_file": "art_asuka_langley_v1.webp",
+    "source_file": "Asuka_Langley_art_rare_20261226_205707_seed1420574307.webp",
+    "size_bytes": 391478
+  },
+  {
+    "id": "extra_asuka_langley_common_v1",
+    "name": "Asuka Langley",
+    "rarity": "COMMON",
+    "price": 250,
+    "emoji": "🐑",
+    "description": "Zweite Kinder",
+    "image_file": "extra_asuka_langley_common_v1.webp",
+    "source_file": "Asuka_Langley_common_20261226_204938_seed759145360.webp",
+    "size_bytes": 467838
+  },
+  {
+    "id": "extra_asuka_langley_rare_v1",
+    "name": "Asuka Langley",
+    "rarity": "RARE",
+    "price": 850,
+    "emoji": "🐑",
+    "description": "Unit-02",
+    "image_file": "extra_asuka_langley_rare_v1.webp",
+    "source_file": "Asuka_Langley_rare_20261226_205225_seed925261350.webp",
+    "size_bytes": 592796
+  },
+  {
+    "id": "extra_asuka_langley_super_rare_v1",
+    "name": "Asuka Langley",
+    "rarity": "SUPER RARE",
+    "price": 1500,
+    "emoji": "🐑",
+    "description": "Nicht glotzen!",
+    "image_file": "extra_asuka_langley_super_rare_v1.webp",
+    "source_file": "Asuka_Langley_super_rare_20261226_205414_seed214434086.webp",
+    "size_bytes": 467330
+  },
+  {
+    "id": "extra_asuka_langley_ultra_rare_v1",
+    "name": "Asuka Langley",
+    "rarity": "ULTRA RARE",
+    "price": 2500,
+    "emoji": "🐑",
+    "description": "Volle Leistung",
+    "image_file": "extra_asuka_langley_ultra_rare_v1.webp",
+    "source_file": "Asuka_Langley_ultra_rare_20261226_205540_seed510732246.webp",
+    "size_bytes": 529750
+  },
+  {
+    "id": "extra_asuka_langley_uncommon_v1",
+    "name": "Asuka Langley",
+    "rarity": "UNCOMMON",
+    "price": 450,
+    "emoji": "🐑",
+    "description": "Anta Baka?",
+    "image_file": "extra_asuka_langley_uncommon_v1.webp",
+    "source_file": "Asuka_Langley_uncommon_20261226_205107_seed705309445.webp",
+    "size_bytes": 523208
+  },
+  {
+    "id": "wix_asuka_langley_v1",
+    "name": "Asuka Langley",
+    "rarity": "WIX RARE",
+    "price": 10000,
+    "emoji": "🐑",
+    "description": "Berserker",
+    "image_file": "wix_asuka_langley_v1.webp",
+    "source_file": "Asuka_Langley_wix_rare_20261226_205841_seed134550987.webp",
+    "size_bytes": 382542
+  },
+  {
+    "id": "extra_beatrice_common_v1",
+    "name": "Beatrice",
+    "rarity": "COMMON",
+    "price": 250,
+    "emoji": "🐑",
+    "description": "Ich suppose",
+    "image_file": "extra_beatrice_common_v1.webp",
+    "source_file": "Beatrice_common_20261226_210005_seed1214123197.webp",
+    "size_bytes": 463880
+  },
+  {
+    "id": "art_rei_ayanami_v1",
+    "name": "Rei Ayanami",
+    "rarity": "ART RARE",
+    "price": 10000,
+    "emoji": "🐑",
+    "description": "Stille See",
+    "image_file": "art_rei_ayanami_v1.webp",
+    "source_file": "Rei_Ayanami_art_rare_20261226_204656_seed1206629912.webp",
+    "size_bytes": 364910
+  },
+  {
+    "id": "extra_rei_ayanami_common_v1",
+    "name": "Rei Ayanami",
+    "rarity": "COMMON",
+    "price": 250,
+    "emoji": "🐑",
+    "description": "Abendzug",
+    "image_file": "extra_rei_ayanami_common_v1.webp",
+    "source_file": "Rei_Ayanami_common_20261226_204002_seed1929441968.webp",
+    "size_bytes": 519306
+  },
+  {
+    "id": "extra_rei_ayanami_rare_v1",
+    "name": "Rei Ayanami",
+    "rarity": "RARE",
+    "price": 850,
+    "emoji": "🐑",
+    "description": "Synchronisation",
+    "image_file": "extra_rei_ayanami_rare_v1.webp",
+    "source_file": "Rei_Ayanami_rare_20261226_204243_seed1736859956.webp",
+    "size_bytes": 545128
+  },
+  {
+    "id": "extra_rei_ayanami_super_rare_v1",
+    "name": "Rei Ayanami",
+    "rarity": "SUPER RARE",
+    "price": 1500,
+    "emoji": "🐑",
+    "description": "Verletzlich",
+    "image_file": "extra_rei_ayanami_super_rare_v1.webp",
+    "source_file": "Rei_Ayanami_super_rare_20261226_204403_seed1628041849.webp",
+    "size_bytes": 468512
+  },
+  {
+    "id": "extra_rei_ayanami_ultra_rare_v1",
+    "name": "Rei Ayanami",
+    "rarity": "ULTRA RARE",
+    "price": 2500,
+    "emoji": "🐑",
+    "description": "LCL-Bad",
+    "image_file": "extra_rei_ayanami_ultra_rare_v1.webp",
+    "source_file": "Rei_Ayanami_ultra_rare_20261226_204533_seed1454933609.webp",
+    "size_bytes": 500716
+  },
+  {
+    "id": "extra_rei_ayanami_uncommon_v1",
+    "name": "Rei Ayanami",
+    "rarity": "UNCOMMON",
+    "price": 450,
+    "emoji": "🐑",
+    "description": "Erste Kinder",
+    "image_file": "extra_rei_ayanami_uncommon_v1.webp",
+    "source_file": "Rei_Ayanami_uncommon_20261226_204122_seed1980403558.webp",
+    "size_bytes": 457034
+  },
+  {
+    "id": "wix_rei_ayanami_v1",
+    "name": "Rei Ayanami",
+    "rarity": "WIX RARE",
+    "price": 10000,
+    "emoji": "🐑",
+    "description": "Ursprung",
+    "image_file": "wix_rei_ayanami_v1.webp",
+    "source_file": "Rei_Ayanami_wix_rare_20261226_204820_seed1563491020.webp",
+    "size_bytes": 396864
+  },
+  {
+    "id": "extra_beatrice_uncommon_v1",
+    "name": "Beatrice",
+    "rarity": "UNCOMMON",
+    "price": 450,
+    "emoji": "🐑",
+    "description": "Bibliothek",
+    "image_file": "extra_beatrice_uncommon_v1.webp",
+    "source_file": "Beatrice_uncommon_20261226_210140_seed644150126.webp",
+    "size_bytes": 517472
+  },
+  {
+    "id": "extra_beatrice_rare_v1",
+    "name": "Beatrice",
+    "rarity": "RARE",
+    "price": 850,
+    "emoji": "🐑",
+    "description": "Verbotenes Archiv",
+    "image_file": "extra_beatrice_rare_v1.webp",
+    "source_file": "Beatrice_rare_20261226_210317_seed182163877.webp",
+    "size_bytes": 556234
+  },
+  {
+    "id": "extra_beatrice_super_rare_v1",
+    "name": "Beatrice",
+    "rarity": "SUPER RARE",
+    "price": 1500,
+    "emoji": "🐑",
+    "description": "Geheimer Vertrag",
+    "image_file": "extra_beatrice_super_rare_v1.webp",
+    "source_file": "Beatrice_super_rare_20261226_210441_seed1358466030.webp",
+    "size_bytes": 489788
+  },
+  {
+    "id": "extra_beatrice_ultra_rare_v1",
+    "name": "Beatrice",
+    "rarity": "ULTRA RARE",
+    "price": 2500,
+    "emoji": "🐑",
+    "description": "Yin-Magie",
+    "image_file": "extra_beatrice_ultra_rare_v1.webp",
+    "source_file": "Beatrice_ultra_rare_20261226_210608_seed1984834676.webp",
+    "size_bytes": 489112
+  },
+  {
+    "id": "art_beatrice_v1",
+    "name": "Beatrice",
+    "rarity": "ART RARE",
+    "price": 10000,
+    "emoji": "🐑",
+    "description": "400 Jahre",
+    "image_file": "art_beatrice_v1.webp",
+    "source_file": "Beatrice_art_rare_20261226_210748_seed335503188.webp",
+    "size_bytes": 352732
+  },
+  {
+    "id": "wix_beatrice_v1",
+    "name": "Beatrice",
+    "rarity": "WIX RARE",
+    "price": 10000,
+    "emoji": "🐑",
+    "description": "Letzte Seite",
+    "image_file": "wix_beatrice_v1.webp",
+    "source_file": "Beatrice_wix_rare_20261226_210918_seed714268046.webp",
+    "size_bytes": 367336
+  },
+  {
+    "id": "extra_hitori_gotoh_common_v1",
+    "name": "Hitori Gotoh",
+    "rarity": "COMMON",
+    "price": 250,
+    "emoji": "🐑",
+    "description": "Guitarhero",
+    "image_file": "extra_hitori_gotoh_common_v1.webp",
+    "source_file": "Hitori_Gotoh_common_20261226_211037_seed358384285.webp",
+    "size_bytes": 526750
+  },
+  {
+    "id": "extra_hitori_gotoh_uncommon_v1",
+    "name": "Hitori Gotoh",
+    "rarity": "UNCOMMON",
+    "price": 450,
+    "emoji": "🐑",
+    "description": "Schrank-Probe",
+    "image_file": "extra_hitori_gotoh_uncommon_v1.webp",
+    "source_file": "Hitori_Gotoh_uncommon_20261226_211155_seed813091291.webp",
+    "size_bytes": 521276
+  },
+  {
+    "id": "extra_hitori_gotoh_rare_v1",
+    "name": "Hitori Gotoh",
+    "rarity": "RARE",
+    "price": 850,
+    "emoji": "🐑",
+    "description": "Kessoku Band",
+    "image_file": "extra_hitori_gotoh_rare_v1.webp",
+    "source_file": "Hitori_Gotoh_rare_20261226_211313_seed977521110.webp",
+    "size_bytes": 548390
+  },
+  {
+    "id": "extra_hitori_gotoh_super_rare_v1",
+    "name": "Hitori Gotoh",
+    "rarity": "SUPER RARE",
+    "price": 1500,
+    "emoji": "🐑",
+    "description": "Solo-Übung",
+    "image_file": "extra_hitori_gotoh_super_rare_v1.webp",
+    "source_file": "Hitori_Gotoh_super_rare_20261226_211432_seed789949841.webp",
+    "size_bytes": 517800
+  },
+  {
+    "id": "extra_hitori_gotoh_ultra_rare_v1",
+    "name": "Hitori Gotoh",
+    "rarity": "ULTRA RARE",
+    "price": 2500,
+    "emoji": "🐑",
+    "description": "Voller Verstärker",
+    "image_file": "extra_hitori_gotoh_ultra_rare_v1.webp",
+    "source_file": "Hitori_Gotoh_ultra_rare_20261226_211553_seed1508408430.webp",
+    "size_bytes": 533658
+  },
+  {
+    "id": "art_hitori_gotoh_v1",
+    "name": "Hitori Gotoh",
+    "rarity": "ART RARE",
+    "price": 10000,
+    "emoji": "🐑",
+    "description": "Encore",
+    "image_file": "art_hitori_gotoh_v1.webp",
+    "source_file": "Hitori_Gotoh_art_rare_20261226_211712_seed997234864.webp",
+    "size_bytes": 445238
+  },
+  {
+    "id": "wix_hitori_gotoh_v1",
+    "name": "Hitori Gotoh",
+    "rarity": "WIX RARE",
+    "price": 10000,
+    "emoji": "🐑",
+    "description": "Nur die Gitarre",
+    "image_file": "wix_hitori_gotoh_v1.webp",
+    "source_file": "Hitori_Gotoh_wix_rare_20261226_211836_seed1613772278.webp",
+    "size_bytes": 423704
   }
 ]

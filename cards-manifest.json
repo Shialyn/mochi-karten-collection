@@ -3540,9 +3540,12 @@
     "emoji": "🐑",
     "description": "Rabenblick",
     "image_file": "extra_mei_mei_uncommon_v1.webp",
-    "source_file": "Mei_Mei_uncommon_20261222_204229_seed564104356.webp",
+    "source_file": "mei_mei_jujutsu_kaisen_5428591.png",
     "pack": "anime_anfall",
-    "size_bytes": 463176
+    "size_bytes": 447432,
+    "prev_source_files": [
+      "Mei_Mei_uncommon_20261222_204229_seed564104356.webp"
+    ]
   },
   {
     "id": "extra_shizuku_rare_v1",
@@ -5710,9 +5713,12 @@
     "emoji": "🐑",
     "description": "Höchstgebot",
     "image_file": "wix_mei_mei_v1.webp",
-    "source_file": "Mei_Mei_wix_rare_20261225_203921_seed949064339.webp",
+    "source_file": "mei_mei_jujutsu_kaisen_6998971.png",
     "pack": "anime_anfall",
-    "size_bytes": 543594
+    "size_bytes": 484338,
+    "prev_source_files": [
+      "Mei_Mei_wix_rare_20261225_203921_seed949064339.webp"
+    ]
   },
   {
     "id": "art_mei_mei_v1",
@@ -5722,9 +5728,12 @@
     "emoji": "🐑",
     "description": "Schwarzer Vogel",
     "image_file": "art_mei_mei_v1.webp",
-    "source_file": "Mei_Mei_art_rare_20261225_203846_seed1799722079.webp",
+    "source_file": "mei_mei_jujutsu_kaisen_6806042.png",
     "pack": "anime_anfall",
-    "size_bytes": 349148
+    "size_bytes": 493916,
+    "prev_source_files": [
+      "Mei_Mei_art_rare_20261225_203846_seed1799722079.webp"
+    ]
   },
   {
     "id": "extra_mei_mei_ultra_rare_v1",
@@ -5750,9 +5759,12 @@
     "emoji": "🐑",
     "description": "Gute Investition",
     "image_file": "extra_mei_mei_super_rare_v1.webp",
-    "source_file": "Mei_Mei_super_rare_20261225_203728_seed393280580.webp",
+    "source_file": "mei_mei_jujutsu_kaisen_7046730.png",
     "pack": "anime_anfall",
-    "size_bytes": 401938
+    "size_bytes": 577388,
+    "prev_source_files": [
+      "Mei_Mei_super_rare_20261225_203728_seed393280580.webp"
+    ]
   },
   {
     "id": "extra_mei_mei_rare_v1",
@@ -5762,9 +5774,12 @@
     "emoji": "🐑",
     "description": "Rang 1",
     "image_file": "extra_mei_mei_rare_v1.webp",
-    "source_file": "Mei_Mei_rare_20261225_203649_seed779437476.webp",
+    "source_file": "mei_mei_jujutsu_kaisen_7120061.png",
     "pack": "anime_anfall",
-    "size_bytes": 483838
+    "size_bytes": 448060,
+    "prev_source_files": [
+      "Mei_Mei_rare_20261225_203649_seed779437476.webp"
+    ]
   },
   {
     "id": "extra_mei_mei_common_v1",
@@ -5774,9 +5789,12 @@
     "emoji": "🐑",
     "description": "Preisfrage",
     "image_file": "extra_mei_mei_common_v1.webp",
-    "source_file": "Mei_Mei_common_20261225_203551_seed493473438.webp",
+    "source_file": "mei_mei_jujutsu_kaisen_6602380.png",
     "pack": "anime_anfall",
-    "size_bytes": 377194
+    "size_bytes": 435770,
+    "prev_source_files": [
+      "Mei_Mei_common_20261225_203551_seed493473438.webp"
+    ]
   },
   {
     "id": "extra_erza_scarlet_ultra_rare_v1",

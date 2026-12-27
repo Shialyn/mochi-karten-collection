@@ -5479,9 +5479,12 @@
     "emoji": "🐑",
     "description": "Heilige Stille",
     "image_file": "wix_konan_v1.webp",
-    "source_file": "Konan_wix_rare_20261225_210357_seed1079470912.webp",
+    "source_file": "ko.png",
     "pack": "anime_anfall",
-    "size_bytes": 537108
+    "size_bytes": 547272,
+    "prev_source_files": [
+      "Konan_wix_rare_20261225_210357_seed1079470912.webp"
+    ]
   },
   {
     "id": "art_konan_v1",

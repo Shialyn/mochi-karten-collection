@@ -5215,9 +5215,12 @@
     "emoji": "🐑",
     "description": "Schrott & Gold",
     "image_file": "extra_dear_santa_common_v1.webp",
-    "source_file": "Dear_Santa_common_20261225_213712_seed1717748952.webp",
+    "source_file": "dear_santa_10855710_2.png",
     "pack": "anime_anfall",
-    "size_bytes": 510808
+    "size_bytes": 403358,
+    "prev_source_files": [
+      "Dear_Santa_common_20261225_213712_seed1717748952.webp"
+    ]
   },
   {
     "id": "wix_rebecca_v1",

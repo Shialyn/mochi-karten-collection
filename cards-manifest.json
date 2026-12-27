@@ -7809,5 +7809,17 @@
     "prev_source_files": [
       "Pakura_common_20261227_105356_seed197814185.webp"
     ]
+  },
+  {
+    "id": "extra_spongebob_super_rare_v4",
+    "name": "Spongebob",
+    "rarity": "SUPER RARE",
+    "price": 1500,
+    "emoji": "🐑",
+    "description": "Spongebob Asslickbob",
+    "image_file": "extra_spongebob_super_rare_v4.webp",
+    "source_file": "spongebob_super_rare_eingerahmt_20261227_213039.webp",
+    "pack": "spongebob",
+    "size_bytes": 671562
   }
 ]

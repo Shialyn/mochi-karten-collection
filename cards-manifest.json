@@ -7524,5 +7524,275 @@
     "source_file": "SpongeBob_common_20261226_222300_seed998270881.webp",
     "pack": "spongebob",
     "size_bytes": 480430
+  },
+  {
+    "id": "wix_spongebob_v3",
+    "name": "SpongeBob",
+    "rarity": "WIX RARE",
+    "price": 10000,
+    "emoji": "🐑",
+    "description": "Thaddäus hasst es",
+    "image_file": "wix_spongebob_v3.webp",
+    "source_file": "SpongeBob_wix_rare_20261226_230747_seed212560284.webp",
+    "size_bytes": 350618
+  },
+  {
+    "id": "art_spongebob_v3",
+    "name": "SpongeBob",
+    "rarity": "ART RARE",
+    "price": 10000,
+    "emoji": "🐑",
+    "description": "Ozean-Sturm",
+    "image_file": "art_spongebob_v3.webp",
+    "source_file": "SpongeBob_art_rare_20261226_230608_seed1179301687.webp",
+    "size_bytes": 359876
+  },
+  {
+    "id": "extra_spongebob_ultra_rare_v3",
+    "name": "SpongeBob",
+    "rarity": "ULTRA RARE",
+    "price": 2500,
+    "emoji": "🐑",
+    "description": "Hochdruck",
+    "image_file": "extra_spongebob_ultra_rare_v3.webp",
+    "source_file": "SpongeBob_ultra_rare_20261226_230441_seed907040796.webp",
+    "size_bytes": 434918
+  },
+  {
+    "id": "extra_spongebob_super_rare_v3",
+    "name": "SpongeBob",
+    "rarity": "SUPER RARE",
+    "price": 1500,
+    "emoji": "🐑",
+    "description": "Tropischer Sturm",
+    "image_file": "extra_spongebob_super_rare_v3.webp",
+    "source_file": "SpongeBob_super_rare_20261226_230308_seed869544351.webp",
+    "size_bytes": 526550
+  },
+  {
+    "id": "extra_spongebob_rare_v3",
+    "name": "SpongeBob",
+    "rarity": "RARE",
+    "price": 850,
+    "emoji": "🐑",
+    "description": "Volle Wucht",
+    "image_file": "extra_spongebob_rare_v3.webp",
+    "source_file": "SpongeBob_rare_20261226_230141_seed661959656.webp",
+    "size_bytes": 521772
+  },
+  {
+    "id": "extra_spongebob_uncommon_v3",
+    "name": "SpongeBob",
+    "rarity": "UNCOMMON",
+    "price": 450,
+    "emoji": "🐑",
+    "description": "Welle reiten",
+    "image_file": "extra_spongebob_uncommon_v3.webp",
+    "source_file": "SpongeBob_uncommon_20261226_230011_seed860798394.webp",
+    "size_bytes": 469412
+  },
+  {
+    "id": "extra_spongebob_common_v3",
+    "name": "SpongeBob",
+    "rarity": "COMMON",
+    "price": 250,
+    "emoji": "🐑",
+    "description": "Quallenjagd",
+    "image_file": "extra_spongebob_common_v3.webp",
+    "source_file": "SpongeBob_common_20261226_225853_seed457902281.webp",
+    "size_bytes": 396846
+  },
+  {
+    "id": "art_dandonfuga_test_v1",
+    "name": "dandonfuga_test",
+    "rarity": "ART RARE",
+    "price": 10000,
+    "emoji": "🐑",
+    "description": "",
+    "image_file": "art_dandonfuga_test_v1.webp",
+    "source_file": "dandonfuga_test_art_rare_20261226_225339_seed78788249.webp",
+    "size_bytes": 346420
+  },
+  {
+    "id": "wix_kurisu_makise_v1",
+    "name": "Kurisu Makise",
+    "rarity": "WIX RARE",
+    "price": 10000,
+    "emoji": "🐑",
+    "description": "Weltlinie Alpha",
+    "image_file": "wix_kurisu_makise_v1.webp",
+    "source_file": "Kurisu_Makise_wix_rare_20261227_105227_seed725616887.webp",
+    "size_bytes": 386912
+  },
+  {
+    "id": "art_kurisu_makise_v1",
+    "name": "Kurisu Makise",
+    "rarity": "ART RARE",
+    "price": 10000,
+    "emoji": "🐑",
+    "description": "El Psy Kongroo",
+    "image_file": "art_kurisu_makise_v1.webp",
+    "source_file": "Kurisu_Makise_art_rare_20261227_105054_seed1503735310.webp",
+    "size_bytes": 425486
+  },
+  {
+    "id": "extra_kurisu_makise_ultra_rare_v1",
+    "name": "Kurisu Makise",
+    "rarity": "ULTRA RARE",
+    "price": 2500,
+    "emoji": "🐑",
+    "description": "Feldexperiment",
+    "image_file": "extra_kurisu_makise_ultra_rare_v1.webp",
+    "source_file": "Kurisu_Makise_ultra_rare_20261227_104923_seed432908181.webp",
+    "size_bytes": 517478
+  },
+  {
+    "id": "extra_kurisu_makise_super_rare_v1",
+    "name": "Kurisu Makise",
+    "rarity": "SUPER RARE",
+    "price": 1500,
+    "emoji": "🐑",
+    "description": "Doktorspiele",
+    "image_file": "extra_kurisu_makise_super_rare_v1.webp",
+    "source_file": "Kurisu_Makise_super_rare_20261227_104748_seed1525868831.webp",
+    "size_bytes": 503526
+  },
+  {
+    "id": "extra_kurisu_makise_rare_v1",
+    "name": "Kurisu Makise",
+    "rarity": "RARE",
+    "price": 850,
+    "emoji": "🐑",
+    "description": "Untersuchung",
+    "image_file": "extra_kurisu_makise_rare_v1.webp",
+    "source_file": "Kurisu_Makise_rare_20261227_104612_seed763327720.webp",
+    "size_bytes": 549200
+  },
+  {
+    "id": "extra_kurisu_makise_uncommon_v1",
+    "name": "Kurisu Makise",
+    "rarity": "UNCOMMON",
+    "price": 450,
+    "emoji": "🐑",
+    "description": "Labormitglied 004",
+    "image_file": "extra_kurisu_makise_uncommon_v1.webp",
+    "source_file": "Kurisu_Makise_uncommon_20261227_104442_seed887711548.webp",
+    "size_bytes": 526720
+  },
+  {
+    "id": "extra_kurisu_makise_common_v1",
+    "name": "Kurisu Makise",
+    "rarity": "COMMON",
+    "price": 250,
+    "emoji": "🐑",
+    "description": "Christina!",
+    "image_file": "extra_kurisu_makise_common_v1.webp",
+    "source_file": "Kurisu_Makise_common_20261227_104254_seed1693675563.webp",
+    "size_bytes": 494696
+  },
+  {
+    "id": "wix_tamaki_kotatsu_v1",
+    "name": "Tamaki Kotatsu",
+    "rarity": "WIX RARE",
+    "price": 10000,
+    "emoji": "🐑",
+    "description": "Lucky Lechery",
+    "image_file": "wix_tamaki_kotatsu_v1.webp",
+    "source_file": "Tamaki_Kotatsu_wix_rare_20261227_104128_seed1936056104.webp",
+    "size_bytes": 414380
+  },
+  {
+    "id": "art_tamaki_kotatsu_v1",
+    "name": "Tamaki Kotatsu",
+    "rarity": "ART RARE",
+    "price": 10000,
+    "emoji": "🐑",
+    "description": "Flammenkatze",
+    "image_file": "art_tamaki_kotatsu_v1.webp",
+    "source_file": "Tamaki_Kotatsu_art_rare_20261227_104001_seed1514244969.webp",
+    "size_bytes": 332450
+  },
+  {
+    "id": "extra_tamaki_kotatsu_ultra_rare_v1",
+    "name": "Tamaki Kotatsu",
+    "rarity": "ULTRA RARE",
+    "price": 2500,
+    "emoji": "🐑",
+    "description": "Überhitzt",
+    "image_file": "extra_tamaki_kotatsu_ultra_rare_v1.webp",
+    "source_file": "Tamaki_Kotatsu_ultra_rare_20261227_103825_seed1085970958.webp",
+    "size_bytes": 478856
+  },
+  {
+    "id": "extra_tamaki_kotatsu_super_rare_v1",
+    "name": "Tamaki Kotatsu",
+    "rarity": "SUPER RARE",
+    "price": 1500,
+    "emoji": "🐑",
+    "description": "Glück im Unglück",
+    "image_file": "extra_tamaki_kotatsu_super_rare_v1.webp",
+    "source_file": "Tamaki_Kotatsu_super_rare_20261227_103631_seed883870196.webp",
+    "size_bytes": 482466
+  },
+  {
+    "id": "extra_tamaki_kotatsu_rare_v1",
+    "name": "Tamaki Kotatsu",
+    "rarity": "RARE",
+    "price": 850,
+    "emoji": "🐑",
+    "description": "Nekomata",
+    "image_file": "extra_tamaki_kotatsu_rare_v1.webp",
+    "source_file": "Tamaki_Kotatsu_rare_20261227_103504_seed570730708.webp",
+    "size_bytes": 534782
+  },
+  {
+    "id": "extra_tamaki_kotatsu_uncommon_v1",
+    "name": "Tamaki Kotatsu",
+    "rarity": "UNCOMMON",
+    "price": 450,
+    "emoji": "🐑",
+    "description": "Schon wieder!",
+    "image_file": "extra_tamaki_kotatsu_uncommon_v1.webp",
+    "source_file": "Tamaki_Kotatsu_uncommon_20261227_103343_seed984777072.webp",
+    "size_bytes": 496796
+  },
+  {
+    "id": "extra_tamaki_kotatsu_common_v1",
+    "name": "Tamaki Kotatsu",
+    "rarity": "COMMON",
+    "price": 250,
+    "emoji": "🐑",
+    "description": "Fehlalarm",
+    "image_file": "extra_tamaki_kotatsu_common_v1.webp",
+    "source_file": "Tamaki_Kotatsu_common_20261227_103214_seed1202119244.webp",
+    "size_bytes": 379114
+  },
+  {
+    "id": "extra_pakura_uncommon_v1",
+    "name": "Pakura",
+    "rarity": "UNCOMMON",
+    "price": 450,
+    "emoji": "🐑",
+    "description": "Versengen",
+    "image_file": "extra_pakura_uncommon_v1.webp",
+    "source_file": "pakura_naruto_11322659.png",
+    "size_bytes": 421782,
+    "prev_source_files": [
+      "Pakura_uncommon_20261227_105529_seed653093514.webp"
+    ]
+  },
+  {
+    "id": "extra_pakura_common_v1",
+    "name": "Pakura",
+    "rarity": "COMMON",
+    "price": 250,
+    "emoji": "🐑",
+    "description": "Heldin von Suna",
+    "image_file": "extra_pakura_common_v1.webp",
+    "source_file": "pakura_naruto_10950306.png",
+    "size_bytes": 265812,
+    "prev_source_files": [
+      "Pakura_common_20261227_105356_seed197814185.webp"
+    ]
   }
 ]

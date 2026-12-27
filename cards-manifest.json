@@ -7698,8 +7698,11 @@
     "emoji": "🐑",
     "description": "Lucky Lechery",
     "image_file": "wix_tamaki_kotatsu_v1.webp",
-    "source_file": "Tamaki_Kotatsu_wix_rare_20261227_104128_seed1936056104.webp",
-    "size_bytes": 414380
+    "source_file": "tamaki_kotatsu_4116612.png",
+    "size_bytes": 327856,
+    "prev_source_files": [
+      "Tamaki_Kotatsu_wix_rare_20261227_104128_seed1936056104.webp"
+    ]
   },
   {
     "id": "art_tamaki_kotatsu_v1",
@@ -7720,8 +7723,11 @@
     "emoji": "🐑",
     "description": "Überhitzt",
     "image_file": "extra_tamaki_kotatsu_ultra_rare_v1.webp",
-    "source_file": "Tamaki_Kotatsu_ultra_rare_20261227_103825_seed1085970958.webp",
-    "size_bytes": 478856
+    "source_file": "tamaki_kotatsu_4173602.png",
+    "size_bytes": 531530,
+    "prev_source_files": [
+      "Tamaki_Kotatsu_ultra_rare_20261227_103825_seed1085970958.webp"
+    ]
   },
   {
     "id": "extra_tamaki_kotatsu_super_rare_v1",
@@ -7731,8 +7737,11 @@
     "emoji": "🐑",
     "description": "Glück im Unglück",
     "image_file": "extra_tamaki_kotatsu_super_rare_v1.webp",
-    "source_file": "Tamaki_Kotatsu_super_rare_20261227_103631_seed883870196.webp",
-    "size_bytes": 482466
+    "source_file": "tamaki_kotatsu_9496878.png",
+    "size_bytes": 727412,
+    "prev_source_files": [
+      "Tamaki_Kotatsu_super_rare_20261227_103631_seed883870196.webp"
+    ]
   },
   {
     "id": "extra_tamaki_kotatsu_rare_v1",
@@ -7742,8 +7751,11 @@
     "emoji": "🐑",
     "description": "Nekomata",
     "image_file": "extra_tamaki_kotatsu_rare_v1.webp",
-    "source_file": "Tamaki_Kotatsu_rare_20261227_103504_seed570730708.webp",
-    "size_bytes": 534782
+    "source_file": "tamaki_kotatsu_5264439.png",
+    "size_bytes": 455242,
+    "prev_source_files": [
+      "Tamaki_Kotatsu_rare_20261227_103504_seed570730708.webp"
+    ]
   },
   {
     "id": "extra_tamaki_kotatsu_uncommon_v1",
@@ -7753,8 +7765,11 @@
     "emoji": "🐑",
     "description": "Schon wieder!",
     "image_file": "extra_tamaki_kotatsu_uncommon_v1.webp",
-    "source_file": "Tamaki_Kotatsu_uncommon_20261227_103343_seed984777072.webp",
-    "size_bytes": 496796
+    "source_file": "tamaki_kotatsu_5714621.png",
+    "size_bytes": 380230,
+    "prev_source_files": [
+      "Tamaki_Kotatsu_uncommon_20261227_103343_seed984777072.webp"
+    ]
   },
   {
     "id": "extra_tamaki_kotatsu_common_v1",

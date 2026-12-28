@@ -8155,10 +8155,13 @@
     "rarity": "WIX RARE",
     "price": 10000,
     "emoji": "🐑",
-    "description": "Altar-Gabe",
+    "description": "F*ck",
     "image_file": "wix_roxy_migurdia_v1.webp",
-    "source_file": "Roxy_Migurdia_wix_rare_20261228_000241_seed1269657295.webp",
-    "size_bytes": 317126
+    "source_file": "roxy_migurdia_4348660.png",
+    "size_bytes": 326778,
+    "prev_source_files": [
+      "Roxy_Migurdia_wix_rare_20261228_000241_seed1269657295.webp"
+    ]
   },
   {
     "id": "art_roxy_migurdia_v1",
@@ -8168,8 +8171,11 @@
     "emoji": "🐑",
     "description": "Schrein",
     "image_file": "art_roxy_migurdia_v1.webp",
-    "source_file": "Roxy_Migurdia_art_rare_20261228_000122_seed197190986.webp",
-    "size_bytes": 459940
+    "source_file": "roxy_migurdia_4373637.png",
+    "size_bytes": 324396,
+    "prev_source_files": [
+      "Roxy_Migurdia_art_rare_20261228_000122_seed197190986.webp"
+    ]
   },
   {
     "id": "extra_roxy_migurdia_ultra_rare_v1",
@@ -8179,8 +8185,11 @@
     "emoji": "🐑",
     "description": "Angebetet",
     "image_file": "extra_roxy_migurdia_ultra_rare_v1.webp",
-    "source_file": "Roxy_Migurdia_ultra_rare_20261228_000004_seed1175661151.webp",
-    "size_bytes": 444410
+    "source_file": "roxy_migurdia_5158979.png",
+    "size_bytes": 419928,
+    "prev_source_files": [
+      "Roxy_Migurdia_ultra_rare_20261228_000004_seed1175661151.webp"
+    ]
   },
   {
     "id": "extra_roxy_migurdia_super_rare_v1",
@@ -8190,8 +8199,11 @@
     "emoji": "🐑",
     "description": "Geheimnis",
     "image_file": "extra_roxy_migurdia_super_rare_v1.webp",
-    "source_file": "Roxy_Migurdia_super_rare_20261227_235847_seed1795575832.webp",
-    "size_bytes": 482790
+    "source_file": "roxy_migurdia_6579320.png",
+    "size_bytes": 434362,
+    "prev_source_files": [
+      "Roxy_Migurdia_super_rare_20261227_235847_seed1795575832.webp"
+    ]
   },
   {
     "id": "extra_roxy_migurdia_rare_v1",
@@ -8201,8 +8213,11 @@
     "emoji": "🐑",
     "description": "Heilige Reliquie",
     "image_file": "extra_roxy_migurdia_rare_v1.webp",
-    "source_file": "Roxy_Migurdia_rare_20261227_235729_seed2059325292.webp",
-    "size_bytes": 563412
+    "source_file": "roxy_migurdia_6877579.png",
+    "size_bytes": 507002,
+    "prev_source_files": [
+      "Roxy_Migurdia_rare_20261227_235729_seed2059325292.webp"
+    ]
   },
   {
     "id": "extra_roxy_migurdia_uncommon_v1",
@@ -8223,8 +8238,11 @@
     "emoji": "🐑",
     "description": "Wasser-Göttin",
     "image_file": "extra_roxy_migurdia_common_v1.webp",
-    "source_file": "Roxy_Migurdia_common_20261227_235438_seed2048061496.webp",
-    "size_bytes": 473570
+    "source_file": "roxy_migurdia_7713977.png",
+    "size_bytes": 429002,
+    "prev_source_files": [
+      "Roxy_Migurdia_common_20261227_235438_seed2048061496.webp"
+    ]
   },
   {
     "id": "wix_eris_greyrat_v1",
@@ -8333,8 +8351,11 @@
     "emoji": "🐑",
     "description": "Geheimnis",
     "image_file": "extra_roxy_migurdia_super_rare_v2.webp",
-    "source_file": "Roxy_Migurdia_super_rare_20261227_232301_seed1907448561.webp",
-    "size_bytes": 550280
+    "source_file": "roxy_migurdia_7793048.png",
+    "size_bytes": 415546,
+    "prev_source_files": [
+      "Roxy_Migurdia_super_rare_20261227_232301_seed1907448561.webp"
+    ]
   },
   {
     "id": "extra_roxy_migurdia_rare_v2",
@@ -8355,8 +8376,11 @@
     "emoji": "🐑",
     "description": "Windstoß",
     "image_file": "extra_roxy_migurdia_uncommon_v2.webp",
-    "source_file": "Roxy_Migurdia_uncommon_20261227_232003_seed252172117.webp",
-    "size_bytes": 514498
+    "source_file": "roxy_migurdia_9653166.png",
+    "size_bytes": 548056,
+    "prev_source_files": [
+      "Roxy_Migurdia_uncommon_20261227_232003_seed252172117.webp"
+    ]
   },
   {
     "id": "wix_eris_greyrat_v2",

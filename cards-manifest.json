@@ -8645,5 +8645,170 @@
     "image_file": "extra_aura_uncommon_v1.webp",
     "source_file": "Aura_uncommon_20261228_092554_seed851194676.webp",
     "size_bytes": 467906
+  },
+  {
+    "id": "extra_aura_common_v1",
+    "name": "Aura",
+    "rarity": "COMMON",
+    "price": 250,
+    "emoji": "🐑",
+    "description": "Aura die Guillotine",
+    "image_file": "extra_aura_common_v1.webp",
+    "source_file": "Aura_common_20261228_092446_seed1138487131.webp",
+    "size_bytes": 442264
+  },
+  {
+    "id": "wix_alya_v1",
+    "name": "Alya",
+    "rarity": "WIX RARE",
+    "price": 10000,
+    "emoji": "🐑",
+    "description": "Geheimnis",
+    "image_file": "wix_alya_v1.webp",
+    "source_file": "Alya_wix_rare_20261228_092338_seed617171437.webp",
+    "size_bytes": 394228
+  },
+  {
+    "id": "art_alya_v1",
+    "name": "Alya",
+    "rarity": "ART RARE",
+    "price": 10000,
+    "emoji": "🐑",
+    "description": "Winterblüte",
+    "image_file": "art_alya_v1.webp",
+    "source_file": "Alya_art_rare_20261228_092229_seed102502853.webp",
+    "size_bytes": 602174
+  },
+  {
+    "id": "extra_alya_ultra_rare_v1",
+    "name": "Alya",
+    "rarity": "ULTRA RARE",
+    "price": 2500,
+    "emoji": "🐑",
+    "description": "Taupunkt",
+    "image_file": "extra_alya_ultra_rare_v1.webp",
+    "source_file": "Alya_ultra_rare_20261228_092118_seed669103003.webp",
+    "size_bytes": 468678
+  },
+  {
+    "id": "extra_alya_super_rare_v1",
+    "name": "Alya",
+    "rarity": "SUPER RARE",
+    "price": 1500,
+    "emoji": "🐑",
+    "description": "Nicht übersetzen!",
+    "image_file": "extra_alya_super_rare_v1.webp",
+    "source_file": "Alya_super_rare_20261228_092008_seed994488452.webp",
+    "size_bytes": 456640
+  },
+  {
+    "id": "extra_alya_rare_v1",
+    "name": "Alya",
+    "rarity": "RARE",
+    "price": 850,
+    "emoji": "🐑",
+    "description": "Auf Russisch",
+    "image_file": "extra_alya_rare_v1.webp",
+    "source_file": "Alya_rare_20261228_091900_seed146443497.webp",
+    "size_bytes": 531630
+  },
+  {
+    "id": "extra_alya_uncommon_v1",
+    "name": "Alya",
+    "rarity": "UNCOMMON",
+    "price": 450,
+    "emoji": "🐑",
+    "description": "Strumpf-Check",
+    "image_file": "extra_alya_uncommon_v1.webp",
+    "source_file": "Alya_uncommon_20261228_091753_seed245389561.webp",
+    "size_bytes": 485400
+  },
+  {
+    "id": "extra_alya_common_v1",
+    "name": "Alya",
+    "rarity": "COMMON",
+    "price": 250,
+    "emoji": "🐑",
+    "description": "Eisprinzessin",
+    "image_file": "extra_alya_common_v1.webp",
+    "source_file": "Alya_common_20261228_091645_seed1873220303.webp",
+    "size_bytes": 472736
+  },
+  {
+    "id": "wix_aqua_v1",
+    "name": "Aqua",
+    "rarity": "WIX RARE",
+    "price": 10000,
+    "emoji": "🐑",
+    "description": "Völlig nutzlos",
+    "image_file": "wix_aqua_v1.webp",
+    "source_file": "Aqua_wix_rare_20261228_091537_seed1745526057.webp",
+    "size_bytes": 464592
+  },
+  {
+    "id": "art_aqua_v1",
+    "name": "Aqua",
+    "rarity": "ART RARE",
+    "price": 10000,
+    "emoji": "🐑",
+    "description": "Göttin des Wassers",
+    "image_file": "art_aqua_v1.webp",
+    "source_file": "Aqua_art_rare_20261228_091428_seed156805229.webp",
+    "size_bytes": 549180
+  },
+  {
+    "id": "extra_aqua_ultra_rare_v1",
+    "name": "Aqua",
+    "rarity": "ULTRA RARE",
+    "price": 2500,
+    "emoji": "🐑",
+    "description": "Überflutet",
+    "image_file": "extra_aqua_ultra_rare_v1.webp",
+    "source_file": "Aqua_ultra_rare_20261228_091320_seed1474381251.webp",
+    "size_bytes": 629638
+  },
+  {
+    "id": "extra_aqua_super_rare_v1",
+    "name": "Aqua",
+    "rarity": "SUPER RARE",
+    "price": 1500,
+    "emoji": "🐑",
+    "description": "Noch ein Glas",
+    "image_file": "extra_aqua_super_rare_v1.webp",
+    "source_file": "Aqua_super_rare_20261228_091211_seed1444543702.webp",
+    "size_bytes": 554560
+  },
+  {
+    "id": "extra_aqua_rare_v1",
+    "name": "Aqua",
+    "rarity": "RARE",
+    "price": 850,
+    "emoji": "🐑",
+    "description": "Heiliges Wasser",
+    "image_file": "extra_aqua_rare_v1.webp",
+    "source_file": "Aqua_rare_20261228_091103_seed1914011932.webp",
+    "size_bytes": 517894
+  },
+  {
+    "id": "extra_aqua_uncommon_v1",
+    "name": "Aqua",
+    "rarity": "UNCOMMON",
+    "price": 450,
+    "emoji": "🐑",
+    "description": "Nature's Beauty",
+    "image_file": "extra_aqua_uncommon_v1.webp",
+    "source_file": "Aqua_uncommon_20261228_090954_seed7834670.webp",
+    "size_bytes": 522240
+  },
+  {
+    "id": "extra_aqua_common_v1",
+    "name": "Aqua",
+    "rarity": "COMMON",
+    "price": 250,
+    "emoji": "🐑",
+    "description": "Partygöttin",
+    "image_file": "extra_aqua_common_v1.webp",
+    "source_file": "Aqua_common_20261228_090836_seed1006978129.webp",
+    "size_bytes": 517958
   }
 ]

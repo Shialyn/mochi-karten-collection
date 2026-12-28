@@ -3637,11 +3637,14 @@
     "rarity": "SUPER RARE",
     "price": 1500,
     "emoji": "🐑",
-    "description": "Scharfe Kante",
+    "description": "Auf was Spitzes treten.",
     "image_file": "extra_uebel_super_rare_v2.webp",
-    "source_file": "ubel_sousou_no_frieren_7354149.png",
+    "source_file": "Screenshot 2026-12-28 114954.png",
     "pack": "anime_anfall",
-    "size_bytes": 430884
+    "size_bytes": 403902,
+    "prev_source_files": [
+      "ubel_sousou_no_frieren_7354149.png"
+    ]
   },
   {
     "id": "extra_uebel_rare_v1",

@@ -7913,8 +7913,11 @@
     "emoji": "🐑",
     "description": "Zeitlos",
     "image_file": "wix_kurumi_tokisaki_v1.webp",
-    "source_file": "Kurumi_Tokisaki_wix_rare_20261228_002918_seed895929232.webp",
-    "size_bytes": 515976
+    "source_file": "tokisaki_kurumi_1394163.png",
+    "size_bytes": 412986,
+    "prev_source_files": [
+      "Kurumi_Tokisaki_wix_rare_20261228_002918_seed895929232.webp"
+    ]
   },
   {
     "id": "art_kurumi_tokisaki_v1",
@@ -7924,8 +7927,12 @@
     "emoji": "🐑",
     "description": "Schattenwelt",
     "image_file": "art_kurumi_tokisaki_v1.webp",
-    "source_file": "Kurumi_Tokisaki_art_rare_20261228_002800_seed770078810.webp",
-    "size_bytes": 507460
+    "source_file": "tokisaki_kurumi_6374667_2.png",
+    "size_bytes": 367334,
+    "prev_source_files": [
+      "Kurumi_Tokisaki_art_rare_20261228_002800_seed770078810.webp",
+      "tokisaki_kurumi_6374667.png"
+    ]
   },
   {
     "id": "extra_kurumi_tokisaki_ultra_rare_v1",
@@ -7935,8 +7942,11 @@
     "emoji": "🐑",
     "description": "Zwölfte Kugel",
     "image_file": "extra_kurumi_tokisaki_ultra_rare_v1.webp",
-    "source_file": "Kurumi_Tokisaki_ultra_rare_20261228_002639_seed1215319974.webp",
-    "size_bytes": 452696
+    "source_file": "tokisaki_kurumi_spirit_10307703.png",
+    "size_bytes": 568350,
+    "prev_source_files": [
+      "Kurumi_Tokisaki_ultra_rare_20261228_002639_seed1215319974.webp"
+    ]
   },
   {
     "id": "extra_kurumi_tokisaki_super_rare_v1",
@@ -7946,8 +7956,11 @@
     "emoji": "🐑",
     "description": "Meine Zeit",
     "image_file": "extra_kurumi_tokisaki_super_rare_v1.webp",
-    "source_file": "Kurumi_Tokisaki_super_rare_20261228_002521_seed1579029131.webp",
-    "size_bytes": 504712
+    "source_file": "tokisaki_kurumi_5470326.png",
+    "size_bytes": 613972,
+    "prev_source_files": [
+      "Kurumi_Tokisaki_super_rare_20261228_002521_seed1579029131.webp"
+    ]
   },
   {
     "id": "extra_kurumi_tokisaki_rare_v1",

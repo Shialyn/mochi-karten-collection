@@ -8441,7 +8441,8 @@
     "description": "Best Boy",
     "image_file": "wix_astolfo_v1.webp",
     "source_file": "Astolfo_wix_rare_20261228_094723_seed953996811.webp",
-    "size_bytes": 370452
+    "size_bytes": 370452,
+    "pack": "anime_anfall"
   },
   {
     "id": "art_astolfo_v1",
@@ -8452,7 +8453,8 @@
     "description": "Zwölf Paladine",
     "image_file": "art_astolfo_v1.webp",
     "source_file": "Astolfo_art_rare_20261228_094615_seed1718115184.webp",
-    "size_bytes": 394654
+    "size_bytes": 394654,
+    "pack": "anime_anfall"
   },
   {
     "id": "extra_astolfo_ultra_rare_v1",
@@ -8463,7 +8465,8 @@
     "description": "Volles Risiko",
     "image_file": "extra_astolfo_ultra_rare_v1.webp",
     "source_file": "Astolfo_ultra_rare_20261228_094508_seed1782299435.webp",
-    "size_bytes": 432950
+    "size_bytes": 432950,
+    "pack": "anime_anfall"
   },
   {
     "id": "extra_astolfo_super_rare_v1",
@@ -8474,7 +8477,8 @@
     "description": "Überraschung!",
     "image_file": "extra_astolfo_super_rare_v1.webp",
     "source_file": "Astolfo_super_rare_20261228_094400_seed51645719.webp",
-    "size_bytes": 445948
+    "size_bytes": 445948,
+    "pack": "anime_anfall"
   },
   {
     "id": "extra_astolfo_rare_v1",
@@ -8485,7 +8489,8 @@
     "description": "Hippogriff",
     "image_file": "extra_astolfo_rare_v1.webp",
     "source_file": "Astolfo_rare_20261228_094252_seed1764309821.webp",
-    "size_bytes": 548922
+    "size_bytes": 548922,
+    "pack": "anime_anfall"
   },
   {
     "id": "extra_astolfo_uncommon_v1",
@@ -8496,7 +8501,8 @@
     "description": "Meister!",
     "image_file": "extra_astolfo_uncommon_v1.webp",
     "source_file": "Astolfo_uncommon_20261228_094143_seed843615090.webp",
-    "size_bytes": 474962
+    "size_bytes": 474962,
+    "pack": "anime_anfall"
   },
   {
     "id": "extra_astolfo_common_v1",
@@ -8507,7 +8513,8 @@
     "description": "Rider of Black",
     "image_file": "extra_astolfo_common_v1.webp",
     "source_file": "Astolfo_common_20261228_094032_seed1854627188.webp",
-    "size_bytes": 519582
+    "size_bytes": 519582,
+    "pack": "anime_anfall"
   },
   {
     "id": "wix_felix_argyle_v1",

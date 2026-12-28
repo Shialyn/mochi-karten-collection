@@ -8759,9 +8759,12 @@
     "emoji": "🐑",
     "description": "Geheimnis",
     "image_file": "wix_alya_v1.webp",
-    "source_file": "Alya_wix_rare_20261228_092338_seed617171437.webp",
-    "size_bytes": 394228,
-    "pack": "anime_anfall"
+    "source_file": "alisa_mikhailovna_kujou_10608878.png",
+    "size_bytes": 339978,
+    "pack": "anime_anfall",
+    "prev_source_files": [
+      "Alya_wix_rare_20261228_092338_seed617171437.webp"
+    ]
   },
   {
     "id": "art_alya_v1",
@@ -8771,9 +8774,12 @@
     "emoji": "🐑",
     "description": "Winterblüte",
     "image_file": "art_alya_v1.webp",
-    "source_file": "Alya_art_rare_20261228_092229_seed102502853.webp",
-    "size_bytes": 602174,
-    "pack": "anime_anfall"
+    "source_file": "alisa_mikhailovna_kujou_10348299.png",
+    "size_bytes": 334368,
+    "pack": "anime_anfall",
+    "prev_source_files": [
+      "Alya_art_rare_20261228_092229_seed102502853.webp"
+    ]
   },
   {
     "id": "extra_alya_ultra_rare_v1",
@@ -8918,5 +8924,104 @@
     "source_file": "Aqua_common_20261228_090836_seed1006978129.webp",
     "size_bytes": 517958,
     "pack": "anime_anfall"
+  },
+  {
+    "id": "wix_honig_mochi_hinten_v1",
+    "name": "Honig-Mochi (Hinten)",
+    "rarity": "WIX RARE",
+    "price": 10000,
+    "emoji": "🐑",
+    "description": "Klebriges Finale",
+    "image_file": "wix_honig_mochi_hinten_v1.webp",
+    "source_file": "Honig-Mochi_(Hinten)_wix_rare_20261228_210720_seed225299694.webp",
+    "size_bytes": 381352
+  },
+  {
+    "id": "wix_honig_mochi_vorne_v1",
+    "name": "Honig-Mochi (Vorne)",
+    "rarity": "WIX RARE",
+    "price": 10000,
+    "emoji": "🐑",
+    "description": "Süße Verführung",
+    "image_file": "wix_honig_mochi_vorne_v1.webp",
+    "source_file": "Honig-Mochi_(Vorne)_wix_rare_20261228_210700_seed567792377.webp",
+    "size_bytes": 418982
+  },
+  {
+    "id": "art_honig_mochi_v1",
+    "name": "Honig-Mochi",
+    "rarity": "ART RARE",
+    "price": 10000,
+    "emoji": "🐑",
+    "description": "Flüssiges Gold",
+    "image_file": "art_honig_mochi_v1.webp",
+    "source_file": "Honig-Mochi_art_rare_20261228_210637_seed256303043.webp",
+    "size_bytes": 527518
+  },
+  {
+    "id": "extra_honig_mochi_ultra_rare_v1",
+    "name": "Honig-Mochi",
+    "rarity": "ULTRA RARE",
+    "price": 2500,
+    "emoji": "🐑",
+    "description": "Klebriger Rausch",
+    "image_file": "extra_honig_mochi_ultra_rare_v1.webp",
+    "source_file": "Honig-Mochi_ultra_rare_20261228_210614_seed306332089.webp",
+    "size_bytes": 591032
+  },
+  {
+    "id": "extra_honig_mochi_super_rare_v1",
+    "name": "Honig-Mochi",
+    "rarity": "SUPER RARE",
+    "price": 1500,
+    "emoji": "🐑",
+    "description": "Süße Versuchung",
+    "image_file": "extra_honig_mochi_super_rare_v1.webp",
+    "source_file": "Honig-Mochi_super_rare_20261228_210550_seed952491875.webp",
+    "size_bytes": 556098
+  },
+  {
+    "id": "extra_honig_mochi_rare_v1",
+    "name": "Honig-Mochi",
+    "rarity": "RARE",
+    "price": 850,
+    "emoji": "🐑",
+    "description": "Honigsüß",
+    "image_file": "extra_honig_mochi_rare_v1.webp",
+    "source_file": "Honig-Mochi_rare_20261228_210527_seed1379192260.webp",
+    "size_bytes": 605420
+  },
+  {
+    "id": "extra_honig_mochi_uncommon_v1",
+    "name": "Honig-Mochi",
+    "rarity": "UNCOMMON",
+    "price": 450,
+    "emoji": "🐑",
+    "description": "Klebrige Küche",
+    "image_file": "extra_honig_mochi_uncommon_v1.webp",
+    "source_file": "Honig-Mochi_uncommon_20261228_210503_seed1636782581.webp",
+    "size_bytes": 572316
+  },
+  {
+    "id": "extra_honig_mochi_common_v1",
+    "name": "Honig-Mochi",
+    "rarity": "COMMON",
+    "price": 250,
+    "emoji": "🐑",
+    "description": "Frisch zubereitet",
+    "image_file": "extra_honig_mochi_common_v1.webp",
+    "source_file": "Honig-Mochi_common_20261228_210443_seed1663638789.webp",
+    "size_bytes": 540974
+  },
+  {
+    "id": "wix_honig_mochi_v1",
+    "name": "Honig-Mochi",
+    "rarity": "WIX RARE",
+    "price": 10000,
+    "emoji": "🐑",
+    "description": "Süß & Klebrig",
+    "image_file": "wix_honig_mochi_v1.webp",
+    "source_file": "Honig-Mochi_wix_rare_20261228_210012_seed785438488.webp",
+    "size_bytes": 480840
   }
 ]

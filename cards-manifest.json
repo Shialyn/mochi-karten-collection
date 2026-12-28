@@ -74,7 +74,7 @@
     "description": "Bunte Farben und Regenbogenmagie.",
     "image_file": "extra_rainbow_ultra_rare.webp",
     "source_file": "regenbogen_mochi_ultra_rare_wooloo_v1.png",
-    "size_bytes": 460848
+    "size_bytes": 475244
   },
   {
     "id": "extra_banana_ultra_rare_v1",
@@ -85,7 +85,7 @@
     "description": "Fruchtig, sonnig und goldgelb.",
     "image_file": "extra_banana_ultra_rare_v1.webp",
     "source_file": "Bananen-Mochi_ultra_rare_20261025_125209_seed463081955.webp",
-    "size_bytes": 562140
+    "size_bytes": 560308
   },
   {
     "id": "extra_peach_common",
@@ -173,7 +173,7 @@
     "description": "Beerig, blau und kuschelig.",
     "image_file": "extra_blueberry_ultra_rare_v1.webp",
     "source_file": "einiges_Blaubeer-Mochi_ultra_rare_20261025_083937_seed241599822.webp",
-    "size_bytes": 561912
+    "size_bytes": 565680
   },
   {
     "id": "extra_cloud_uncommon",
@@ -283,7 +283,7 @@
     "description": "Bunte Farben und Regenbogenmagie.",
     "image_file": "extra_rainbow_super_rare.webp",
     "source_file": "regenbogen_mochi_super_rare_wooloo_v1.png",
-    "size_bytes": 464288
+    "size_bytes": 481730
   },
   {
     "id": "extra_rainbow_uncommon_v1",
@@ -294,7 +294,7 @@
     "description": "Bunte Farben und Regenbogenmagie.",
     "image_file": "extra_rainbow_uncommon_v1.webp",
     "source_file": "regenbogen_mochi_uncommon_wooloo_v1.png",
-    "size_bytes": 439524
+    "size_bytes": 446066
   },
   {
     "id": "extra_choco_super_rare",
@@ -360,7 +360,7 @@
     "description": "Bunte Farben und Regenbogenmagie.",
     "image_file": "extra_rainbow_rare.webp",
     "source_file": "regenbogen_mochi_rare_wooloo_v1.png",
-    "size_bytes": 471058
+    "size_bytes": 478154
   },
   {
     "id": "extra_blueberry_ultra_rare_v2",
@@ -459,7 +459,7 @@
     "description": "Bunte Farben und Regenbogenmagie.",
     "image_file": "extra_rainbow_uncommon_v2.webp",
     "source_file": "regenbogen_mochi_uncommon_wooloo_v2.png",
-    "size_bytes": 445242
+    "size_bytes": 449310
   },
   {
     "id": "extra_yuzu_ultra_rare",
@@ -547,7 +547,7 @@
     "description": "Ein kunterbuntes Mochi voller Farbzauber.",
     "image_file": "extra_rainbow_rare_v2.webp",
     "source_file": "regenbogen_mochi_rare_wooloo_v2.png",
-    "size_bytes": 484114
+    "size_bytes": 500148
   },
   {
     "id": "extra_stardust_rare",
@@ -569,7 +569,7 @@
     "description": "Nussig, cremig und sanft grün.",
     "image_file": "extra_pistachio_super_rare.webp",
     "source_file": "Pistachio_Mochi_super_rare_20261025_125055_seed869625488.webp",
-    "size_bytes": 543336
+    "size_bytes": 539840
   },
   {
     "id": "extra_yuzu_super_rare",
@@ -701,7 +701,7 @@
     "description": "Ein kunterbuntes Mochi voller Farbzauber.",
     "image_file": "extra_rainbow_ultra_rare_v2.webp",
     "source_file": "regenbogen_mochi_ultra_rare_wooloo_v2.png",
-    "size_bytes": 446524
+    "size_bytes": 458326
   },
   {
     "id": "extra_banana_ultra_rare_v4",
@@ -833,7 +833,7 @@
     "description": "Ein kunterbuntes Mochi voller Farbzauber.",
     "image_file": "extra_rainbow_super_rare_v2.webp",
     "source_file": "regenbogen_mochi_super_rare_wooloo_v2.png",
-    "size_bytes": 507580
+    "size_bytes": 517486
   },
   {
     "id": "extra_blueberry_common_v2",
@@ -998,7 +998,7 @@
     "description": "Bunte Farben und Regenbogenmagie.",
     "image_file": "extra_rainbow_uncommon_v3.webp",
     "source_file": "03_uncommon_v1.webp",
-    "size_bytes": 702192
+    "size_bytes": 715126
   },
   {
     "id": "extra_rainbow_rare_v3",
@@ -1009,7 +1009,7 @@
     "description": "Bunte Farben und Regenbogenmagie.",
     "image_file": "extra_rainbow_rare_v3.webp",
     "source_file": "regenbogen_mochi_rare_std_v1.png",
-    "size_bytes": 577404
+    "size_bytes": 594572
   },
   {
     "id": "extra_rainbow_super_rare_v3",
@@ -1020,7 +1020,7 @@
     "description": "Bunte Farben und Regenbogenmagie.",
     "image_file": "extra_rainbow_super_rare_v3.webp",
     "source_file": "07_super_rare_v1.webp",
-    "size_bytes": 845588
+    "size_bytes": 857320
   },
   {
     "id": "extra_rainbow_ultra_rare_v3",
@@ -1031,7 +1031,7 @@
     "description": "Bunte Farben und Regenbogenmagie.",
     "image_file": "extra_rainbow_ultra_rare_v3.webp",
     "source_file": "09_ultra_rare_v1.webp",
-    "size_bytes": 731962
+    "size_bytes": 736462
   },
   {
     "id": "art_rainbow_v3",
@@ -1064,7 +1064,7 @@
     "description": "Zartrosa, süß und blumig.",
     "image_file": "extra_peach_uncommon_v3.webp",
     "source_file": "pfirsich_script_uncommon_a.webp",
-    "size_bytes": 594578
+    "size_bytes": 602610
   },
   {
     "id": "extra_peach_rare_v3",
@@ -1075,7 +1075,7 @@
     "description": "Zartrosa, süß und blumig.",
     "image_file": "extra_peach_rare_v3.webp",
     "source_file": "pfirsich_mochi_rare_v1.png",
-    "size_bytes": 596082
+    "size_bytes": 608696
   },
   {
     "id": "extra_peach_super_rare_v3",
@@ -1086,7 +1086,7 @@
     "description": "Zartrosa, süß und blumig.",
     "image_file": "extra_peach_super_rare_v3.webp",
     "source_file": "pfirsich_script_super_rare_a.webp",
-    "size_bytes": 542334
+    "size_bytes": 556840
   },
   {
     "id": "extra_peach_ultra_rare_v3",
@@ -1119,7 +1119,7 @@
     "description": "Flauschig, kuschelig und verträumt.",
     "image_file": "extra_mira_common.webp",
     "source_file": "Mira_Fluff_common_20261024_173848_seed638965852.webp",
-    "size_bytes": 513656
+    "size_bytes": 519518
   },
   {
     "id": "extra_mira_uncommon",
@@ -1130,7 +1130,7 @@
     "description": "Flauschig, kuschelig und verträumt.",
     "image_file": "extra_mira_uncommon.webp",
     "source_file": "Mira_Fluff_uncommon_20261024_174014_seed1853888606.webp",
-    "size_bytes": 604298
+    "size_bytes": 614128
   },
   {
     "id": "extra_mira_rare",
@@ -1141,7 +1141,7 @@
     "description": "Flauschig, kuschelig und verträumt.",
     "image_file": "extra_mira_rare.webp",
     "source_file": "Mira_Fluff_rare_20261024_174137_seed1502009980.webp",
-    "size_bytes": 606818
+    "size_bytes": 614000
   },
   {
     "id": "extra_mira_super_rare",
@@ -1152,7 +1152,7 @@
     "description": "Flauschig, kuschelig und verträumt.",
     "image_file": "extra_mira_super_rare.webp",
     "source_file": "Mira_Fluff_super_rare_20261024_174258_seed571981337.webp",
-    "size_bytes": 483430
+    "size_bytes": 491254
   },
   {
     "id": "extra_mira_ultra_rare",
@@ -1163,7 +1163,7 @@
     "description": "Flauschig, kuschelig und verträumt.",
     "image_file": "extra_mira_ultra_rare.webp",
     "source_file": "Mira_Fluff_ultra_rare_20261024_174415_seed1904709936.webp",
-    "size_bytes": 547726
+    "size_bytes": 559904
   },
   {
     "id": "extra_pistachio_common_v2",
@@ -1174,7 +1174,7 @@
     "description": "Weich und süß.",
     "image_file": "extra_pistachio_common_v2.webp",
     "source_file": "Pistachio_Mochi_common_20261024_183852_seed1661164477.png",
-    "size_bytes": 605534
+    "size_bytes": 599244
   },
   {
     "id": "extra_pistachio_uncommon_v2",
@@ -1185,7 +1185,7 @@
     "description": "Ein ruhiger Nachmittag.",
     "image_file": "extra_pistachio_uncommon_v2.webp",
     "source_file": "Pistachio_Mochi_uncommon_20261024_184021_seed1092756393.png",
-    "size_bytes": 573546
+    "size_bytes": 575102
   },
   {
     "id": "extra_pistachio_rare_v2",
@@ -1196,7 +1196,7 @@
     "description": "Sitzt wie angegossen.",
     "image_file": "extra_pistachio_rare_v2.webp",
     "source_file": "Pistachio_Mochi_rare_20261024_184138_seed2096634391.png",
-    "size_bytes": 712446
+    "size_bytes": 704286
   },
   {
     "id": "extra_pistachio_super_rare_v2",
@@ -1207,7 +1207,7 @@
     "description": "Ganz weich.",
     "image_file": "extra_pistachio_super_rare_v2.webp",
     "source_file": "Pistachio_Mochi_super_rare_20261024_184258_seed1844491474.png",
-    "size_bytes": 555336
+    "size_bytes": 550458
   },
   {
     "id": "extra_pistachio_ultra_rare_v2",
@@ -1218,7 +1218,7 @@
     "description": "Kannst du widerstehen?",
     "image_file": "extra_pistachio_ultra_rare_v2.webp",
     "source_file": "Pistachio_Mochi_ultra_rare_20261024_184413_seed1868911165.png",
-    "size_bytes": 580040
+    "size_bytes": 585126
   },
   {
     "id": "turm_super_rare_v3",
@@ -1229,7 +1229,7 @@
     "description": "Gipfelsieg: Turm 10 bezwungen!",
     "image_file": "turm_super_rare_v3.webp",
     "source_file": "Wooloo-chan_super_rare_20261024_191146_seed341025.png",
-    "size_bytes": 654864,
+    "size_bytes": 660166,
     "win_only": true,
     "in_shop": false,
     "in_packs": false,
@@ -1244,7 +1244,7 @@
     "description": "Gipfelsieg: Turm 10 bezwungen!",
     "image_file": "turm_super_rare_v4.webp",
     "source_file": "Wooloo-chan_super_rare_20261024_191146_seed341026.png",
-    "size_bytes": 662626,
+    "size_bytes": 666768,
     "win_only": true,
     "in_shop": false,
     "in_packs": false,
@@ -1259,7 +1259,7 @@
     "description": "Gipfelsieg: Turm 10 bezwungen!",
     "image_file": "turm_super_rare_v5.webp",
     "source_file": "Wooloo-chan_super_rare_20261024_191500_seed341025.png",
-    "size_bytes": 761004,
+    "size_bytes": 752288,
     "win_only": true,
     "in_shop": false,
     "in_packs": false,
@@ -1274,7 +1274,7 @@
     "description": "Eingekuschelt im Nebel.",
     "image_file": "extra_woolcloud_common.webp",
     "source_file": "Woll-Wolke_common_20261025_095315_seed1452798776.webp",
-    "size_bytes": 625134
+    "size_bytes": 616520
   },
   {
     "id": "extra_woolcloud_rare",
@@ -1285,7 +1285,7 @@
     "description": "Der Stoff atmet mit ihr.",
     "image_file": "extra_woolcloud_rare.webp",
     "source_file": "Woll-Wolke_rare_20261025_095550_seed88726432.webp",
-    "size_bytes": 599462
+    "size_bytes": 586948
   },
   {
     "id": "extra_woolcloud_super_rare",
@@ -1296,7 +1296,7 @@
     "description": "Tropfen auf Wolle.",
     "image_file": "extra_woolcloud_super_rare.webp",
     "source_file": "Woll-Wolke_super_rare_20261025_095707_seed2113515797.webp",
-    "size_bytes": 515408
+    "size_bytes": 507092
   },
   {
     "id": "extra_woolcloud_uncommon",
@@ -1307,7 +1307,7 @@
     "description": "Ein warmer Schluck Stille.",
     "image_file": "extra_woolcloud_uncommon.webp",
     "source_file": "Woll-Wolke_uncommon_20261025_095430_seed77769075.webp",
-    "size_bytes": 673738
+    "size_bytes": 672624
   },
   {
     "id": "extra_blueberry_common_v3",
@@ -1318,7 +1318,7 @@
     "description": "Warm eingemummelt.",
     "image_file": "extra_blueberry_common_v3.webp",
     "source_file": "Blaubeer-Mochi_common_20261025_083426_seed1555167479.webp",
-    "size_bytes": 676304
+    "size_bytes": 668748
   },
   {
     "id": "extra_blueberry_rare_v3",
@@ -1329,7 +1329,7 @@
     "description": "Der Stoff kennt ihren Namen.",
     "image_file": "extra_blueberry_rare_v3.webp",
     "source_file": "Blaubeer-Mochi_rare_20261025_083703_seed1429437550.webp",
-    "size_bytes": 675664
+    "size_bytes": 668702
   },
   {
     "id": "extra_blueberry_super_rare_v3",
@@ -1340,7 +1340,7 @@
     "description": "Nur ein Hauch Baumwolle.",
     "image_file": "extra_blueberry_super_rare_v3.webp",
     "source_file": "Blaubeer-Mochi_super_rare_20261025_083820_seed1626071133.webp",
-    "size_bytes": 533464
+    "size_bytes": 527878
   },
   {
     "id": "extra_blueberry_uncommon_v3",
@@ -1351,7 +1351,7 @@
     "description": "Beeren im Vorbeigehen.",
     "image_file": "extra_blueberry_uncommon_v3.webp",
     "source_file": "Blaubeer-Mochi_uncommon_20261025_083546_seed1029874106.webp",
-    "size_bytes": 613718
+    "size_bytes": 610394
   },
   {
     "id": "extra_sakura_common_v2",
@@ -1362,7 +1362,7 @@
     "description": "Blüten unter dem Mantel.",
     "image_file": "extra_sakura_common_v2.webp",
     "source_file": "Sakura-Mochi_common_20261025_085208_seed1609108767.webp",
-    "size_bytes": 510024
+    "size_bytes": 502852
   },
   {
     "id": "extra_sakura_rare_v2",
@@ -1373,7 +1373,7 @@
     "description": "Ein Pfad, ein Blick.",
     "image_file": "extra_sakura_rare_v2.webp",
     "source_file": "Sakura-Mochi_rare_20261025_085429_seed1797968108.webp",
-    "size_bytes": 639700
+    "size_bytes": 632206
   },
   {
     "id": "extra_sakura_super_rare_v2",
@@ -1384,7 +1384,7 @@
     "description": "Tee, noch warm.",
     "image_file": "extra_sakura_super_rare_v2.webp",
     "source_file": "Sakura-Mochi_super_rare_20261025_085543_seed320105776.webp",
-    "size_bytes": 507170
+    "size_bytes": 504998
   },
   {
     "id": "extra_sakura_ultra_rare_v2",
@@ -1395,7 +1395,7 @@
     "description": "Seide hält stand.",
     "image_file": "extra_sakura_ultra_rare_v2.webp",
     "source_file": "Sakura-Mochi_ultra_rare_20261025_085704_seed2077026894.webp",
-    "size_bytes": 622166
+    "size_bytes": 620718
   },
   {
     "id": "extra_sakura_uncommon_v2",
@@ -1406,7 +1406,7 @@
     "description": "Picknick im Blütenregen.",
     "image_file": "extra_sakura_uncommon_v2.webp",
     "source_file": "Sakura-Mochi_uncommon_20261025_085319_seed2102411008.webp",
-    "size_bytes": 545176
+    "size_bytes": 542528
   },
   {
     "id": "extra_stardust_common_v2",
@@ -1417,7 +1417,7 @@
     "description": "Sternenlicht im Kragen.",
     "image_file": "extra_stardust_common_v2.webp",
     "source_file": "Sternenstaub-Mochi_common_20261025_091928_seed833301543.webp",
-    "size_bytes": 572822
+    "size_bytes": 566816
   },
   {
     "id": "extra_stardust_rare_v2",
@@ -1428,7 +1428,7 @@
     "description": "Glitzernde Umlaufbahn.",
     "image_file": "extra_stardust_rare_v2.webp",
     "source_file": "Sternenstaub-Mochi_rare_20261025_092151_seed394745888.webp",
-    "size_bytes": 662702
+    "size_bytes": 652844
   },
   {
     "id": "extra_stardust_super_rare_v2",
@@ -1439,7 +1439,7 @@
     "description": "Schwerelos.",
     "image_file": "extra_stardust_super_rare_v2.webp",
     "source_file": "Sternenstaub-Mochi_super_rare_20261025_092305_seed1676740894.webp",
-    "size_bytes": 667168
+    "size_bytes": 662340
   },
   {
     "id": "extra_stardust_uncommon_v2",
@@ -1450,7 +1450,7 @@
     "description": "Pause auf dem Mond.",
     "image_file": "extra_stardust_uncommon_v2.webp",
     "source_file": "Sternenstaub-Mochi_uncommon_20261025_092039_seed1888165051.webp",
-    "size_bytes": 625102
+    "size_bytes": 613926
   },
   {
     "id": "extra_ube_common_v2",
@@ -1461,7 +1461,7 @@
     "description": "Lila Regenschirm.",
     "image_file": "extra_ube_common_v2.webp",
     "source_file": "Ube-Mochi_common_20261025_091019_seed177957621.webp",
-    "size_bytes": 595478
+    "size_bytes": 589070
   },
   {
     "id": "extra_ube_rare_v2",
@@ -1472,7 +1472,7 @@
     "description": "Neon steht ihr gut.",
     "image_file": "extra_ube_rare_v2.webp",
     "source_file": "Ube-Mochi_rare_20261025_091242_seed275608238.webp",
-    "size_bytes": 616182
+    "size_bytes": 609710
   },
   {
     "id": "extra_ube_super_rare_v2",
@@ -1483,7 +1483,7 @@
     "description": "Ein süßer Happen.",
     "image_file": "extra_ube_super_rare_v2.webp",
     "source_file": "Ube-Mochi_super_rare_20261025_091359_seed1200449922.webp",
-    "size_bytes": 633064
+    "size_bytes": 629368
   },
   {
     "id": "extra_ube_ultra_rare_v2",
@@ -1494,7 +1494,7 @@
     "description": "Heißer Dampf, kühles Lächeln.",
     "image_file": "extra_ube_ultra_rare_v2.webp",
     "source_file": "Ube-Mochi_ultra_rare_20261025_091522_seed950368023.webp",
-    "size_bytes": 501864
+    "size_bytes": 513480
   },
   {
     "id": "extra_ube_uncommon_v2",
@@ -1505,7 +1505,7 @@
     "description": "Pfützen im Park.",
     "image_file": "extra_ube_uncommon_v2.webp",
     "source_file": "Ube-Mochi_uncommon_20261025_091130_seed971543826.webp",
-    "size_bytes": 595010
+    "size_bytes": 591252
   },
   {
     "id": "extra_cloud_common_v2",
@@ -1516,7 +1516,7 @@
     "description": "Wolkenkragen.",
     "image_file": "extra_cloud_common_v2.webp",
     "source_file": "Wolken-Mochi_common_20261025_084328_seed1438645368.webp",
-    "size_bytes": 598392
+    "size_bytes": 593690
   },
   {
     "id": "extra_cloud_rare_v2",
@@ -1527,7 +1527,7 @@
     "description": "Über den Dächern.",
     "image_file": "extra_cloud_rare_v2.webp",
     "source_file": "Wolken-Mochi_rare_20261025_084608_seed1697539399.webp",
-    "size_bytes": 525022
+    "size_bytes": 515042
   },
   {
     "id": "extra_cloud_super_rare_v3",
@@ -1538,7 +1538,7 @@
     "description": "Federleicht.",
     "image_file": "extra_cloud_super_rare_v3.webp",
     "source_file": "Wolken-Mochi_super_rare_20261025_084725_seed1670692909.webp",
-    "size_bytes": 515166
+    "size_bytes": 512370
   },
   {
     "id": "extra_cloud_ultra_rare_v3",
@@ -1549,7 +1549,7 @@
     "description": "Auf Zehenspitzen.",
     "image_file": "extra_cloud_ultra_rare_v3.webp",
     "source_file": "Wolken-Mochi_ultra_rare_20261025_084835_seed1767501446.webp",
-    "size_bytes": 581610
+    "size_bytes": 577640
   },
   {
     "id": "extra_cloud_uncommon_v2",
@@ -1560,7 +1560,7 @@
     "description": "Ein Windhauch bleibt.",
     "image_file": "extra_cloud_uncommon_v2.webp",
     "source_file": "Wolken-Mochi_uncommon_20261025_084451_seed698473630.webp",
-    "size_bytes": 482688
+    "size_bytes": 481358
   },
   {
     "id": "extra_yuzu_common_v2",
@@ -1571,7 +1571,7 @@
     "description": "Gelbes Leuchten.",
     "image_file": "extra_yuzu_common_v2.webp",
     "source_file": "Yuzu-Mochi_common_20261025_090119_seed203191525.webp",
-    "size_bytes": 741732
+    "size_bytes": 739238
   },
   {
     "id": "extra_yuzu_rare_v2",
@@ -1582,7 +1582,7 @@
     "description": "Eng wie Sonnenschein.",
     "image_file": "extra_yuzu_rare_v2.webp",
     "source_file": "Yuzu-Mochi_rare_20261025_090356_seed1184212221.webp",
-    "size_bytes": 565378
+    "size_bytes": 553762
   },
   {
     "id": "extra_yuzu_super_rare_v2",
@@ -1593,7 +1593,7 @@
     "description": "Frisch geschält.",
     "image_file": "extra_yuzu_super_rare_v2.webp",
     "source_file": "Yuzu-Mochi_super_rare_20261025_090510_seed633395675.webp",
-    "size_bytes": 517712
+    "size_bytes": 517894
   },
   {
     "id": "extra_yuzu_ultra_rare_v2",
@@ -1604,7 +1604,7 @@
     "description": "Säure auf der Haut.",
     "image_file": "extra_yuzu_ultra_rare_v2.webp",
     "source_file": "Yuzu-Mochi_ultra_rare_20261025_090628_seed604106830.webp",
-    "size_bytes": 559950
+    "size_bytes": 554816
   },
   {
     "id": "extra_yuzu_uncommon_v2",
@@ -1615,7 +1615,7 @@
     "description": "Zitrus am Nachmittag.",
     "image_file": "extra_yuzu_uncommon_v2.webp",
     "source_file": "Yuzu-Mochi_uncommon_20261025_090242_seed1263374580.webp",
-    "size_bytes": 589386
+    "size_bytes": 583270
   },
   {
     "id": "art_einiges_karte_v1",
@@ -1824,7 +1824,7 @@
     "description": "Rakete Steht",
     "image_file": "extra_einiges_sternenstaub_mochi_ultra_rare_v1.webp",
     "source_file": "einiges_Sternenstaub-Mochi_ultra_rare_20261025_092428_seed1126066160.webp",
-    "size_bytes": 640040
+    "size_bytes": 640742
   },
   {
     "id": "extra_wollwolke_woll_wolke_ultra_rare_v1",
@@ -1835,7 +1835,7 @@
     "description": "Slide in",
     "image_file": "extra_wollwolke_woll_wolke_ultra_rare_v1.webp",
     "source_file": "WollWolke_Woll-Wolke_ultra_rare_20261025_095819_seed103565998.webp",
-    "size_bytes": 519402
+    "size_bytes": 512420
   },
   {
     "id": "wix_bananen_mochi_v1",
@@ -1868,7 +1868,7 @@
     "description": "Ganz schön feucht heute...",
     "image_file": "extra_bananen_mochi_ultra_rare_v1.webp",
     "source_file": "Bananen-Mochi_ultra_rare_20261025_123115_seed681775228.webp",
-    "size_bytes": 503486
+    "size_bytes": 501128
   },
   {
     "id": "extra_bananen_mochi_super_rare_v1",
@@ -1879,7 +1879,7 @@
     "description": "Süß und klebrig.",
     "image_file": "extra_bananen_mochi_super_rare_v1.webp",
     "source_file": "Bananen-Mochi_super_rare_20261025_122946_seed195628513.webp",
-    "size_bytes": 515282
+    "size_bytes": 503680
   },
   {
     "id": "extra_bananen_mochi_rare_v1",
@@ -1890,7 +1890,7 @@
     "description": "Krumm, aber perfekt.",
     "image_file": "extra_bananen_mochi_rare_v1.webp",
     "source_file": "Bananen-Mochi_rare_20261025_122829_seed2034170718.webp",
-    "size_bytes": 665336
+    "size_bytes": 668948
   },
   {
     "id": "extra_bananen_mochi_uncommon_v1",
@@ -1901,7 +1901,7 @@
     "description": "Vitamin B für die Seele.",
     "image_file": "extra_bananen_mochi_uncommon_v1.webp",
     "source_file": "Bananen-Mochi_uncommon_20261025_122712_seed1972648753.webp",
-    "size_bytes": 587386
+    "size_bytes": 587346
   },
   {
     "id": "extra_bananen_mochi_common_v1",
@@ -1912,7 +1912,7 @@
     "description": "Hallo? Banane hier!",
     "image_file": "extra_bananen_mochi_common_v1.webp",
     "source_file": "Bananen-Mochi_common_20261025_122551_seed1936666881.webp",
-    "size_bytes": 695180
+    "size_bytes": 682142
   },
   {
     "id": "wix_woll_wolke_v1",
@@ -1945,7 +1945,7 @@
     "description": "",
     "image_file": "extra_woll_wolke_ultra_rare_v1.webp",
     "source_file": "Woll-Wolke_ultra_rare_20261025_095819_seed103565998.webp",
-    "size_bytes": 495600
+    "size_bytes": 493264
   },
   {
     "id": "wix_strawberry_mochi_v1",
@@ -1978,7 +1978,7 @@
     "description": "Erdbeer-Rot",
     "image_file": "extra_strawberry_mochi_ultra_rare_v1.webp",
     "source_file": "Strawberry_Mochi_ultra_rare_20261025_171945_seed194987964.webp",
-    "size_bytes": 508752
+    "size_bytes": 487382
   },
   {
     "id": "extra_strawberry_mochi_super_rare_v1",
@@ -1989,7 +1989,7 @@
     "description": "Reumütig",
     "image_file": "extra_strawberry_mochi_super_rare_v1.webp",
     "source_file": "Strawberry_Mochi_super_rare_20261025_171834_seed784812700.webp",
-    "size_bytes": 530904
+    "size_bytes": 529126
   },
   {
     "id": "extra_strawberry_mochi_rare_v1",
@@ -2000,7 +2000,7 @@
     "description": "Zielscheibe",
     "image_file": "extra_strawberry_mochi_rare_v1.webp",
     "source_file": "Strawberry_Mochi_rare_20261025_171722_seed1711202293.webp",
-    "size_bytes": 579278
+    "size_bytes": 573868
   },
   {
     "id": "extra_strawberry_mochi_uncommon_v1",
@@ -2011,7 +2011,7 @@
     "description": "Fleißiges Bücken",
     "image_file": "extra_strawberry_mochi_uncommon_v1.webp",
     "source_file": "Strawberry_Mochi_uncommon_20261025_171611_seed679536045.webp",
-    "size_bytes": 587032
+    "size_bytes": 586114
   },
   {
     "id": "extra_strawberry_mochi_common_v1",
@@ -2022,7 +2022,7 @@
     "description": "Zuckersüß verpackt",
     "image_file": "extra_strawberry_mochi_common_v1.webp",
     "source_file": "Strawberry_Mochi_common_20261025_171448_seed1900613818.webp",
-    "size_bytes": 592164
+    "size_bytes": 588542
   },
   {
     "id": "wix_yuzu_v1",
@@ -2055,7 +2055,7 @@
     "description": "Zu Spät",
     "image_file": "extra_yuzu_ultra_rare_v3.webp",
     "source_file": "Yuzu_ultra_rare_20261025_171109_seed1565928719.webp",
-    "size_bytes": 630760
+    "size_bytes": 625776
   },
   {
     "id": "extra_yuzu_super_rare_v3",
@@ -2066,7 +2066,7 @@
     "description": "Süße Verlegenheit",
     "image_file": "extra_yuzu_super_rare_v3.webp",
     "source_file": "Yuzu_super_rare_20261025_170946_seed477272077.webp",
-    "size_bytes": 576786
+    "size_bytes": 572778
   },
   {
     "id": "extra_yuzu_rare_v3",
@@ -2077,7 +2077,7 @@
     "description": "Am Limit",
     "image_file": "extra_yuzu_rare_v3.webp",
     "source_file": "Yuzu_rare_20261025_170835_seed518902820.webp",
-    "size_bytes": 749384
+    "size_bytes": 735406
   },
   {
     "id": "extra_yuzu_uncommon_v3",
@@ -2088,7 +2088,7 @@
     "description": "Saures Glas",
     "image_file": "extra_yuzu_uncommon_v3.webp",
     "source_file": "Yuzu_uncommon_20261025_170724_seed559819957.webp",
-    "size_bytes": 503058
+    "size_bytes": 487956
   },
   {
     "id": "extra_yuzu_common_v3",
@@ -2906,7 +2906,7 @@
     "image_file": "art_esdeath_v1.webp",
     "source_file": "esdeath_9224095.png",
     "pack": "anime_anfall",
-    "size_bytes": 371714
+    "size_bytes": 432652
   },
   {
     "id": "extra_esdeath_ultra_rare_v1",
@@ -2930,7 +2930,7 @@
     "image_file": "extra_esdeath_super_rare_v1.webp",
     "source_file": "esdeath_7400959.png",
     "pack": "anime_anfall",
-    "size_bytes": 607484
+    "size_bytes": 762358
   },
   {
     "id": "extra_esdeath_rare_v1",
@@ -3086,7 +3086,7 @@
     "image_file": "extra_frieren_rare_v1.webp",
     "source_file": "Frieren_rare_20261115_172330_seed2026250808.webp",
     "pack": "anime_anfall",
-    "size_bytes": 576732
+    "size_bytes": 567570
   },
   {
     "id": "extra_frieren_uncommon_v1",
@@ -3098,7 +3098,7 @@
     "image_file": "extra_frieren_uncommon_v1.webp",
     "source_file": "Frieren_uncommon_20261115_172158_seed365579212.webp",
     "pack": "anime_anfall",
-    "size_bytes": 632896
+    "size_bytes": 627108
   },
   {
     "id": "wix_marin_kitagawa_v1",
@@ -3134,7 +3134,7 @@
     "image_file": "extra_marin_kitagawa_ultra_rare_v1.webp",
     "source_file": "Marin_Kitagawa_ultra_rare_20261115_171754_seed602209356.webp",
     "pack": "anime_anfall",
-    "size_bytes": 499152
+    "size_bytes": 505570
   },
   {
     "id": "extra_marin_kitagawa_super_rare_v1",
@@ -3146,7 +3146,7 @@
     "image_file": "extra_marin_kitagawa_super_rare_v1.webp",
     "source_file": "Marin_Kitagawa_super_rare_20261115_171634_seed1136377124.webp",
     "pack": "anime_anfall",
-    "size_bytes": 499610
+    "size_bytes": 495234
   },
   {
     "id": "extra_marin_kitagawa_rare_v1",
@@ -3158,7 +3158,7 @@
     "image_file": "extra_marin_kitagawa_rare_v1.webp",
     "source_file": "Marin_Kitagawa_rare_20261115_171511_seed1690817420.webp",
     "pack": "anime_anfall",
-    "size_bytes": 439334
+    "size_bytes": 438536
   },
   {
     "id": "extra_marin_kitagawa_uncommon_v1",
@@ -3170,7 +3170,7 @@
     "image_file": "extra_marin_kitagawa_uncommon_v1.webp",
     "source_file": "Marin_Kitagawa_uncommon_20261115_171335_seed1964233961.webp",
     "pack": "anime_anfall",
-    "size_bytes": 549828
+    "size_bytes": 543686
   },
   {
     "id": "wix_yor_forger_v1",
@@ -3206,7 +3206,7 @@
     "image_file": "extra_yor_forger_ultra_rare_v1.webp",
     "source_file": "Yor_Forger_ultra_rare_20261115_170934_seed355263638.webp",
     "pack": "anime_anfall",
-    "size_bytes": 580030
+    "size_bytes": 573836
   },
   {
     "id": "extra_yor_forger_super_rare_v1",
@@ -3218,7 +3218,7 @@
     "image_file": "extra_yor_forger_super_rare_v1.webp",
     "source_file": "Yor_Forger_super_rare_20261115_170811_seed601058460.webp",
     "pack": "anime_anfall",
-    "size_bytes": 493338
+    "size_bytes": 484962
   },
   {
     "id": "extra_yor_forger_rare_v1",
@@ -3230,7 +3230,7 @@
     "image_file": "extra_yor_forger_rare_v1.webp",
     "source_file": "Yor_Forger_rare_20261115_170653_seed777569197.webp",
     "pack": "anime_anfall",
-    "size_bytes": 506118
+    "size_bytes": 510578
   },
   {
     "id": "extra_yor_forger_uncommon_v1",
@@ -3242,7 +3242,7 @@
     "image_file": "extra_yor_forger_uncommon_v1.webp",
     "source_file": "Yor_Forger_uncommon_20261115_170515_seed2014176274.webp",
     "pack": "anime_anfall",
-    "size_bytes": 480066
+    "size_bytes": 476132
   },
   {
     "id": "wix_makima_v1",
@@ -3278,7 +3278,7 @@
     "image_file": "extra_makima_ultra_rare_v1.webp",
     "source_file": "Makima_ultra_rare_20261115_170114_seed1668562867.webp",
     "pack": "anime_anfall",
-    "size_bytes": 530452
+    "size_bytes": 507032
   },
   {
     "id": "extra_makima_super_rare_v1",
@@ -3290,7 +3290,7 @@
     "image_file": "extra_makima_super_rare_v1.webp",
     "source_file": "Makima_super_rare_20261115_165945_seed1563314633.webp",
     "pack": "anime_anfall",
-    "size_bytes": 472516
+    "size_bytes": 472132
   },
   {
     "id": "extra_makima_rare_v1",
@@ -3302,7 +3302,7 @@
     "image_file": "extra_makima_rare_v1.webp",
     "source_file": "Makima_rare_20261115_165827_seed1194816078.webp",
     "pack": "anime_anfall",
-    "size_bytes": 440186
+    "size_bytes": 440756
   },
   {
     "id": "extra_makima_uncommon_v1",
@@ -3314,7 +3314,7 @@
     "image_file": "extra_makima_uncommon_v1.webp",
     "source_file": "Makima_uncommon_20261115_165649_seed1794816290.webp",
     "pack": "anime_anfall",
-    "size_bytes": 499884
+    "size_bytes": 495978
   },
   {
     "id": "wix_rangiku_matsumoto_v1",
@@ -3350,7 +3350,7 @@
     "image_file": "extra_rangiku_matsumoto_ultra_rare_v1.webp",
     "source_file": "Rangiku_Matsumoto_ultra_rare_20261115_165245_seed1471391358.webp",
     "pack": "anime_anfall",
-    "size_bytes": 596398
+    "size_bytes": 593656
   },
   {
     "id": "extra_rangiku_matsumoto_super_rare_v1",
@@ -3362,7 +3362,7 @@
     "image_file": "extra_rangiku_matsumoto_super_rare_v1.webp",
     "source_file": "Rangiku_Matsumoto_super_rare_20261115_165128_seed1230241165.webp",
     "pack": "anime_anfall",
-    "size_bytes": 526436
+    "size_bytes": 522552
   },
   {
     "id": "extra_rangiku_matsumoto_rare_v1",
@@ -3374,7 +3374,7 @@
     "image_file": "extra_rangiku_matsumoto_rare_v1.webp",
     "source_file": "Rangiku_Matsumoto_rare_20261115_165011_seed1422360106.webp",
     "pack": "anime_anfall",
-    "size_bytes": 538340
+    "size_bytes": 533670
   },
   {
     "id": "extra_rangiku_matsumoto_uncommon_v1",
@@ -3386,7 +3386,7 @@
     "image_file": "extra_rangiku_matsumoto_uncommon_v1.webp",
     "source_file": "Rangiku_Matsumoto_uncommon_20261115_164836_seed1256337299.webp",
     "pack": "anime_anfall",
-    "size_bytes": 530104
+    "size_bytes": 529178
   },
   {
     "id": "wix_yoruichi_shihouin_v1",
@@ -3422,7 +3422,7 @@
     "image_file": "extra_yoruichi_shihouin_ultra_rare_v1.webp",
     "source_file": "Yoruichi_Shihouin_ultra_rare_20261115_164428_seed2099520672.webp",
     "pack": "anime_anfall",
-    "size_bytes": 505822
+    "size_bytes": 511174
   },
   {
     "id": "extra_yoruichi_shihouin_super_rare_v1",
@@ -3434,7 +3434,7 @@
     "image_file": "extra_yoruichi_shihouin_super_rare_v1.webp",
     "source_file": "Yoruichi_Shihouin_super_rare_20261115_164308_seed997555553.webp",
     "pack": "anime_anfall",
-    "size_bytes": 479738
+    "size_bytes": 485114
   },
   {
     "id": "extra_yoruichi_shihouin_rare_v1",
@@ -3446,7 +3446,7 @@
     "image_file": "extra_yoruichi_shihouin_rare_v1.webp",
     "source_file": "Yoruichi_Shihouin_rare_20261115_164139_seed752206178.webp",
     "pack": "anime_anfall",
-    "size_bytes": 456318
+    "size_bytes": 448220
   },
   {
     "id": "extra_yoruichi_shihouin_uncommon_v1",
@@ -3458,7 +3458,7 @@
     "image_file": "extra_yoruichi_shihouin_uncommon_v1.webp",
     "source_file": "Yoruichi_Shihouin_uncommon_20261115_163930_seed1677237424.webp",
     "pack": "anime_anfall",
-    "size_bytes": 448524
+    "size_bytes": 447080
   },
   {
     "id": "wix_taiga_aisaka_v1",
@@ -3494,7 +3494,7 @@
     "image_file": "extra_taiga_aisaka_ultra_rare_v1.webp",
     "source_file": "Taiga_Aisaka_ultra_rare_20261108_184047_seed687516129.webp",
     "pack": "anime_anfall",
-    "size_bytes": 567032
+    "size_bytes": 552242
   },
   {
     "id": "extra_taiga_aisaka_super_rare_v1",
@@ -3506,7 +3506,7 @@
     "image_file": "extra_taiga_aisaka_super_rare_v1.webp",
     "source_file": "Taiga_Aisaka_super_rare_20261108_183837_seed1362292740.webp",
     "pack": "anime_anfall",
-    "size_bytes": 504454
+    "size_bytes": 501488
   },
   {
     "id": "extra_taiga_aisaka_rare_v1",
@@ -3518,7 +3518,7 @@
     "image_file": "extra_taiga_aisaka_rare_v1.webp",
     "source_file": "Taiga_Aisaka_rare_20261108_183649_seed1273208317.webp",
     "pack": "anime_anfall",
-    "size_bytes": 471320
+    "size_bytes": 469612
   },
   {
     "id": "extra_taiga_aisaka_uncommon_v1",
@@ -3530,7 +3530,7 @@
     "image_file": "extra_taiga_aisaka_uncommon_v1.webp",
     "source_file": "Taiga_Aisaka_uncommon_20261108_183447_seed1840568537.webp",
     "pack": "anime_anfall",
-    "size_bytes": 561812
+    "size_bytes": 555388
   },
   {
     "id": "extra_mei_mei_uncommon_v1",
@@ -3542,7 +3542,7 @@
     "image_file": "extra_mei_mei_uncommon_v1.webp",
     "source_file": "mei_mei_jujutsu_kaisen_5428591.png",
     "pack": "anime_anfall",
-    "size_bytes": 419826,
+    "size_bytes": 395938,
     "prev_source_files": [
       "Mei_Mei_uncommon_20261222_204229_seed564104356.webp"
     ]
@@ -3557,7 +3557,7 @@
     "image_file": "extra_shizuku_rare_v1.webp",
     "source_file": "Shizuku_rare_20261222_203631_seed1921234956.webp",
     "pack": "anime_anfall",
-    "size_bytes": 451838
+    "size_bytes": 449840
   },
   {
     "id": "extra_shizuku_uncommon_v1",
@@ -3569,7 +3569,7 @@
     "image_file": "extra_shizuku_uncommon_v1.webp",
     "source_file": "Shizuku_uncommon_20261222_203501_seed752969298.webp",
     "pack": "anime_anfall",
-    "size_bytes": 439880
+    "size_bytes": 437498
   },
   {
     "id": "extra_shizuku_common_v1",
@@ -3581,7 +3581,7 @@
     "image_file": "extra_shizuku_common_v1.webp",
     "source_file": "Shizuku_common_20261222_203328_seed1643845352.webp",
     "pack": "anime_anfall",
-    "size_bytes": 535774
+    "size_bytes": 523988
   },
   {
     "id": "wix_uebel_v1",
@@ -3593,7 +3593,7 @@
     "image_file": "wix_uebel_v1.webp",
     "source_file": "ubel_sousou_no_frieren_9785358.png",
     "pack": "anime_anfall",
-    "size_bytes": 504398
+    "size_bytes": 546152
   },
   {
     "id": "art_uebel_v1",
@@ -3605,7 +3605,7 @@
     "image_file": "art_uebel_v1.webp",
     "source_file": "ubel_sousou_no_frieren_7411789.png",
     "pack": "anime_anfall",
-    "size_bytes": 460094
+    "size_bytes": 487926
   },
   {
     "id": "extra_uebel_ultra_rare_v1",
@@ -3617,7 +3617,7 @@
     "image_file": "extra_uebel_ultra_rare_v1.webp",
     "source_file": "Übel_ultra_rare_20261222_202847_seed1337342158.webp",
     "pack": "anime_anfall",
-    "size_bytes": 434966
+    "size_bytes": 429442
   },
   {
     "id": "extra_uebel_super_rare_v1",
@@ -3629,7 +3629,7 @@
     "image_file": "extra_uebel_super_rare_v1.webp",
     "source_file": "Übel_super_rare_20261222_202710_seed1679266157.webp",
     "pack": "anime_anfall",
-    "size_bytes": 532052
+    "size_bytes": 523098
   },
   {
     "id": "extra_uebel_super_rare_v2",
@@ -3641,7 +3641,7 @@
     "image_file": "extra_uebel_super_rare_v2.webp",
     "source_file": "Screenshot 2026-12-28 114954.png",
     "pack": "anime_anfall",
-    "size_bytes": 401438,
+    "size_bytes": 396772,
     "prev_source_files": [
       "ubel_sousou_no_frieren_7354149.png"
     ]
@@ -3656,7 +3656,7 @@
     "image_file": "extra_uebel_rare_v1.webp",
     "source_file": "ubel_sousou_no_frieren_7384703.png",
     "pack": "anime_anfall",
-    "size_bytes": 352990
+    "size_bytes": 299642
   },
   {
     "id": "extra_uebel_uncommon_v1",
@@ -3668,7 +3668,7 @@
     "image_file": "extra_uebel_uncommon_v1.webp",
     "source_file": "ubel_sousou_no_frieren_7343794.png",
     "pack": "anime_anfall",
-    "size_bytes": 398630
+    "size_bytes": 380744
   },
   {
     "id": "extra_uebel_common_v1",
@@ -3680,7 +3680,7 @@
     "image_file": "extra_uebel_common_v1.webp",
     "source_file": "Übel_common_20261222_202100_seed1648811746.webp",
     "pack": "anime_anfall",
-    "size_bytes": 521040
+    "size_bytes": 510838
   },
   {
     "id": "wix_lucy_v1",
@@ -3692,7 +3692,7 @@
     "image_file": "wix_lucy_v1.webp",
     "source_file": "lucy_cyberpunk_5760123.png",
     "pack": "anime_anfall",
-    "size_bytes": 813362
+    "size_bytes": 953066
   },
   {
     "id": "art_lucy_v1",
@@ -3704,7 +3704,7 @@
     "image_file": "art_lucy_v1.webp",
     "source_file": "lucy_cyberpunk_9252102.png",
     "pack": "anime_anfall",
-    "size_bytes": 462768
+    "size_bytes": 505824
   },
   {
     "id": "extra_lucy_ultra_rare_v1",
@@ -3716,7 +3716,7 @@
     "image_file": "extra_lucy_ultra_rare_v1.webp",
     "source_file": "lucy_cyberpunk_6302756.png",
     "pack": "anime_anfall",
-    "size_bytes": 377544
+    "size_bytes": 342124
   },
   {
     "id": "extra_lucy_super_rare_v1",
@@ -3728,7 +3728,7 @@
     "image_file": "extra_lucy_super_rare_v1.webp",
     "source_file": "Lucy_super_rare_20261222_201403_seed1370794190.webp",
     "pack": "anime_anfall",
-    "size_bytes": 677416
+    "size_bytes": 670206
   },
   {
     "id": "extra_lucy_super_rare_v2",
@@ -3740,7 +3740,7 @@
     "image_file": "extra_lucy_super_rare_v2.webp",
     "source_file": "Lucy_super_rare_20261222_201229_seed1519789664.webp",
     "pack": "anime_anfall",
-    "size_bytes": 606636
+    "size_bytes": 586354
   },
   {
     "id": "extra_lucy_rare_v1",
@@ -3752,7 +3752,7 @@
     "image_file": "extra_lucy_rare_v1.webp",
     "source_file": "Lucy_rare_20261222_201053_seed2119510792.webp",
     "pack": "anime_anfall",
-    "size_bytes": 606416
+    "size_bytes": 583218
   },
   {
     "id": "extra_lucy_uncommon_v1",
@@ -3764,7 +3764,7 @@
     "image_file": "extra_lucy_uncommon_v1.webp",
     "source_file": "Lucy_uncommon_20261222_200910_seed345500591.webp",
     "pack": "anime_anfall",
-    "size_bytes": 604728
+    "size_bytes": 596634
   },
   {
     "id": "extra_lucy_common_v1",
@@ -3776,7 +3776,7 @@
     "image_file": "extra_lucy_common_v1.webp",
     "source_file": "Lucy_common_20261222_200719_seed1410315164.webp",
     "pack": "anime_anfall",
-    "size_bytes": 601134
+    "size_bytes": 590206
   },
   {
     "id": "wix_reze_v1",
@@ -3812,7 +3812,7 @@
     "image_file": "extra_reze_ultra_rare_v1.webp",
     "source_file": "reze_chainsaw_man_6381312.png",
     "pack": "anime_anfall",
-    "size_bytes": 439318
+    "size_bytes": 450196
   },
   {
     "id": "extra_reze_super_rare_v1",
@@ -3824,7 +3824,7 @@
     "image_file": "extra_reze_super_rare_v1.webp",
     "source_file": "Reze_super_rare_20261222_200054_seed918662222.webp",
     "pack": "anime_anfall",
-    "size_bytes": 427270
+    "size_bytes": 432136
   },
   {
     "id": "extra_reze_super_rare_v2",
@@ -3836,7 +3836,7 @@
     "image_file": "extra_reze_super_rare_v2.webp",
     "source_file": "Reze_super_rare_20261222_195920_seed2091126974.webp",
     "pack": "anime_anfall",
-    "size_bytes": 500006
+    "size_bytes": 485522
   },
   {
     "id": "extra_reze_rare_v1",
@@ -3848,7 +3848,7 @@
     "image_file": "extra_reze_rare_v1.webp",
     "source_file": "Reze_rare_20261222_195743_seed1733700816.webp",
     "pack": "anime_anfall",
-    "size_bytes": 424502
+    "size_bytes": 425242
   },
   {
     "id": "extra_reze_uncommon_v1",
@@ -3860,7 +3860,7 @@
     "image_file": "extra_reze_uncommon_v1.webp",
     "source_file": "Reze_uncommon_20261222_195609_seed2071455314.webp",
     "pack": "anime_anfall",
-    "size_bytes": 420768
+    "size_bytes": 418878
   },
   {
     "id": "extra_reze_common_v1",
@@ -3872,7 +3872,7 @@
     "image_file": "extra_reze_common_v1.webp",
     "source_file": "Reze_common_20261222_195433_seed1520151086.webp",
     "pack": "anime_anfall",
-    "size_bytes": 502358
+    "size_bytes": 497022
   },
   {
     "id": "wix_touka_kirishima_v1",
@@ -3884,7 +3884,7 @@
     "image_file": "wix_touka_kirishima_v1.webp",
     "source_file": "kirishima_touka_5424922.png",
     "pack": "anime_anfall",
-    "size_bytes": 308326
+    "size_bytes": 310902
   },
   {
     "id": "art_touka_kirishima_v1",
@@ -3908,7 +3908,7 @@
     "image_file": "extra_touka_kirishima_ultra_rare_v1.webp",
     "source_file": "kirishima_touka_8220660.png",
     "pack": "anime_anfall",
-    "size_bytes": 412578,
+    "size_bytes": 391920,
     "prev_source_files": [
       "Touka_Kirishima_ultra_rare_20261222_194944_seed1194837516.webp"
     ]
@@ -3923,7 +3923,7 @@
     "image_file": "extra_touka_kirishima_super_rare_v1.webp",
     "source_file": "Touka_Kirishima_super_rare_20261222_194810_seed1944793515.webp",
     "pack": "anime_anfall",
-    "size_bytes": 470266
+    "size_bytes": 471812
   },
   {
     "id": "extra_touka_kirishima_super_rare_v2",
@@ -3935,7 +3935,7 @@
     "image_file": "extra_touka_kirishima_super_rare_v2.webp",
     "source_file": "Touka_Kirishima_super_rare_20261222_194627_seed704834928.webp",
     "pack": "anime_anfall",
-    "size_bytes": 618758
+    "size_bytes": 609282
   },
   {
     "id": "extra_touka_kirishima_rare_v1",
@@ -3947,7 +3947,7 @@
     "image_file": "extra_touka_kirishima_rare_v1.webp",
     "source_file": "kirishima_touka_8047457.png",
     "pack": "anime_anfall",
-    "size_bytes": 824860
+    "size_bytes": 840406
   },
   {
     "id": "extra_touka_kirishima_uncommon_v1",
@@ -3959,7 +3959,7 @@
     "image_file": "extra_touka_kirishima_uncommon_v1.webp",
     "source_file": "kirishima_touka_2939058.png",
     "pack": "anime_anfall",
-    "size_bytes": 379080
+    "size_bytes": 348840
   },
   {
     "id": "extra_touka_kirishima_common_v1",
@@ -3971,7 +3971,7 @@
     "image_file": "extra_touka_kirishima_common_v1.webp",
     "source_file": "Touka_Kirishima_common_20261222_194113_seed311796578.webp",
     "pack": "anime_anfall",
-    "size_bytes": 439754
+    "size_bytes": 439940
   },
   {
     "id": "wix_yamada_v1",
@@ -3983,7 +3983,7 @@
     "image_file": "wix_yamada_v1.webp",
     "source_file": "yamada_super_no_ura_de_yani_suu_futari_9203882.png",
     "pack": "anime_anfall",
-    "size_bytes": 416180
+    "size_bytes": 418688
   },
   {
     "id": "art_yamada_v1",
@@ -3995,7 +3995,7 @@
     "image_file": "art_yamada_v1.webp",
     "source_file": "yamada_super_no_ura_de_yani_suu_futari_5971531.png",
     "pack": "anime_anfall",
-    "size_bytes": 586736
+    "size_bytes": 653762
   },
   {
     "id": "extra_yamada_ultra_rare_v1",
@@ -4007,7 +4007,7 @@
     "image_file": "extra_yamada_ultra_rare_v1.webp",
     "source_file": "yamada_super_no_ura_de_yani_suu_futari_12204851.png",
     "pack": "anime_anfall",
-    "size_bytes": 424246
+    "size_bytes": 423682
   },
   {
     "id": "extra_yamada_super_rare_v1",
@@ -4019,7 +4019,7 @@
     "image_file": "extra_yamada_super_rare_v1.webp",
     "source_file": "Yamada_super_rare_20261222_193435_seed1079922649.webp",
     "pack": "anime_anfall",
-    "size_bytes": 588960
+    "size_bytes": 583310
   },
   {
     "id": "extra_yamada_super_rare_v2",
@@ -4031,7 +4031,7 @@
     "image_file": "extra_yamada_super_rare_v2.webp",
     "source_file": "yamada_super_no_ura_de_yani_suu_futari_11638040.png",
     "pack": "anime_anfall",
-    "size_bytes": 378590
+    "size_bytes": 383210
   },
   {
     "id": "extra_yamada_rare_v1",
@@ -4043,7 +4043,7 @@
     "image_file": "extra_yamada_rare_v1.webp",
     "source_file": "super_no_ura_de_yani_suu_futari_11677333.png",
     "pack": "anime_anfall",
-    "size_bytes": 463318
+    "size_bytes": 457340
   },
   {
     "id": "extra_yamada_uncommon_v1",
@@ -4055,7 +4055,7 @@
     "image_file": "extra_yamada_uncommon_v1.webp",
     "source_file": "super_no_ura_de_yani_suu_futari_11630479.png",
     "pack": "anime_anfall",
-    "size_bytes": 460976
+    "size_bytes": 428744
   },
   {
     "id": "extra_yamada_common_v1",
@@ -4067,7 +4067,7 @@
     "image_file": "extra_yamada_common_v1.webp",
     "source_file": "super_no_ura_de_yani_suu_futari_12084648.png",
     "pack": "anime_anfall",
-    "size_bytes": 660996
+    "size_bytes": 737176
   },
   {
     "id": "art_fsthiccpresettest_v1",
@@ -4090,7 +4090,7 @@
     "description": "Heimliche Schwäche",
     "image_file": "extra_boa_hancock_super_rare_v1.webp",
     "source_file": "Boa_Hancock_super_rare_20261224_203811_seed1773373292.webp",
-    "size_bytes": 624018
+    "size_bytes": 615762
   },
   {
     "id": "extra_boa_hancock_rare_v1",
@@ -4101,7 +4101,7 @@
     "description": "Unantastbar",
     "image_file": "extra_boa_hancock_rare_v1.webp",
     "source_file": "Boa_Hancock_rare_20261224_203625_seed947785342.webp",
-    "size_bytes": 631846
+    "size_bytes": 586772
   },
   {
     "id": "extra_boa_hancock_uncommon_v1",
@@ -4112,7 +4112,7 @@
     "description": "Schlangenkaiserin",
     "image_file": "extra_boa_hancock_uncommon_v1.webp",
     "source_file": "Boa_Hancock_uncommon_20261224_203415_seed1104846964.webp",
-    "size_bytes": 533956
+    "size_bytes": 522172
   },
   {
     "id": "extra_boa_hancock_common_v1",
@@ -4123,7 +4123,7 @@
     "description": "Hoheit",
     "image_file": "extra_boa_hancock_common_v1.webp",
     "source_file": "Boa_Hancock_common_20261224_203230_seed614832885.webp",
-    "size_bytes": 524842
+    "size_bytes": 506498
   },
   {
     "id": "wix_nico_robin_v1",
@@ -4156,7 +4156,7 @@
     "description": "Verbotenes Wissen",
     "image_file": "extra_nico_robin_ultra_rare_v1.webp",
     "source_file": "Nico_Robin_ultra_rare_20261224_202652_seed2098496943.webp",
-    "size_bytes": 478618
+    "size_bytes": 476488
   },
   {
     "id": "extra_nico_robin_super_rare_v1",
@@ -4167,7 +4167,7 @@
     "description": "Späte Forschung",
     "image_file": "extra_nico_robin_super_rare_v1.webp",
     "source_file": "Nico_Robin_super_rare_20261224_202509_seed526573708.webp",
-    "size_bytes": 494782
+    "size_bytes": 483540
   },
   {
     "id": "extra_nico_robin_rare_v1",
@@ -4178,7 +4178,7 @@
     "description": "Schwarze Blüte",
     "image_file": "extra_nico_robin_rare_v1.webp",
     "source_file": "Nico_Robin_rare_20261224_202326_seed1057447316.webp",
-    "size_bytes": 450318
+    "size_bytes": 442864
   },
   {
     "id": "extra_nico_robin_uncommon_v1",
@@ -4189,7 +4189,7 @@
     "description": "Inschrift",
     "image_file": "extra_nico_robin_uncommon_v1.webp",
     "source_file": "Nico_Robin_uncommon_20261224_202120_seed1163892534.webp",
-    "size_bytes": 596120
+    "size_bytes": 584054
   },
   {
     "id": "extra_nico_robin_common_v1",
@@ -4200,7 +4200,7 @@
     "description": "Vergessene Zeit",
     "image_file": "extra_nico_robin_common_v1.webp",
     "source_file": "Nico_Robin_common_20261224_201924_seed1607675547.webp",
-    "size_bytes": 499678
+    "size_bytes": 483968
   },
   {
     "id": "extra_tsunade_ultra_rare_v1",
@@ -4211,7 +4211,7 @@
     "description": "Verlorener Einsatz",
     "image_file": "extra_tsunade_ultra_rare_v1.webp",
     "source_file": "Tsunade_ultra_rare_20261224_201459_seed37382487.webp",
-    "size_bytes": 458346
+    "size_bytes": 462380
   },
   {
     "id": "extra_tsunade_super_rare_v1",
@@ -4222,7 +4222,7 @@
     "description": "Warmer Rausch",
     "image_file": "extra_tsunade_super_rare_v1.webp",
     "source_file": "Tsunade_super_rare_20261224_201332_seed1754833023.webp",
-    "size_bytes": 543872
+    "size_bytes": 541788
   },
   {
     "id": "extra_tsunade_rare_v1",
@@ -4233,7 +4233,7 @@
     "description": "Glückssträhne",
     "image_file": "extra_tsunade_rare_v1.webp",
     "source_file": "Tsunade_rare_20261224_201159_seed731688835.webp",
-    "size_bytes": 453500
+    "size_bytes": 453112
   },
   {
     "id": "extra_tsunade_uncommon_v1",
@@ -4244,7 +4244,7 @@
     "description": "Nächste Runde",
     "image_file": "extra_tsunade_uncommon_v1.webp",
     "source_file": "Tsunade_uncommon_20261224_201016_seed2140940951.webp",
-    "size_bytes": 486874
+    "size_bytes": 485504
   },
   {
     "id": "extra_tsunade_common_v1",
@@ -4255,7 +4255,7 @@
     "description": "Alles auf Rot",
     "image_file": "extra_tsunade_common_v1.webp",
     "source_file": "Tsunade_common_20261224_200831_seed549206022.webp",
-    "size_bytes": 474002
+    "size_bytes": 468708
   },
   {
     "id": "extra_kaguya_otsutsuki_super_rare_v1",
@@ -4266,7 +4266,7 @@
     "description": "Himmlische Gabe",
     "image_file": "extra_kaguya_otsutsuki_super_rare_v1.webp",
     "source_file": "Kaguya_Otsutsuki_super_rare_20261223_154150_seed252873004.webp",
-    "size_bytes": 607730
+    "size_bytes": 610924
   },
   {
     "id": "wix_kaguya_otsutsuki_v1",
@@ -4321,7 +4321,7 @@
     "description": "Absolute Unterwerfung",
     "image_file": "extra_kaguya_otsutsuki_ultra_rare_v1.webp",
     "source_file": "Kaguya_Otsutsuki_ultra_rare_20261223_153749_seed1588000032.webp",
-    "size_bytes": 556626
+    "size_bytes": 562108
   },
   {
     "id": "extra_kaguya_otsutsuki_super_rare_v2",
@@ -4332,7 +4332,7 @@
     "description": "Brav sein",
     "image_file": "extra_kaguya_otsutsuki_super_rare_v2.webp",
     "source_file": "Kaguya_Otsutsuki_super_rare_20261223_153632_seed2138021860.webp",
-    "size_bytes": 573194
+    "size_bytes": 571922
   },
   {
     "id": "extra_kaguya_otsutsuki_rare_v1",
@@ -4343,7 +4343,7 @@
     "description": "Mutter allen Chakras",
     "image_file": "extra_kaguya_otsutsuki_rare_v1.webp",
     "source_file": "Kaguya_Otsutsuki_rare_20261223_153511_seed1624589285.webp",
-    "size_bytes": 597568
+    "size_bytes": 599858
   },
   {
     "id": "extra_kaguya_otsutsuki_uncommon_v1",
@@ -4354,7 +4354,7 @@
     "description": "Knie nieder",
     "image_file": "extra_kaguya_otsutsuki_uncommon_v1.webp",
     "source_file": "Kaguya_Otsutsuki_uncommon_20261223_153350_seed1274252431.webp",
-    "size_bytes": 573236
+    "size_bytes": 573874
   },
   {
     "id": "extra_kaguya_otsutsuki_common_v1",
@@ -4365,7 +4365,7 @@
     "description": "Göttlicher Blick",
     "image_file": "extra_kaguya_otsutsuki_common_v1.webp",
     "source_file": "Kaguya_Otsutsuki_common_20261223_153232_seed1082352440.webp",
-    "size_bytes": 664664
+    "size_bytes": 659792
   },
   {
     "id": "wix_saber_v1",
@@ -4401,7 +4401,7 @@
     "image_file": "extra_saber_ultra_rare_v1.webp",
     "source_file": "Saber_ultra_rare_20261224_224917_seed2123518835.webp",
     "pack": "anime_anfall",
-    "size_bytes": 540608
+    "size_bytes": 535330
   },
   {
     "id": "extra_saber_super_rare_v1",
@@ -4413,7 +4413,7 @@
     "image_file": "extra_saber_super_rare_v1.webp",
     "source_file": "Saber_super_rare_20261224_224752_seed664192466.webp",
     "pack": "anime_anfall",
-    "size_bytes": 676816
+    "size_bytes": 641130
   },
   {
     "id": "extra_saber_rare_v1",
@@ -4425,7 +4425,7 @@
     "image_file": "extra_saber_rare_v1.webp",
     "source_file": "Saber_rare_20261224_224622_seed142777870.webp",
     "pack": "anime_anfall",
-    "size_bytes": 753204
+    "size_bytes": 707146
   },
   {
     "id": "extra_saber_uncommon_v1",
@@ -4437,7 +4437,7 @@
     "image_file": "extra_saber_uncommon_v1.webp",
     "source_file": "Saber_uncommon_20261224_224437_seed973932213.webp",
     "pack": "anime_anfall",
-    "size_bytes": 306192
+    "size_bytes": 310496
   },
   {
     "id": "extra_saber_common_v1",
@@ -4449,7 +4449,7 @@
     "image_file": "extra_saber_common_v1.webp",
     "source_file": "Saber_common_20261224_224307_seed1213638402.webp",
     "pack": "anime_anfall",
-    "size_bytes": 439708
+    "size_bytes": 410626
   },
   {
     "id": "wix_rias_gremory_v1",
@@ -4485,7 +4485,7 @@
     "image_file": "extra_rias_gremory_ultra_rare_v1.webp",
     "source_file": "Rias_Gremory_ultra_rare_20261224_223852_seed533778631.webp",
     "pack": "anime_anfall",
-    "size_bytes": 500694
+    "size_bytes": 505450
   },
   {
     "id": "extra_rias_gremory_super_rare_v1",
@@ -4497,7 +4497,7 @@
     "image_file": "extra_rias_gremory_super_rare_v1.webp",
     "source_file": "Rias_Gremory_super_rare_20261224_223725_seed392055795.webp",
     "pack": "anime_anfall",
-    "size_bytes": 483416
+    "size_bytes": 459666
   },
   {
     "id": "extra_rias_gremory_rare_v1",
@@ -4509,7 +4509,7 @@
     "image_file": "extra_rias_gremory_rare_v1.webp",
     "source_file": "Rias_Gremory_rare_20261224_223601_seed1864440086.webp",
     "pack": "anime_anfall",
-    "size_bytes": 583030
+    "size_bytes": 545348
   },
   {
     "id": "extra_rias_gremory_uncommon_v1",
@@ -4521,7 +4521,7 @@
     "image_file": "extra_rias_gremory_uncommon_v1.webp",
     "source_file": "Rias_Gremory_uncommon_20261224_223419_seed1153522564.webp",
     "pack": "anime_anfall",
-    "size_bytes": 493830
+    "size_bytes": 476916
   },
   {
     "id": "extra_rias_gremory_common_v1",
@@ -4533,7 +4533,7 @@
     "image_file": "extra_rias_gremory_common_v1.webp",
     "source_file": "Rias_Gremory_common_20261224_223228_seed1031900980.webp",
     "pack": "anime_anfall",
-    "size_bytes": 477912
+    "size_bytes": 471020
   },
   {
     "id": "wix_revy_v1",
@@ -4569,7 +4569,7 @@
     "image_file": "extra_revy_ultra_rare_v1.webp",
     "source_file": "Revy_ultra_rare_20261224_222800_seed579607009.webp",
     "pack": "anime_anfall",
-    "size_bytes": 423418
+    "size_bytes": 415324
   },
   {
     "id": "extra_revy_super_rare_v1",
@@ -4581,7 +4581,7 @@
     "image_file": "extra_revy_super_rare_v1.webp",
     "source_file": "Revy_super_rare_20261224_222636_seed1222639808.webp",
     "pack": "anime_anfall",
-    "size_bytes": 408556
+    "size_bytes": 406586
   },
   {
     "id": "extra_revy_rare_v1",
@@ -4593,7 +4593,7 @@
     "image_file": "extra_revy_rare_v1.webp",
     "source_file": "Revy_rare_20261224_222512_seed1793054603.webp",
     "pack": "anime_anfall",
-    "size_bytes": 390914
+    "size_bytes": 390478
   },
   {
     "id": "extra_revy_uncommon_v1",
@@ -4605,7 +4605,7 @@
     "image_file": "extra_revy_uncommon_v1.webp",
     "source_file": "Revy_uncommon_20261224_222325_seed1367386130.webp",
     "pack": "anime_anfall",
-    "size_bytes": 465014
+    "size_bytes": 454412
   },
   {
     "id": "extra_revy_common_v1",
@@ -4617,7 +4617,7 @@
     "image_file": "extra_revy_common_v1.webp",
     "source_file": "Revy_common_20261224_222137_seed1583227346.webp",
     "pack": "anime_anfall",
-    "size_bytes": 427960
+    "size_bytes": 429772
   },
   {
     "id": "wix_mai_sakurajima_v1",
@@ -4653,7 +4653,7 @@
     "image_file": "extra_mai_sakurajima_ultra_rare_v1.webp",
     "source_file": "Mai_Sakurajima_ultra_rare_20261224_221720_seed790543037.webp",
     "pack": "anime_anfall",
-    "size_bytes": 392694
+    "size_bytes": 396820
   },
   {
     "id": "extra_mai_sakurajima_super_rare_v1",
@@ -4665,7 +4665,7 @@
     "image_file": "extra_mai_sakurajima_super_rare_v1.webp",
     "source_file": "Mai_Sakurajima_super_rare_20261224_221547_seed1687275080.webp",
     "pack": "anime_anfall",
-    "size_bytes": 481844
+    "size_bytes": 480628
   },
   {
     "id": "extra_mai_sakurajima_rare_v1",
@@ -4677,7 +4677,7 @@
     "image_file": "extra_mai_sakurajima_rare_v1.webp",
     "source_file": "Mai_Sakurajima_rare_20261224_221423_seed1129810009.webp",
     "pack": "anime_anfall",
-    "size_bytes": 401304
+    "size_bytes": 406488
   },
   {
     "id": "extra_mai_sakurajima_uncommon_v1",
@@ -4689,7 +4689,7 @@
     "image_file": "extra_mai_sakurajima_uncommon_v1.webp",
     "source_file": "Mai_Sakurajima_uncommon_20261224_221237_seed1733870580.webp",
     "pack": "anime_anfall",
-    "size_bytes": 448904
+    "size_bytes": 452608
   },
   {
     "id": "extra_mai_sakurajima_common_v1",
@@ -4701,7 +4701,7 @@
     "image_file": "extra_mai_sakurajima_common_v1.webp",
     "source_file": "Mai_Sakurajima_common_20261224_221113_seed1025826020.webp",
     "pack": "anime_anfall",
-    "size_bytes": 468992
+    "size_bytes": 468822
   },
   {
     "id": "wix_albedo_v1",
@@ -4737,7 +4737,7 @@
     "image_file": "extra_albedo_ultra_rare_v1.webp",
     "source_file": "Albedo_ultra_rare_20261224_220651_seed1158866841.webp",
     "pack": "anime_anfall",
-    "size_bytes": 517190
+    "size_bytes": 514038
   },
   {
     "id": "extra_albedo_super_rare_v1",
@@ -4749,7 +4749,7 @@
     "image_file": "extra_albedo_super_rare_v1.webp",
     "source_file": "Albedo_super_rare_20261224_220524_seed777739237.webp",
     "pack": "anime_anfall",
-    "size_bytes": 520110
+    "size_bytes": 516082
   },
   {
     "id": "extra_albedo_rare_v1",
@@ -4761,7 +4761,7 @@
     "image_file": "extra_albedo_rare_v1.webp",
     "source_file": "Albedo_rare_20261224_220326_seed1357128834.webp",
     "pack": "anime_anfall",
-    "size_bytes": 469172
+    "size_bytes": 465242
   },
   {
     "id": "extra_albedo_uncommon_v1",
@@ -4773,7 +4773,7 @@
     "image_file": "extra_albedo_uncommon_v1.webp",
     "source_file": "Albedo_uncommon_20261224_220135_seed654225302.webp",
     "pack": "anime_anfall",
-    "size_bytes": 446780
+    "size_bytes": 445944
   },
   {
     "id": "extra_albedo_common_v1",
@@ -4785,7 +4785,7 @@
     "image_file": "extra_albedo_common_v1.webp",
     "source_file": "Albedo_common_20261224_215941_seed1638010930.webp",
     "pack": "anime_anfall",
-    "size_bytes": 339608
+    "size_bytes": 342572
   },
   {
     "id": "wix_mitsuri_kanroji_v1",
@@ -4797,7 +4797,7 @@
     "image_file": "wix_mitsuri_kanroji_v1.webp",
     "source_file": "kanroji_mitsuri_6272217.png",
     "pack": "anime_anfall",
-    "size_bytes": 336742,
+    "size_bytes": 336136,
     "prev_source_files": [
       "karte_wix_rare_20261224_215759_seed719965518.webp"
     ]
@@ -4812,7 +4812,7 @@
     "image_file": "art_mitsuri_kanroji_v1.webp",
     "source_file": "kanroji_mitsuri_4720954.png",
     "pack": "anime_anfall",
-    "size_bytes": 387890,
+    "size_bytes": 390800,
     "prev_source_files": [
       "karte_art_rare_20261224_215625_seed971916131.webp"
     ]
@@ -4827,7 +4827,7 @@
     "image_file": "extra_mitsuri_kanroji_ultra_rare_v1.webp",
     "source_file": "kanroji_mitsuri_6170299.png",
     "pack": "anime_anfall",
-    "size_bytes": 497882,
+    "size_bytes": 498572,
     "prev_source_files": [
       "Mitsuri_Kanroji_ultra_rare_20261224_215455_seed865444527.webp"
     ]
@@ -4842,7 +4842,7 @@
     "image_file": "extra_mitsuri_kanroji_super_rare_v1.webp",
     "source_file": "kanroji_mitsuri_7587307.png",
     "pack": "anime_anfall",
-    "size_bytes": 462188,
+    "size_bytes": 425266,
     "prev_source_files": [
       "Mitsuri_Kanroji_super_rare_20261224_215334_seed250411204.webp"
     ]
@@ -4857,7 +4857,7 @@
     "image_file": "extra_mitsuri_kanroji_rare_v1.webp",
     "source_file": "kanroji_mitsuri_9033185.png",
     "pack": "anime_anfall",
-    "size_bytes": 700052,
+    "size_bytes": 729068,
     "prev_source_files": [
       "Mitsuri_Kanroji_rare_20261224_215201_seed502732864.webp"
     ]
@@ -4872,7 +4872,7 @@
     "image_file": "extra_mitsuri_kanroji_uncommon_v1.webp",
     "source_file": "kanroji_mitsuri_5219581.png",
     "pack": "anime_anfall",
-    "size_bytes": 738452,
+    "size_bytes": 844416,
     "prev_source_files": [
       "Mitsuri_Kanroji_uncommon_20261224_215016_seed863217459.webp"
     ]
@@ -4887,7 +4887,7 @@
     "image_file": "extra_mitsuri_kanroji_common_v1.webp",
     "source_file": "Mitsuri_Kanroji_common_20261224_214843_seed1073453224.webp",
     "pack": "anime_anfall",
-    "size_bytes": 433942
+    "size_bytes": 432832
   },
   {
     "id": "wix_mirko_v1",
@@ -4923,7 +4923,7 @@
     "image_file": "extra_mirko_ultra_rare_v1.webp",
     "source_file": "Mirko_ultra_rare_20261224_214422_seed509595727.webp",
     "pack": "anime_anfall",
-    "size_bytes": 452210
+    "size_bytes": 455166
   },
   {
     "id": "extra_mirko_super_rare_v1",
@@ -4935,7 +4935,7 @@
     "image_file": "extra_mirko_super_rare_v1.webp",
     "source_file": "Mirko_super_rare_20261224_214258_seed2101770034.webp",
     "pack": "anime_anfall",
-    "size_bytes": 484814
+    "size_bytes": 472122
   },
   {
     "id": "extra_mirko_rare_v1",
@@ -4947,7 +4947,7 @@
     "image_file": "extra_mirko_rare_v1.webp",
     "source_file": "Mirko_rare_20261224_214110_seed1308253513.webp",
     "pack": "anime_anfall",
-    "size_bytes": 602632
+    "size_bytes": 588500
   },
   {
     "id": "extra_mirko_uncommon_v1",
@@ -4959,7 +4959,7 @@
     "image_file": "extra_mirko_uncommon_v1.webp",
     "source_file": "Mirko_uncommon_20261224_213919_seed1954212586.webp",
     "pack": "anime_anfall",
-    "size_bytes": 550072
+    "size_bytes": 526508
   },
   {
     "id": "extra_mirko_common_v1",
@@ -4971,7 +4971,7 @@
     "image_file": "extra_mirko_common_v1.webp",
     "source_file": "Mirko_common_20261224_213724_seed1361902349.webp",
     "pack": "anime_anfall",
-    "size_bytes": 533926
+    "size_bytes": 522990
   },
   {
     "id": "wix_megumin_v1",
@@ -5007,7 +5007,7 @@
     "image_file": "extra_megumin_ultra_rare_v1.webp",
     "source_file": "Megumin_ultra_rare_20261225_220207_seed151221257.webp",
     "pack": "anime_anfall",
-    "size_bytes": 498574
+    "size_bytes": 497910
   },
   {
     "id": "extra_megumin_super_rare_v1",
@@ -5019,7 +5019,7 @@
     "image_file": "extra_megumin_super_rare_v1.webp",
     "source_file": "Megumin_super_rare_20261225_220043_seed338108166.webp",
     "pack": "anime_anfall",
-    "size_bytes": 523564
+    "size_bytes": 512536
   },
   {
     "id": "extra_megumin_rare_v1",
@@ -5031,7 +5031,7 @@
     "image_file": "extra_megumin_rare_v1.webp",
     "source_file": "Megumin_rare_20261225_215925_seed1905956351.webp",
     "pack": "anime_anfall",
-    "size_bytes": 483708
+    "size_bytes": 478594
   },
   {
     "id": "extra_megumin_uncommon_v1",
@@ -5043,7 +5043,7 @@
     "image_file": "extra_megumin_uncommon_v1.webp",
     "source_file": "Megumin_uncommon_20261225_215807_seed1178302882.webp",
     "pack": "anime_anfall",
-    "size_bytes": 370544
+    "size_bytes": 366796
   },
   {
     "id": "extra_megumin_common_v1",
@@ -5055,7 +5055,7 @@
     "image_file": "extra_megumin_common_v1.webp",
     "source_file": "Megumin_common_20261225_215643_seed2145433483.webp",
     "pack": "anime_anfall",
-    "size_bytes": 471990
+    "size_bytes": 455608
   },
   {
     "id": "wix_megumin_v2",
@@ -5091,7 +5091,7 @@
     "image_file": "extra_megumin_ultra_rare_v2.webp",
     "source_file": "Megumin_ultra_rare_20261225_215227_seed1674437863.webp",
     "pack": "anime_anfall",
-    "size_bytes": 637622
+    "size_bytes": 622856
   },
   {
     "id": "extra_megumin_super_rare_v2",
@@ -5103,7 +5103,7 @@
     "image_file": "extra_megumin_super_rare_v2.webp",
     "source_file": "Megumin_super_rare_20261225_215109_seed1539349179.webp",
     "pack": "anime_anfall",
-    "size_bytes": 538522
+    "size_bytes": 522594
   },
   {
     "id": "extra_megumin_rare_v2",
@@ -5115,7 +5115,7 @@
     "image_file": "extra_megumin_rare_v2.webp",
     "source_file": "Megumin_rare_20261225_214950_seed166079843.webp",
     "pack": "anime_anfall",
-    "size_bytes": 571128
+    "size_bytes": 552692
   },
   {
     "id": "extra_megumin_uncommon_v2",
@@ -5127,7 +5127,7 @@
     "image_file": "extra_megumin_uncommon_v2.webp",
     "source_file": "Megumin_uncommon_20261225_214829_seed180760890.webp",
     "pack": "anime_anfall",
-    "size_bytes": 416446
+    "size_bytes": 413382
   },
   {
     "id": "extra_megumin_common_v2",
@@ -5139,7 +5139,7 @@
     "image_file": "extra_megumin_common_v2.webp",
     "source_file": "Megumin_common_20261225_214705_seed175725910.webp",
     "pack": "anime_anfall",
-    "size_bytes": 471046
+    "size_bytes": 453968
   },
   {
     "id": "wix_dear_santa_v1",
@@ -5175,7 +5175,7 @@
     "image_file": "extra_dear_santa_ultra_rare_v1.webp",
     "source_file": "Dear_Santa_ultra_rare_20261225_214258_seed1642418571.webp",
     "pack": "anime_anfall",
-    "size_bytes": 552846
+    "size_bytes": 551424
   },
   {
     "id": "extra_dear_santa_super_rare_v1",
@@ -5187,7 +5187,7 @@
     "image_file": "extra_dear_santa_super_rare_v1.webp",
     "source_file": "Dear_Santa_super_rare_20261225_214128_seed764093368.webp",
     "pack": "anime_anfall",
-    "size_bytes": 500936
+    "size_bytes": 495266
   },
   {
     "id": "extra_dear_santa_rare_v1",
@@ -5199,7 +5199,7 @@
     "image_file": "extra_dear_santa_rare_v1.webp",
     "source_file": "Dear_Santa_rare_20261225_214004_seed978862790.webp",
     "pack": "anime_anfall",
-    "size_bytes": 556866
+    "size_bytes": 549076
   },
   {
     "id": "extra_dear_santa_uncommon_v1",
@@ -5211,7 +5211,7 @@
     "image_file": "extra_dear_santa_uncommon_v1.webp",
     "source_file": "Dear_Santa_uncommon_20261225_213843_seed494060898.webp",
     "pack": "anime_anfall",
-    "size_bytes": 464318
+    "size_bytes": 452946
   },
   {
     "id": "extra_dear_santa_common_v1",
@@ -5223,7 +5223,7 @@
     "image_file": "extra_dear_santa_common_v1.webp",
     "source_file": "dear_santa_10855710_2.png",
     "pack": "anime_anfall",
-    "size_bytes": 422772,
+    "size_bytes": 431194,
     "prev_source_files": [
       "Dear_Santa_common_20261225_213712_seed1717748952.webp"
     ]
@@ -5262,7 +5262,7 @@
     "image_file": "extra_rebecca_ultra_rare_v1.webp",
     "source_file": "Rebecca_ultra_rare_20261225_213255_seed182030482.webp",
     "pack": "anime_anfall",
-    "size_bytes": 554406
+    "size_bytes": 534770
   },
   {
     "id": "extra_rebecca_super_rare_v1",
@@ -5274,7 +5274,7 @@
     "image_file": "extra_rebecca_super_rare_v1.webp",
     "source_file": "Rebecca_super_rare_20261225_213134_seed1214101471.webp",
     "pack": "anime_anfall",
-    "size_bytes": 567050
+    "size_bytes": 560328
   },
   {
     "id": "extra_rebecca_rare_v1",
@@ -5286,7 +5286,7 @@
     "image_file": "extra_rebecca_rare_v1.webp",
     "source_file": "Rebecca_rare_20261225_212958_seed656027314.webp",
     "pack": "anime_anfall",
-    "size_bytes": 597774
+    "size_bytes": 582130
   },
   {
     "id": "extra_rebecca_uncommon_v1",
@@ -5298,7 +5298,7 @@
     "image_file": "extra_rebecca_uncommon_v1.webp",
     "source_file": "Rebecca_uncommon_20261225_212830_seed459489404.webp",
     "pack": "anime_anfall",
-    "size_bytes": 592518
+    "size_bytes": 578446
   },
   {
     "id": "extra_rebecca_common_v1",
@@ -5310,7 +5310,7 @@
     "image_file": "extra_rebecca_common_v1.webp",
     "source_file": "Rebecca_common_20261225_212701_seed645763812.webp",
     "pack": "anime_anfall",
-    "size_bytes": 698526
+    "size_bytes": 682980
   },
   {
     "id": "wix_pochita_v1",
@@ -5346,7 +5346,7 @@
     "image_file": "extra_pochita_ultra_rare_v1.webp",
     "source_file": "Pochita_ultra_rare_20261225_212318_seed1732895816.webp",
     "pack": "anime_anfall",
-    "size_bytes": 512690
+    "size_bytes": 492024
   },
   {
     "id": "extra_pochita_super_rare_v1",
@@ -5358,7 +5358,7 @@
     "image_file": "extra_pochita_super_rare_v1.webp",
     "source_file": "Pochita_super_rare_20261225_212203_seed931707663.webp",
     "pack": "anime_anfall",
-    "size_bytes": 428770
+    "size_bytes": 413738
   },
   {
     "id": "extra_pochita_rare_v1",
@@ -5370,7 +5370,7 @@
     "image_file": "extra_pochita_rare_v1.webp",
     "source_file": "Pochita_rare_20261225_211808_seed1490515081.webp",
     "pack": "anime_anfall",
-    "size_bytes": 628312
+    "size_bytes": 565766
   },
   {
     "id": "extra_pochita_uncommon_v1",
@@ -5382,7 +5382,7 @@
     "image_file": "extra_pochita_uncommon_v1.webp",
     "source_file": "Pochita_uncommon_20261225_211659_seed234798501.webp",
     "pack": "anime_anfall",
-    "size_bytes": 414758
+    "size_bytes": 394624
   },
   {
     "id": "extra_pochita_common_v1",
@@ -5394,7 +5394,7 @@
     "image_file": "extra_pochita_common_v1.webp",
     "source_file": "Pochita_common_20261225_211532_seed1171740618.webp",
     "pack": "anime_anfall",
-    "size_bytes": 626892
+    "size_bytes": 602936
   },
   {
     "id": "wix_kuroka_v1",
@@ -5430,7 +5430,7 @@
     "image_file": "extra_kuroka_ultra_rare_v1.webp",
     "source_file": "Kuroka_ultra_rare_20261225_211125_seed1040267366.webp",
     "pack": "anime_anfall",
-    "size_bytes": 608468
+    "size_bytes": 598930
   },
   {
     "id": "extra_kuroka_super_rare_v1",
@@ -5442,7 +5442,7 @@
     "image_file": "extra_kuroka_super_rare_v1.webp",
     "source_file": "Kuroka_super_rare_20261225_210954_seed534884771.webp",
     "pack": "anime_anfall",
-    "size_bytes": 615216
+    "size_bytes": 608590
   },
   {
     "id": "extra_kuroka_rare_v1",
@@ -5454,7 +5454,7 @@
     "image_file": "extra_kuroka_rare_v1.webp",
     "source_file": "Kuroka_rare_20261225_210832_seed1489889183.webp",
     "pack": "anime_anfall",
-    "size_bytes": 629160
+    "size_bytes": 615396
   },
   {
     "id": "extra_kuroka_uncommon_v1",
@@ -5466,7 +5466,7 @@
     "image_file": "extra_kuroka_uncommon_v1.webp",
     "source_file": "Kuroka_uncommon_20261225_210707_seed117734618.webp",
     "pack": "anime_anfall",
-    "size_bytes": 514982
+    "size_bytes": 507346
   },
   {
     "id": "extra_kuroka_common_v1",
@@ -5478,7 +5478,7 @@
     "image_file": "extra_kuroka_common_v1.webp",
     "source_file": "Kuroka_common_20261225_210540_seed540466178.webp",
     "pack": "anime_anfall",
-    "size_bytes": 632818
+    "size_bytes": 619006
   },
   {
     "id": "wix_konan_v1",
@@ -5517,7 +5517,7 @@
     "image_file": "extra_konan_ultra_rare_v1.webp",
     "source_file": "Konan_ultra_rare_20261225_210044_seed102373719.webp",
     "pack": "anime_anfall",
-    "size_bytes": 559860
+    "size_bytes": 556294
   },
   {
     "id": "extra_konan_super_rare_v1",
@@ -5529,7 +5529,7 @@
     "image_file": "extra_konan_super_rare_v1.webp",
     "source_file": "Konan_super_rare_20261225_205916_seed1175249568.webp",
     "pack": "anime_anfall",
-    "size_bytes": 522016
+    "size_bytes": 514314
   },
   {
     "id": "extra_konan_rare_v1",
@@ -5541,7 +5541,7 @@
     "image_file": "extra_konan_rare_v1.webp",
     "source_file": "Konan_rare_20261225_205743_seed1469235606.webp",
     "pack": "anime_anfall",
-    "size_bytes": 598106
+    "size_bytes": 596430
   },
   {
     "id": "extra_konan_uncommon_v1",
@@ -5553,7 +5553,7 @@
     "image_file": "extra_konan_uncommon_v1.webp",
     "source_file": "Konan_uncommon_20261225_205600_seed429072830.webp",
     "pack": "anime_anfall",
-    "size_bytes": 425184
+    "size_bytes": 425700
   },
   {
     "id": "extra_konan_common_v1",
@@ -5565,7 +5565,7 @@
     "image_file": "extra_konan_common_v1.webp",
     "source_file": "Konan_common_20261225_205418_seed149371226.webp",
     "pack": "anime_anfall",
-    "size_bytes": 629920
+    "size_bytes": 620968
   },
   {
     "id": "wix_hinata_hyuga_v1",
@@ -5601,7 +5601,7 @@
     "image_file": "extra_hinata_hyuga_ultra_rare_v1.webp",
     "source_file": "Hinata_Hyuga_ultra_rare_20261225_204705_seed509236801.webp",
     "pack": "anime_anfall",
-    "size_bytes": 395240
+    "size_bytes": 389450
   },
   {
     "id": "extra_hinata_hyuga_super_rare_v1",
@@ -5613,7 +5613,7 @@
     "image_file": "extra_hinata_hyuga_super_rare_v1.webp",
     "source_file": "Hinata_Hyuga_super_rare_20261225_204623_seed1946014268.webp",
     "pack": "anime_anfall",
-    "size_bytes": 368422
+    "size_bytes": 366004
   },
   {
     "id": "extra_hinata_hyuga_rare_v1",
@@ -5625,7 +5625,7 @@
     "image_file": "extra_hinata_hyuga_rare_v1.webp",
     "source_file": "Hinata_Hyuga_rare_20261225_204541_seed532084351.webp",
     "pack": "anime_anfall",
-    "size_bytes": 357644
+    "size_bytes": 356850
   },
   {
     "id": "extra_hinata_hyuga_uncommon_v1",
@@ -5637,7 +5637,7 @@
     "image_file": "extra_hinata_hyuga_uncommon_v1.webp",
     "source_file": "Hinata_Hyuga_uncommon_20261225_204503_seed1182074179.webp",
     "pack": "anime_anfall",
-    "size_bytes": 358152
+    "size_bytes": 353578
   },
   {
     "id": "extra_hinata_hyuga_common_v1",
@@ -5649,7 +5649,7 @@
     "image_file": "extra_hinata_hyuga_common_v1.webp",
     "source_file": "Hinata_Hyuga_common_20261225_204424_seed1511244831.webp",
     "pack": "anime_anfall",
-    "size_bytes": 407278
+    "size_bytes": 402842
   },
   {
     "id": "wix_power_v1",
@@ -5661,7 +5661,7 @@
     "image_file": "wix_power_v1.webp",
     "source_file": "power_chainsaw_man_5817172.png",
     "pack": "anime_anfall",
-    "size_bytes": 442838,
+    "size_bytes": 512620,
     "prev_source_files": [
       "Power_wix_rare_20261225_204345_seed1768623618.webp",
       "power_chainsaw_man_6170089.png"
@@ -5677,7 +5677,7 @@
     "image_file": "art_power_v1.webp",
     "source_file": "power_chainsaw_man_10014069.png",
     "pack": "anime_anfall",
-    "size_bytes": 475978,
+    "size_bytes": 483242,
     "prev_source_files": [
       "Power_art_rare_20261225_204308_seed1083066088.webp"
     ]
@@ -5692,7 +5692,7 @@
     "image_file": "extra_power_ultra_rare_v1.webp",
     "source_file": "power_chainsaw_man_4856101.png",
     "pack": "anime_anfall",
-    "size_bytes": 639358,
+    "size_bytes": 751140,
     "prev_source_files": [
       "Power_ultra_rare_20261225_204233_seed257148299.webp"
     ]
@@ -5707,7 +5707,7 @@
     "image_file": "extra_power_super_rare_v1.webp",
     "source_file": "power_chainsaw_man_5814831.png",
     "pack": "anime_anfall",
-    "size_bytes": 593640,
+    "size_bytes": 655450,
     "prev_source_files": [
       "Power_super_rare_20261225_204151_seed240945789.webp"
     ]
@@ -5722,7 +5722,7 @@
     "image_file": "extra_power_rare_v1.webp",
     "source_file": "Power_rare_20261225_204115_seed1254546540.webp",
     "pack": "anime_anfall",
-    "size_bytes": 473326
+    "size_bytes": 461736
   },
   {
     "id": "extra_power_uncommon_v1",
@@ -5734,7 +5734,7 @@
     "image_file": "extra_power_uncommon_v1.webp",
     "source_file": "Power_uncommon_20261225_204036_seed1062555931.webp",
     "pack": "anime_anfall",
-    "size_bytes": 544720
+    "size_bytes": 545026
   },
   {
     "id": "extra_power_common_v1",
@@ -5746,7 +5746,7 @@
     "image_file": "extra_power_common_v1.webp",
     "source_file": "Power_common_20261225_204000_seed1578065651.webp",
     "pack": "anime_anfall",
-    "size_bytes": 533312
+    "size_bytes": 525696
   },
   {
     "id": "wix_mei_mei_v1",
@@ -5758,7 +5758,7 @@
     "image_file": "wix_mei_mei_v1.webp",
     "source_file": "mei_mei_jujutsu_kaisen_6998971.png",
     "pack": "anime_anfall",
-    "size_bytes": 322026,
+    "size_bytes": 337536,
     "prev_source_files": [
       "Mei_Mei_wix_rare_20261225_203921_seed949064339.webp"
     ]
@@ -5773,7 +5773,7 @@
     "image_file": "art_mei_mei_v1.webp",
     "source_file": "mei_mei_jujutsu_kaisen_6806042.png",
     "pack": "anime_anfall",
-    "size_bytes": 475902,
+    "size_bytes": 516284,
     "prev_source_files": [
       "Mei_Mei_art_rare_20261225_203846_seed1799722079.webp"
     ]
@@ -5788,7 +5788,7 @@
     "image_file": "extra_mei_mei_ultra_rare_v1.webp",
     "source_file": "mei_mei_jujutsu_kaisen_7403974.png",
     "pack": "anime_anfall",
-    "size_bytes": 689228,
+    "size_bytes": 777242,
     "prev_source_files": [
       "Mei_Mei_ultra_rare_20261225_203806_seed2036046248.webp",
       "mei_mei_jujutsu_kaisen_6682063.png"
@@ -5804,7 +5804,7 @@
     "image_file": "extra_mei_mei_super_rare_v1.webp",
     "source_file": "mei_mei_jujutsu_kaisen_7046730.png",
     "pack": "anime_anfall",
-    "size_bytes": 551196,
+    "size_bytes": 545592,
     "prev_source_files": [
       "Mei_Mei_super_rare_20261225_203728_seed393280580.webp"
     ]
@@ -5819,7 +5819,7 @@
     "image_file": "extra_mei_mei_rare_v1.webp",
     "source_file": "mei_mei_jujutsu_kaisen_7120061.png",
     "pack": "anime_anfall",
-    "size_bytes": 413146,
+    "size_bytes": 369562,
     "prev_source_files": [
       "Mei_Mei_rare_20261225_203649_seed779437476.webp"
     ]
@@ -5834,7 +5834,7 @@
     "image_file": "extra_mei_mei_common_v1.webp",
     "source_file": "mei_mei_jujutsu_kaisen_6602380.png",
     "pack": "anime_anfall",
-    "size_bytes": 441122,
+    "size_bytes": 458430,
     "prev_source_files": [
       "Mei_Mei_common_20261225_203551_seed493473438.webp"
     ]
@@ -5849,7 +5849,7 @@
     "image_file": "extra_erza_scarlet_ultra_rare_v1.webp",
     "source_file": "Erza_Scarlet_ultra_rare_20261225_195209_seed1711478203.webp",
     "pack": "anime_anfall",
-    "size_bytes": 876682
+    "size_bytes": 848228
   },
   {
     "id": "extra_erza_scarlet_super_rare_v1",
@@ -5861,7 +5861,7 @@
     "image_file": "extra_erza_scarlet_super_rare_v1.webp",
     "source_file": "Erza_Scarlet_super_rare_20261225_195009_seed745660610.webp",
     "pack": "anime_anfall",
-    "size_bytes": 637740
+    "size_bytes": 624526
   },
   {
     "id": "extra_erza_scarlet_rare_v1",
@@ -5873,7 +5873,7 @@
     "image_file": "extra_erza_scarlet_rare_v1.webp",
     "source_file": "Erza_Scarlet_rare_20261225_194812_seed1868644453.webp",
     "pack": "anime_anfall",
-    "size_bytes": 630526
+    "size_bytes": 618768
   },
   {
     "id": "extra_erza_scarlet_uncommon_v1",
@@ -5885,7 +5885,7 @@
     "image_file": "extra_erza_scarlet_uncommon_v1.webp",
     "source_file": "Erza_Scarlet_uncommon_20261225_194612_seed257781551.webp",
     "pack": "anime_anfall",
-    "size_bytes": 765300
+    "size_bytes": 744754
   },
   {
     "id": "extra_erza_scarlet_common_v1",
@@ -5897,7 +5897,7 @@
     "image_file": "extra_erza_scarlet_common_v1.webp",
     "source_file": "Erza_Scarlet_common_20261225_194418_seed1713064076.webp",
     "pack": "anime_anfall",
-    "size_bytes": 814644
+    "size_bytes": 784350
   },
   {
     "id": "wix_akame_v1",
@@ -5909,7 +5909,7 @@
     "image_file": "wix_akame_v1.webp",
     "source_file": "akame_akame_ga_kill_4777106.png",
     "pack": "anime_anfall",
-    "size_bytes": 471362,
+    "size_bytes": 473732,
     "prev_source_files": [
       "karte_wix_rare_20261225_194224_seed1889478540.webp"
     ]
@@ -5924,7 +5924,7 @@
     "image_file": "art_akame_v1.webp",
     "source_file": "akame_akame_ga_kill_12289533.png",
     "pack": "anime_anfall",
-    "size_bytes": 527902,
+    "size_bytes": 697418,
     "prev_source_files": [
       "karte_art_rare_20261225_194018_seed861025360.webp"
     ]
@@ -5939,7 +5939,7 @@
     "image_file": "extra_akame_ultra_rare_v1.webp",
     "source_file": "akame_akame_ga_kill_1867687.png",
     "pack": "anime_anfall",
-    "size_bytes": 419278,
+    "size_bytes": 400416,
     "prev_source_files": [
       "Akame_ultra_rare_20261225_193827_seed306941205.webp"
     ]
@@ -5954,7 +5954,7 @@
     "image_file": "extra_akame_super_rare_v1.webp",
     "source_file": "akame_akame_ga_kill_4777104.png",
     "pack": "anime_anfall",
-    "size_bytes": 486628,
+    "size_bytes": 500958,
     "prev_source_files": [
       "Akame_super_rare_20261225_193634_seed481104706.webp"
     ]
@@ -5969,7 +5969,7 @@
     "image_file": "extra_akame_rare_v1.webp",
     "source_file": "akame_akame_ga_kill_5465155.png",
     "pack": "anime_anfall",
-    "size_bytes": 434616,
+    "size_bytes": 413448,
     "prev_source_files": [
       "Akame_rare_20261225_193458_seed1514026906.webp"
     ]
@@ -5984,7 +5984,7 @@
     "image_file": "extra_akame_uncommon_v1.webp",
     "source_file": "akame_akame_ga_kill_12703601.png",
     "pack": "anime_anfall",
-    "size_bytes": 436878,
+    "size_bytes": 445882,
     "prev_source_files": [
       "Akame_uncommon_20261225_193322_seed965145405.webp"
     ]
@@ -5999,7 +5999,7 @@
     "image_file": "extra_akame_common_v1.webp",
     "source_file": "akame_akame_ga_kill_9035494.png",
     "pack": "anime_anfall",
-    "size_bytes": 369976,
+    "size_bytes": 361154,
     "prev_source_files": [
       "Akame_common_20261225_193140_seed751432089.webp"
     ]
@@ -6014,7 +6014,7 @@
     "image_file": "wix_yumeko_jabami_v1.webp",
     "source_file": "jabami_yumeko_2987718.png",
     "pack": "anime_anfall",
-    "size_bytes": 440000,
+    "size_bytes": 460906,
     "prev_source_files": [
       "karte_wix_rare_20261225_192943_seed1632886550.webp"
     ]
@@ -6041,7 +6041,7 @@
     "image_file": "extra_yumeko_jabami_ultra_rare_v1.webp",
     "source_file": "Yumeko_Jabami_ultra_rare_20261225_192516_seed387771877.webp",
     "pack": "anime_anfall",
-    "size_bytes": 723234
+    "size_bytes": 713638
   },
   {
     "id": "extra_yumeko_jabami_super_rare_v1",
@@ -6053,7 +6053,7 @@
     "image_file": "extra_yumeko_jabami_super_rare_v1.webp",
     "source_file": "Yumeko_Jabami_super_rare_20261225_192325_seed1236118349.webp",
     "pack": "anime_anfall",
-    "size_bytes": 731132
+    "size_bytes": 719336
   },
   {
     "id": "extra_yumeko_jabami_rare_v1",
@@ -6065,7 +6065,7 @@
     "image_file": "extra_yumeko_jabami_rare_v1.webp",
     "source_file": "Yumeko_Jabami_rare_20261225_192113_seed893536560.webp",
     "pack": "anime_anfall",
-    "size_bytes": 723648
+    "size_bytes": 716828
   },
   {
     "id": "extra_yumeko_jabami_uncommon_v1",
@@ -6077,7 +6077,7 @@
     "image_file": "extra_yumeko_jabami_uncommon_v1.webp",
     "source_file": "Yumeko_Jabami_uncommon_20261225_191904_seed1298224205.webp",
     "pack": "anime_anfall",
-    "size_bytes": 815110
+    "size_bytes": 802298
   },
   {
     "id": "extra_yumeko_jabami_common_v1",
@@ -6089,7 +6089,7 @@
     "image_file": "extra_yumeko_jabami_common_v1.webp",
     "source_file": "Yumeko_Jabami_common_20261225_191655_seed651227540.webp",
     "pack": "anime_anfall",
-    "size_bytes": 746412
+    "size_bytes": 742780
   },
   {
     "id": "wix_faye_valentine_v1",
@@ -6125,7 +6125,7 @@
     "image_file": "extra_faye_valentine_ultra_rare_v1.webp",
     "source_file": "Faye_Valentine_ultra_rare_20261225_191048_seed452711757.webp",
     "pack": "anime_anfall",
-    "size_bytes": 752952
+    "size_bytes": 736744
   },
   {
     "id": "extra_faye_valentine_super_rare_v1",
@@ -6137,7 +6137,7 @@
     "image_file": "extra_faye_valentine_super_rare_v1.webp",
     "source_file": "Faye_Valentine_super_rare_20261225_190853_seed211018103.webp",
     "pack": "anime_anfall",
-    "size_bytes": 617554
+    "size_bytes": 608912
   },
   {
     "id": "extra_faye_valentine_rare_v1",
@@ -6149,7 +6149,7 @@
     "image_file": "extra_faye_valentine_rare_v1.webp",
     "source_file": "Faye_Valentine_rare_20261225_190656_seed978527505.webp",
     "pack": "anime_anfall",
-    "size_bytes": 582858
+    "size_bytes": 570820
   },
   {
     "id": "extra_faye_valentine_uncommon_v1",
@@ -6161,7 +6161,7 @@
     "image_file": "extra_faye_valentine_uncommon_v1.webp",
     "source_file": "Faye_Valentine_uncommon_20261225_190502_seed1954482160.webp",
     "pack": "anime_anfall",
-    "size_bytes": 656648
+    "size_bytes": 642674
   },
   {
     "id": "extra_faye_valentine_common_v1",
@@ -6173,7 +6173,7 @@
     "image_file": "extra_faye_valentine_common_v1.webp",
     "source_file": "Faye_Valentine_common_20261225_190247_seed1430427186.webp",
     "pack": "anime_anfall",
-    "size_bytes": 658884
+    "size_bytes": 640160
   },
   {
     "id": "wix_sakura_haruno_v1",
@@ -6209,7 +6209,7 @@
     "image_file": "extra_sakura_haruno_ultra_rare_v1.webp",
     "source_file": "Sakura_Haruno_ultra_rare_20261225_185717_seed90279500.webp",
     "pack": "anime_anfall",
-    "size_bytes": 593706
+    "size_bytes": 590788
   },
   {
     "id": "art_chappypresettest_v1",
@@ -6233,7 +6233,7 @@
     "image_file": "extra_sakura_haruno_super_rare_v1.webp",
     "source_file": "Sakura_Haruno_super_rare_20261225_185542_seed1518433910.webp",
     "pack": "anime_anfall",
-    "size_bytes": 444930
+    "size_bytes": 442760
   },
   {
     "id": "extra_sakura_haruno_rare_v1",
@@ -6245,7 +6245,7 @@
     "image_file": "extra_sakura_haruno_rare_v1.webp",
     "source_file": "Sakura_Haruno_rare_20261225_185354_seed868401539.webp",
     "pack": "anime_anfall",
-    "size_bytes": 661836
+    "size_bytes": 647902
   },
   {
     "id": "extra_sakura_haruno_uncommon_v1",
@@ -6257,7 +6257,7 @@
     "image_file": "extra_sakura_haruno_uncommon_v1.webp",
     "source_file": "Sakura_Haruno_uncommon_20261225_185219_seed742258241.webp",
     "pack": "anime_anfall",
-    "size_bytes": 462268
+    "size_bytes": 453848
   },
   {
     "id": "extra_sakura_haruno_common_v1",
@@ -6269,7 +6269,7 @@
     "image_file": "extra_sakura_haruno_common_v1.webp",
     "source_file": "Sakura_Haruno_common_20261225_185024_seed2078070273.webp",
     "pack": "anime_anfall",
-    "size_bytes": 734004
+    "size_bytes": 716824
   },
   {
     "id": "wix_emilia_v1",
@@ -6302,7 +6302,7 @@
     "description": "Tauendes Eis",
     "image_file": "extra_emilia_ultra_rare_v1.webp",
     "source_file": "Emilia_ultra_rare_20261226_153050_seed260441287.webp",
-    "size_bytes": 574136
+    "size_bytes": 574164
   },
   {
     "id": "extra_emilia_super_rare_v1",
@@ -6313,7 +6313,7 @@
     "description": "Ganz verlegen",
     "image_file": "extra_emilia_super_rare_v1.webp",
     "source_file": "Emilia_super_rare_20261226_152741_seed277073792.webp",
-    "size_bytes": 525238
+    "size_bytes": 521914
   },
   {
     "id": "extra_emilia_rare_v1",
@@ -6324,7 +6324,7 @@
     "description": "Königskandidatin",
     "image_file": "extra_emilia_rare_v1.webp",
     "source_file": "Emilia_rare_20261226_152447_seed1800330798.webp",
-    "size_bytes": 484238
+    "size_bytes": 488900
   },
   {
     "id": "extra_emilia_uncommon_v1",
@@ -6335,7 +6335,7 @@
     "description": "Silber-Halbelfe",
     "image_file": "extra_emilia_uncommon_v1.webp",
     "source_file": "Emilia_uncommon_20261226_152113_seed11385793.webp",
-    "size_bytes": 514242
+    "size_bytes": 513480
   },
   {
     "id": "extra_emilia_common_v1",
@@ -6346,7 +6346,7 @@
     "description": "Eisblume",
     "image_file": "extra_emilia_common_v1.webp",
     "source_file": "Emilia_common_20261226_151738_seed888351450.webp",
-    "size_bytes": 453092
+    "size_bytes": 453086
   },
   {
     "id": "wix_shampoo_v1",
@@ -6379,7 +6379,7 @@
     "description": "Ganz nah",
     "image_file": "extra_shampoo_ultra_rare_v1.webp",
     "source_file": "Shampoo_ultra_rare_20261226_150652_seed947005223.webp",
-    "size_bytes": 531426
+    "size_bytes": 524278
   },
   {
     "id": "extra_shampoo_super_rare_v1",
@@ -6390,7 +6390,7 @@
     "description": "Mein Airen",
     "image_file": "extra_shampoo_super_rare_v1.webp",
     "source_file": "Shampoo_super_rare_20261226_150325_seed889314900.webp",
-    "size_bytes": 578500
+    "size_bytes": 577380
   },
   {
     "id": "extra_shampoo_rare_v1",
@@ -6401,7 +6401,7 @@
     "description": "Heiratsantrag",
     "image_file": "extra_shampoo_rare_v1.webp",
     "source_file": "Shampoo_rare_20261226_145852_seed2030740415.webp",
-    "size_bytes": 473022
+    "size_bytes": 473050
   },
   {
     "id": "extra_shampoo_uncommon_v1",
@@ -6412,7 +6412,7 @@
     "description": "Nekohanten",
     "image_file": "extra_shampoo_uncommon_v1.webp",
     "source_file": "Shampoo_uncommon_20261226_145507_seed969734303.webp",
-    "size_bytes": 536060
+    "size_bytes": 525120
   },
   {
     "id": "extra_shampoo_common_v1",
@@ -6423,7 +6423,7 @@
     "description": "Lieferung!",
     "image_file": "extra_shampoo_common_v1.webp",
     "source_file": "Shampoo_common_20261226_145139_seed5696877.webp",
-    "size_bytes": 578294
+    "size_bytes": 574794
   },
   {
     "id": "wix_ranma_v1",
@@ -6456,7 +6456,7 @@
     "description": "Klatschnass",
     "image_file": "extra_ranma_ultra_rare_v1.webp",
     "source_file": "Ranma_ultra_rare_20261226_144130_seed901062804.webp",
-    "size_bytes": 498114
+    "size_bytes": 499678
   },
   {
     "id": "extra_ranma_super_rare_v1",
@@ -6467,7 +6467,7 @@
     "description": "Hör auf zu glotzen!",
     "image_file": "extra_ranma_super_rare_v1.webp",
     "source_file": "Ranma_super_rare_20261226_143757_seed1080477888.webp",
-    "size_bytes": 478060
+    "size_bytes": 484588
   },
   {
     "id": "extra_ranma_rare_v1",
@@ -6478,7 +6478,7 @@
     "description": "Saotome-Stil",
     "image_file": "extra_ranma_rare_v1.webp",
     "source_file": "Ranma_rare_20261226_143442_seed603546719.webp",
-    "size_bytes": 401374
+    "size_bytes": 396530
   },
   {
     "id": "extra_ranma_uncommon_v1",
@@ -6489,7 +6489,7 @@
     "description": "Volltreffer",
     "image_file": "extra_ranma_uncommon_v1.webp",
     "source_file": "Ranma_uncommon_20261226_143133_seed23517678.webp",
-    "size_bytes": 427320
+    "size_bytes": 422762
   },
   {
     "id": "extra_ranma_common_v1",
@@ -6500,7 +6500,7 @@
     "description": "Kaltes Wasser!",
     "image_file": "extra_ranma_common_v1.webp",
     "source_file": "Ranma_common_20261226_142833_seed1258175139.webp",
-    "size_bytes": 400216
+    "size_bytes": 398160
   },
   {
     "id": "wix_zero_two_v1",
@@ -6533,7 +6533,7 @@
     "description": "Volle Synchronisation",
     "image_file": "extra_zero_two_ultra_rare_v1.webp",
     "source_file": "Zero_Two_ultra_rare_20261226_142112_seed734205083.webp",
-    "size_bytes": 421510
+    "size_bytes": 420558
   },
   {
     "id": "extra_zero_two_super_rare_v1",
@@ -6544,7 +6544,7 @@
     "description": "Komm spielen",
     "image_file": "extra_zero_two_super_rare_v1.webp",
     "source_file": "Zero_Two_super_rare_20261226_141830_seed1448310465.webp",
-    "size_bytes": 429334
+    "size_bytes": 429964
   },
   {
     "id": "extra_zero_two_rare_v1",
@@ -6555,7 +6555,7 @@
     "description": "Strelitzia",
     "image_file": "extra_zero_two_rare_v1.webp",
     "source_file": "Zero_Two_rare_20261226_141609_seed381948317.webp",
-    "size_bytes": 443420
+    "size_bytes": 440058
   },
   {
     "id": "extra_zero_two_uncommon_v1",
@@ -6566,7 +6566,7 @@
     "description": "Partnermörderin",
     "image_file": "extra_zero_two_uncommon_v1.webp",
     "source_file": "Zero_Two_uncommon_20261226_141337_seed551976062.webp",
-    "size_bytes": 353796
+    "size_bytes": 355800
   },
   {
     "id": "extra_zero_two_common_v1",
@@ -6577,7 +6577,7 @@
     "description": "Darling?",
     "image_file": "extra_zero_two_common_v1.webp",
     "source_file": "Zero_Two_common_20261226_141025_seed723609204.webp",
-    "size_bytes": 431152
+    "size_bytes": 428406
   },
   {
     "id": "wix_jessie_v1",
@@ -6599,7 +6599,7 @@
     "description": "Große Bühne",
     "image_file": "art_jessie_v1.webp",
     "source_file": "jessie_pokemon_8509254.png",
-    "size_bytes": 525160,
+    "size_bytes": 582316,
     "prev_source_files": [
       "Jessie_art_rare_20261226_140453_seed332366368.webp"
     ]
@@ -6613,7 +6613,7 @@
     "description": "Doppelter Ärger",
     "image_file": "extra_jessie_ultra_rare_v1.webp",
     "source_file": "Jessie_ultra_rare_20261226_140220_seed1480802691.webp",
-    "size_bytes": 432588
+    "size_bytes": 432842
   },
   {
     "id": "extra_jessie_super_rare_v1",
@@ -6624,7 +6624,7 @@
     "description": "Backstage-Star",
     "image_file": "extra_jessie_super_rare_v1.webp",
     "source_file": "Jessie_super_rare_20261226_135950_seed1848201621.webp",
-    "size_bytes": 455214
+    "size_bytes": 454052
   },
   {
     "id": "extra_jessie_rare_v1",
@@ -6635,7 +6635,7 @@
     "description": "Rampenlicht",
     "image_file": "extra_jessie_rare_v1.webp",
     "source_file": "Jessie_rare_20261226_135711_seed1595376409.webp",
-    "size_bytes": 413436
+    "size_bytes": 411684
   },
   {
     "id": "extra_jessie_uncommon_v1",
@@ -6646,7 +6646,7 @@
     "description": "Schuss in den Ofen",
     "image_file": "extra_jessie_uncommon_v1.webp",
     "source_file": "Jessie_uncommon_20261226_135412_seed246506667.webp",
-    "size_bytes": 374184
+    "size_bytes": 375620
   },
   {
     "id": "extra_jessie_common_v1",
@@ -6657,7 +6657,7 @@
     "description": "Das gibt Ärger!",
     "image_file": "extra_jessie_common_v1.webp",
     "source_file": "Jessie_common_20261226_135109_seed693609836.webp",
-    "size_bytes": 501976
+    "size_bytes": 498966
   },
   {
     "id": "wix_delia_ketchum_v1",
@@ -6690,7 +6690,7 @@
     "description": "Auf die Knie",
     "image_file": "extra_delia_ketchum_ultra_rare_v1.webp",
     "source_file": "Delia_Ketchum_ultra_rare_20261226_134147_seed936587043.webp",
-    "size_bytes": 428046
+    "size_bytes": 429552
   },
   {
     "id": "extra_delia_ketchum_super_rare_v1",
@@ -6701,7 +6701,7 @@
     "description": "Zimmerarrest",
     "image_file": "extra_delia_ketchum_super_rare_v1.webp",
     "source_file": "Delia_Ketchum_super_rare_20261226_133855_seed310904562.webp",
-    "size_bytes": 538108
+    "size_bytes": 517310
   },
   {
     "id": "extra_delia_ketchum_rare_v1",
@@ -6712,7 +6712,7 @@
     "description": "Strenge Erziehung",
     "image_file": "extra_delia_ketchum_rare_v1.webp",
     "source_file": "Delia_Ketchum_rare_20261226_133557_seed1250262431.webp",
-    "size_bytes": 437364
+    "size_bytes": 439388
   },
   {
     "id": "extra_delia_ketchum_uncommon_v1",
@@ -6723,7 +6723,7 @@
     "description": "Hausordnung",
     "image_file": "extra_delia_ketchum_uncommon_v1.webp",
     "source_file": "Delia_Ketchum_uncommon_20261226_133233_seed119793285.webp",
-    "size_bytes": 434024
+    "size_bytes": 433312
   },
   {
     "id": "extra_delia_ketchum_common_v1",
@@ -6734,7 +6734,7 @@
     "description": "Brav bleiben",
     "image_file": "extra_delia_ketchum_common_v1.webp",
     "source_file": "Delia_Ketchum_common_20261226_132848_seed26395455.webp",
-    "size_bytes": 428686
+    "size_bytes": 428586
   },
   {
     "id": "wix_ryuko_matoi_v1",
@@ -6767,7 +6767,7 @@
     "description": "Lebensfaser",
     "image_file": "extra_ryuko_matoi_ultra_rare_v1.webp",
     "source_file": "Ryuko_Matoi_ultra_rare_20261226_131855_seed472327355.webp",
-    "size_bytes": 520848
+    "size_bytes": 513680
   },
   {
     "id": "extra_ryuko_matoi_super_rare_v1",
@@ -6778,7 +6778,7 @@
     "description": "Nicht glotzen",
     "image_file": "extra_ryuko_matoi_super_rare_v1.webp",
     "source_file": "Ryuko_Matoi_super_rare_20261226_131549_seed828880268.webp",
-    "size_bytes": 462798
+    "size_bytes": 466428
   },
   {
     "id": "extra_ryuko_matoi_rare_v1",
@@ -6789,7 +6789,7 @@
     "description": "Vollgas",
     "image_file": "extra_ryuko_matoi_rare_v1.webp",
     "source_file": "Ryuko_Matoi_rare_20261226_131225_seed1306366269.webp",
-    "size_bytes": 495142
+    "size_bytes": 488414
   },
   {
     "id": "extra_ryuko_matoi_uncommon_v1",
@@ -6800,7 +6800,7 @@
     "description": "Scherenblatt",
     "image_file": "extra_ryuko_matoi_uncommon_v1.webp",
     "source_file": "Ryuko_Matoi_uncommon_20261226_130919_seed749913454.webp",
-    "size_bytes": 433498
+    "size_bytes": 434810
   },
   {
     "id": "extra_ryuko_matoi_common_v1",
@@ -6811,7 +6811,7 @@
     "description": "Kalter Wind",
     "image_file": "extra_ryuko_matoi_common_v1.webp",
     "source_file": "Ryuko_Matoi_common_20261226_130613_seed187008274.webp",
-    "size_bytes": 409808
+    "size_bytes": 408348
   },
   {
     "id": "extra_zero_two_rare_v2",
@@ -6822,7 +6822,7 @@
     "description": "Strelitzia",
     "image_file": "extra_zero_two_rare_v2.webp",
     "source_file": "Zero_Two_rare_20261226_120206_seed130145290.webp",
-    "size_bytes": 624210
+    "size_bytes": 622322
   },
   {
     "id": "extra_zero_two_uncommon_v2",
@@ -6833,7 +6833,7 @@
     "description": "Partnermörderin",
     "image_file": "extra_zero_two_uncommon_v2.webp",
     "source_file": "Zero_Two_uncommon_20261226_120125_seed1713339899.webp",
-    "size_bytes": 598576
+    "size_bytes": 593518
   },
   {
     "id": "extra_zero_two_common_v2",
@@ -6844,7 +6844,7 @@
     "description": "Darling?",
     "image_file": "extra_zero_two_common_v2.webp",
     "source_file": "Zero_Two_common_20261226_120043_seed295501795.webp",
-    "size_bytes": 639762
+    "size_bytes": 633436
   },
   {
     "id": "wix_koneko_toujou_v1",
@@ -6877,7 +6877,7 @@
     "description": "Schnurr-Modus",
     "image_file": "extra_koneko_toujou_ultra_rare_v1.webp",
     "source_file": "Koneko_Toujou_ultra_rare_20261226_115353_seed1996809727.webp",
-    "size_bytes": 473972
+    "size_bytes": 480156
   },
   {
     "id": "extra_koneko_toujou_super_rare_v1",
@@ -6888,7 +6888,7 @@
     "description": "Nur für dich",
     "image_file": "extra_koneko_toujou_super_rare_v1.webp",
     "source_file": "Koneko_Toujou_super_rare_20261226_115312_seed678981968.webp",
-    "size_bytes": 429844
+    "size_bytes": 430836
   },
   {
     "id": "extra_koneko_toujou_rare_v1",
@@ -6899,7 +6899,7 @@
     "description": "Weißes Kätzchen",
     "image_file": "extra_koneko_toujou_rare_v1.webp",
     "source_file": "Koneko_Toujou_rare_20261226_115230_seed720677529.webp",
-    "size_bytes": 506786
+    "size_bytes": 502624
   },
   {
     "id": "extra_koneko_toujou_uncommon_v1",
@@ -6910,7 +6910,7 @@
     "description": "Süßer Snack",
     "image_file": "extra_koneko_toujou_uncommon_v1.webp",
     "source_file": "Koneko_Toujou_uncommon_20261226_115149_seed1607687874.webp",
-    "size_bytes": 451778
+    "size_bytes": 457484
   },
   {
     "id": "extra_koneko_toujou_common_v1",
@@ -6921,7 +6921,7 @@
     "description": "Kalte Pfoten",
     "image_file": "extra_koneko_toujou_common_v1.webp",
     "source_file": "Koneko_Toujou_common_20261226_115107_seed1321901502.webp",
-    "size_bytes": 411874
+    "size_bytes": 414262
   },
   {
     "id": "wix_delia_ketchum_v2",
@@ -6954,7 +6954,7 @@
     "description": "Auf die Knie",
     "image_file": "extra_delia_ketchum_ultra_rare_v2.webp",
     "source_file": "Delia_Ketchum_ultra_rare_20261226_114903_seed1172308193.webp",
-    "size_bytes": 473562
+    "size_bytes": 473068
   },
   {
     "id": "extra_delia_ketchum_super_rare_v2",
@@ -6965,7 +6965,7 @@
     "description": "Zimmerarrest",
     "image_file": "extra_delia_ketchum_super_rare_v2.webp",
     "source_file": "Delia_Ketchum_super_rare_20261226_114822_seed1824565138.webp",
-    "size_bytes": 469538
+    "size_bytes": 479454
   },
   {
     "id": "extra_delia_ketchum_rare_v2",
@@ -6976,7 +6976,7 @@
     "description": "Strenge Erziehung",
     "image_file": "extra_delia_ketchum_rare_v2.webp",
     "source_file": "Delia_Ketchum_rare_20261226_114740_seed1763039735.webp",
-    "size_bytes": 432284
+    "size_bytes": 434146
   },
   {
     "id": "extra_delia_ketchum_uncommon_v2",
@@ -6987,7 +6987,7 @@
     "description": "Hausordnung",
     "image_file": "extra_delia_ketchum_uncommon_v2.webp",
     "source_file": "Delia_Ketchum_uncommon_20261226_114658_seed1633896353.webp",
-    "size_bytes": 455228
+    "size_bytes": 459906
   },
   {
     "id": "extra_delia_ketchum_common_v2",
@@ -6998,7 +6998,7 @@
     "description": "Brav bleiben",
     "image_file": "extra_delia_ketchum_common_v2.webp",
     "source_file": "Delia_Ketchum_common_20261226_114617_seed1296003631.webp",
-    "size_bytes": 467510
+    "size_bytes": 464652
   },
   {
     "id": "wix_nazuna_nanakusa_v1",
@@ -7031,7 +7031,7 @@
     "description": "Durststrecke",
     "image_file": "extra_nazuna_nanakusa_ultra_rare_v1.webp",
     "source_file": "Nazuna_Nanakusa_ultra_rare_20261226_114412_seed696534205.webp",
-    "size_bytes": 490534
+    "size_bytes": 500186
   },
   {
     "id": "extra_nazuna_nanakusa_super_rare_v1",
@@ -7042,7 +7042,7 @@
     "description": "Ein kleiner Biss",
     "image_file": "extra_nazuna_nanakusa_super_rare_v1.webp",
     "source_file": "Nazuna_Nanakusa_super_rare_20261226_114331_seed1240719793.webp",
-    "size_bytes": 429128
+    "size_bytes": 431766
   },
   {
     "id": "extra_nazuna_nanakusa_rare_v1",
@@ -7053,7 +7053,7 @@
     "description": "Blutsaugerin",
     "image_file": "extra_nazuna_nanakusa_rare_v1.webp",
     "source_file": "Nazuna_Nanakusa_rare_20261226_114249_seed1001823311.webp",
-    "size_bytes": 489470
+    "size_bytes": 492638
   },
   {
     "id": "extra_nazuna_nanakusa_uncommon_v1",
@@ -7064,7 +7064,7 @@
     "description": "Lass fliegen",
     "image_file": "extra_nazuna_nanakusa_uncommon_v1.webp",
     "source_file": "Nazuna_Nanakusa_uncommon_20261226_114208_seed1592808442.webp",
-    "size_bytes": 483604
+    "size_bytes": 484984
   },
   {
     "id": "extra_nazuna_nanakusa_common_v1",
@@ -7075,7 +7075,7 @@
     "description": "Nachtschwärmer",
     "image_file": "extra_nazuna_nanakusa_common_v1.webp",
     "source_file": "Nazuna_Nanakusa_common_20261226_114126_seed1859691353.webp",
-    "size_bytes": 515438
+    "size_bytes": 514168
   },
   {
     "id": "art_asuka_langley_v1",
@@ -7097,7 +7097,7 @@
     "description": "Zweite Kinder",
     "image_file": "extra_asuka_langley_common_v1.webp",
     "source_file": "Asuka_Langley_common_20261226_204938_seed759145360.webp",
-    "size_bytes": 504416
+    "size_bytes": 489100
   },
   {
     "id": "extra_asuka_langley_rare_v1",
@@ -7108,7 +7108,7 @@
     "description": "Unit-02",
     "image_file": "extra_asuka_langley_rare_v1.webp",
     "source_file": "Asuka_Langley_rare_20261226_205225_seed925261350.webp",
-    "size_bytes": 503148
+    "size_bytes": 492052
   },
   {
     "id": "extra_asuka_langley_super_rare_v1",
@@ -7119,7 +7119,7 @@
     "description": "Nicht glotzen!",
     "image_file": "extra_asuka_langley_super_rare_v1.webp",
     "source_file": "Asuka_Langley_super_rare_20261226_205414_seed214434086.webp",
-    "size_bytes": 463328
+    "size_bytes": 446546
   },
   {
     "id": "extra_asuka_langley_ultra_rare_v1",
@@ -7130,7 +7130,7 @@
     "description": "Volle Leistung",
     "image_file": "extra_asuka_langley_ultra_rare_v1.webp",
     "source_file": "Asuka_Langley_ultra_rare_20261226_205540_seed510732246.webp",
-    "size_bytes": 515094
+    "size_bytes": 494688
   },
   {
     "id": "extra_asuka_langley_uncommon_v1",
@@ -7141,7 +7141,7 @@
     "description": "Anta Baka?",
     "image_file": "extra_asuka_langley_uncommon_v1.webp",
     "source_file": "Asuka_Langley_uncommon_20261226_205107_seed705309445.webp",
-    "size_bytes": 463316
+    "size_bytes": 450750
   },
   {
     "id": "wix_asuka_langley_v1",
@@ -7163,7 +7163,7 @@
     "description": "Ich suppose",
     "image_file": "extra_beatrice_common_v1.webp",
     "source_file": "Beatrice_common_20261226_210005_seed1214123197.webp",
-    "size_bytes": 475708
+    "size_bytes": 463842
   },
   {
     "id": "art_rei_ayanami_v1",
@@ -7185,7 +7185,7 @@
     "description": "Abendzug",
     "image_file": "extra_rei_ayanami_common_v1.webp",
     "source_file": "Rei_Ayanami_common_20261226_204002_seed1929441968.webp",
-    "size_bytes": 544660
+    "size_bytes": 516060
   },
   {
     "id": "extra_rei_ayanami_rare_v1",
@@ -7196,7 +7196,7 @@
     "description": "Synchronisation",
     "image_file": "extra_rei_ayanami_rare_v1.webp",
     "source_file": "Rei_Ayanami_rare_20261226_204243_seed1736859956.webp",
-    "size_bytes": 457038
+    "size_bytes": 451004
   },
   {
     "id": "extra_rei_ayanami_super_rare_v1",
@@ -7207,7 +7207,7 @@
     "description": "Verletzlich",
     "image_file": "extra_rei_ayanami_super_rare_v1.webp",
     "source_file": "Rei_Ayanami_super_rare_20261226_204403_seed1628041849.webp",
-    "size_bytes": 454726
+    "size_bytes": 445398
   },
   {
     "id": "extra_rei_ayanami_ultra_rare_v1",
@@ -7218,7 +7218,7 @@
     "description": "LCL-Bad",
     "image_file": "extra_rei_ayanami_ultra_rare_v1.webp",
     "source_file": "Rei_Ayanami_ultra_rare_20261226_204533_seed1454933609.webp",
-    "size_bytes": 511380
+    "size_bytes": 487458
   },
   {
     "id": "extra_rei_ayanami_uncommon_v1",
@@ -7229,7 +7229,7 @@
     "description": "Erste Kinder",
     "image_file": "extra_rei_ayanami_uncommon_v1.webp",
     "source_file": "Rei_Ayanami_uncommon_20261226_204122_seed1980403558.webp",
-    "size_bytes": 394774
+    "size_bytes": 393550
   },
   {
     "id": "wix_rei_ayanami_v1",
@@ -7251,7 +7251,7 @@
     "description": "Bibliothek",
     "image_file": "extra_beatrice_uncommon_v1.webp",
     "source_file": "Beatrice_uncommon_20261226_210140_seed644150126.webp",
-    "size_bytes": 467098
+    "size_bytes": 444232
   },
   {
     "id": "extra_beatrice_rare_v1",
@@ -7262,7 +7262,7 @@
     "description": "Verbotenes Archiv",
     "image_file": "extra_beatrice_rare_v1.webp",
     "source_file": "Beatrice_rare_20261226_210317_seed182163877.webp",
-    "size_bytes": 473502
+    "size_bytes": 459520
   },
   {
     "id": "extra_beatrice_super_rare_v1",
@@ -7273,7 +7273,7 @@
     "description": "Geheimer Vertrag",
     "image_file": "extra_beatrice_super_rare_v1.webp",
     "source_file": "Beatrice_super_rare_20261226_210441_seed1358466030.webp",
-    "size_bytes": 487630
+    "size_bytes": 480138
   },
   {
     "id": "extra_beatrice_ultra_rare_v1",
@@ -7284,7 +7284,7 @@
     "description": "Yin-Magie",
     "image_file": "extra_beatrice_ultra_rare_v1.webp",
     "source_file": "Beatrice_ultra_rare_20261226_210608_seed1984834676.webp",
-    "size_bytes": 515862
+    "size_bytes": 498166
   },
   {
     "id": "art_beatrice_v1",
@@ -7317,7 +7317,7 @@
     "description": "Guitarhero",
     "image_file": "extra_hitori_gotoh_common_v1.webp",
     "source_file": "Hitori_Gotoh_common_20261226_211037_seed358384285.webp",
-    "size_bytes": 553482
+    "size_bytes": 529250
   },
   {
     "id": "extra_hitori_gotoh_uncommon_v1",
@@ -7328,7 +7328,7 @@
     "description": "Schrank-Probe",
     "image_file": "extra_hitori_gotoh_uncommon_v1.webp",
     "source_file": "Hitori_Gotoh_uncommon_20261226_211155_seed813091291.webp",
-    "size_bytes": 459380
+    "size_bytes": 452072
   },
   {
     "id": "extra_hitori_gotoh_rare_v1",
@@ -7339,7 +7339,7 @@
     "description": "Kessoku Band",
     "image_file": "extra_hitori_gotoh_rare_v1.webp",
     "source_file": "Hitori_Gotoh_rare_20261226_211313_seed977521110.webp",
-    "size_bytes": 487662
+    "size_bytes": 470188
   },
   {
     "id": "extra_hitori_gotoh_super_rare_v1",
@@ -7350,7 +7350,7 @@
     "description": "Solo-Übung",
     "image_file": "extra_hitori_gotoh_super_rare_v1.webp",
     "source_file": "Hitori_Gotoh_super_rare_20261226_211432_seed789949841.webp",
-    "size_bytes": 515946
+    "size_bytes": 502284
   },
   {
     "id": "extra_hitori_gotoh_ultra_rare_v1",
@@ -7361,7 +7361,7 @@
     "description": "Voller Verstärker",
     "image_file": "extra_hitori_gotoh_ultra_rare_v1.webp",
     "source_file": "Hitori_Gotoh_ultra_rare_20261226_211553_seed1508408430.webp",
-    "size_bytes": 531938
+    "size_bytes": 515380
   },
   {
     "id": "art_hitori_gotoh_v1",
@@ -7419,7 +7419,7 @@
     "image_file": "extra_spongebob_ultra_rare_v1.webp",
     "source_file": "SpongeBob_ultra_rare_20261226_223327_seed1448952090.webp",
     "pack": "spongebob",
-    "size_bytes": 366618
+    "size_bytes": 365464
   },
   {
     "id": "extra_spongebob_super_rare_v1",
@@ -7431,7 +7431,7 @@
     "image_file": "extra_spongebob_super_rare_v1.webp",
     "source_file": "SpongeBob_super_rare_20261226_223218_seed500188963.webp",
     "pack": "spongebob",
-    "size_bytes": 361636
+    "size_bytes": 367000
   },
   {
     "id": "extra_spongebob_rare_v1",
@@ -7443,7 +7443,7 @@
     "image_file": "extra_spongebob_rare_v1.webp",
     "source_file": "SpongeBob_rare_20261226_223103_seed259319661.webp",
     "pack": "spongebob",
-    "size_bytes": 355706
+    "size_bytes": 354218
   },
   {
     "id": "extra_spongebob_uncommon_v1",
@@ -7455,7 +7455,7 @@
     "image_file": "extra_spongebob_uncommon_v1.webp",
     "source_file": "SpongeBob_uncommon_20261226_222940_seed165382248.webp",
     "pack": "spongebob",
-    "size_bytes": 351396
+    "size_bytes": 349808
   },
   {
     "id": "extra_spongebob_common_v1",
@@ -7467,7 +7467,7 @@
     "image_file": "extra_spongebob_common_v1.webp",
     "source_file": "SpongeBob_common_20261226_222825_seed1931193226.webp",
     "pack": "spongebob",
-    "size_bytes": 347906
+    "size_bytes": 347580
   },
   {
     "id": "wix_spongebob_v2",
@@ -7503,7 +7503,7 @@
     "image_file": "extra_spongebob_ultra_rare_v2.webp",
     "source_file": "SpongeBob_ultra_rare_20261226_222511_seed224557752.webp",
     "pack": "spongebob",
-    "size_bytes": 557682
+    "size_bytes": 564166
   },
   {
     "id": "extra_spongebob_super_rare_v2",
@@ -7515,7 +7515,7 @@
     "image_file": "extra_spongebob_super_rare_v2.webp",
     "source_file": "SpongeBob_super_rare_20261226_222438_seed1122292987.webp",
     "pack": "spongebob",
-    "size_bytes": 567444
+    "size_bytes": 559262
   },
   {
     "id": "extra_spongebob_rare_v2",
@@ -7527,7 +7527,7 @@
     "image_file": "extra_spongebob_rare_v2.webp",
     "source_file": "SpongeBob_rare_20261226_222406_seed2019755186.webp",
     "pack": "spongebob",
-    "size_bytes": 474804
+    "size_bytes": 478690
   },
   {
     "id": "extra_spongebob_uncommon_v2",
@@ -7539,7 +7539,7 @@
     "image_file": "extra_spongebob_uncommon_v2.webp",
     "source_file": "SpongeBob_uncommon_20261226_222333_seed680141611.webp",
     "pack": "spongebob",
-    "size_bytes": 478168
+    "size_bytes": 477210
   },
   {
     "id": "extra_spongebob_common_v2",
@@ -7551,7 +7551,7 @@
     "image_file": "extra_spongebob_common_v2.webp",
     "source_file": "SpongeBob_common_20261226_222300_seed998270881.webp",
     "pack": "spongebob",
-    "size_bytes": 507902
+    "size_bytes": 507920
   },
   {
     "id": "wix_spongebob_v3",
@@ -7584,7 +7584,7 @@
     "description": "Hochdruck",
     "image_file": "extra_spongebob_ultra_rare_v3.webp",
     "source_file": "SpongeBob_ultra_rare_20261226_230441_seed907040796.webp",
-    "size_bytes": 413354
+    "size_bytes": 407998
   },
   {
     "id": "extra_spongebob_super_rare_v3",
@@ -7595,7 +7595,7 @@
     "description": "Tropischer Sturm",
     "image_file": "extra_spongebob_super_rare_v3.webp",
     "source_file": "SpongeBob_super_rare_20261226_230308_seed869544351.webp",
-    "size_bytes": 502408
+    "size_bytes": 498440
   },
   {
     "id": "extra_spongebob_rare_v3",
@@ -7606,7 +7606,7 @@
     "description": "Volle Wucht",
     "image_file": "extra_spongebob_rare_v3.webp",
     "source_file": "SpongeBob_rare_20261226_230141_seed661959656.webp",
-    "size_bytes": 440280
+    "size_bytes": 438356
   },
   {
     "id": "extra_spongebob_uncommon_v3",
@@ -7617,7 +7617,7 @@
     "description": "Welle reiten",
     "image_file": "extra_spongebob_uncommon_v3.webp",
     "source_file": "SpongeBob_uncommon_20261226_230011_seed860798394.webp",
-    "size_bytes": 420862
+    "size_bytes": 417568
   },
   {
     "id": "extra_spongebob_common_v3",
@@ -7628,7 +7628,7 @@
     "description": "Quallenjagd",
     "image_file": "extra_spongebob_common_v3.webp",
     "source_file": "SpongeBob_common_20261226_225853_seed457902281.webp",
-    "size_bytes": 407098
+    "size_bytes": 403256
   },
   {
     "id": "art_dandonfuga_test_v1",
@@ -7672,7 +7672,7 @@
     "description": "Feldexperiment",
     "image_file": "extra_kurisu_makise_ultra_rare_v1.webp",
     "source_file": "Kurisu_Makise_ultra_rare_20261227_104923_seed432908181.webp",
-    "size_bytes": 517036
+    "size_bytes": 502180
   },
   {
     "id": "extra_kurisu_makise_super_rare_v1",
@@ -7683,7 +7683,7 @@
     "description": "Doktorspiele",
     "image_file": "extra_kurisu_makise_super_rare_v1.webp",
     "source_file": "Kurisu_Makise_super_rare_20261227_104748_seed1525868831.webp",
-    "size_bytes": 509892
+    "size_bytes": 492356
   },
   {
     "id": "extra_kurisu_makise_rare_v1",
@@ -7694,7 +7694,7 @@
     "description": "Untersuchung",
     "image_file": "extra_kurisu_makise_rare_v1.webp",
     "source_file": "Kurisu_Makise_rare_20261227_104612_seed763327720.webp",
-    "size_bytes": 452682
+    "size_bytes": 448260
   },
   {
     "id": "extra_kurisu_makise_uncommon_v1",
@@ -7705,7 +7705,7 @@
     "description": "Labormitglied 004",
     "image_file": "extra_kurisu_makise_uncommon_v1.webp",
     "source_file": "Kurisu_Makise_uncommon_20261227_104442_seed887711548.webp",
-    "size_bytes": 464178
+    "size_bytes": 449870
   },
   {
     "id": "extra_kurisu_makise_common_v1",
@@ -7716,7 +7716,7 @@
     "description": "Christina!",
     "image_file": "extra_kurisu_makise_common_v1.webp",
     "source_file": "Kurisu_Makise_common_20261227_104254_seed1693675563.webp",
-    "size_bytes": 531938
+    "size_bytes": 515994
   },
   {
     "id": "wix_tamaki_kotatsu_v1",
@@ -7727,7 +7727,7 @@
     "description": "Lucky Lechery",
     "image_file": "wix_tamaki_kotatsu_v1.webp",
     "source_file": "tamaki_kotatsu_4116612.png",
-    "size_bytes": 360300,
+    "size_bytes": 368994,
     "prev_source_files": [
       "Tamaki_Kotatsu_wix_rare_20261227_104128_seed1936056104.webp"
     ]
@@ -7752,7 +7752,7 @@
     "description": "Überhitzt",
     "image_file": "extra_tamaki_kotatsu_ultra_rare_v1.webp",
     "source_file": "tamaki_kotatsu_4173602.png",
-    "size_bytes": 530018,
+    "size_bytes": 519186,
     "prev_source_files": [
       "Tamaki_Kotatsu_ultra_rare_20261227_103825_seed1085970958.webp"
     ]
@@ -7766,7 +7766,7 @@
     "description": "Glück im Unglück",
     "image_file": "extra_tamaki_kotatsu_super_rare_v1.webp",
     "source_file": "tamaki_kotatsu_9496878.png",
-    "size_bytes": 611958,
+    "size_bytes": 787054,
     "prev_source_files": [
       "Tamaki_Kotatsu_super_rare_20261227_103631_seed883870196.webp"
     ]
@@ -7780,7 +7780,7 @@
     "description": "Nekomata",
     "image_file": "extra_tamaki_kotatsu_rare_v1.webp",
     "source_file": "tamaki_kotatsu_5264439.png",
-    "size_bytes": 426908,
+    "size_bytes": 386170,
     "prev_source_files": [
       "Tamaki_Kotatsu_rare_20261227_103504_seed570730708.webp"
     ]
@@ -7794,7 +7794,7 @@
     "description": "Schon wieder!",
     "image_file": "extra_tamaki_kotatsu_uncommon_v1.webp",
     "source_file": "tamaki_kotatsu_5714621.png",
-    "size_bytes": 354858,
+    "size_bytes": 307024,
     "prev_source_files": [
       "Tamaki_Kotatsu_uncommon_20261227_103343_seed984777072.webp"
     ]
@@ -7808,7 +7808,7 @@
     "description": "Fehlalarm",
     "image_file": "extra_tamaki_kotatsu_common_v1.webp",
     "source_file": "Tamaki_Kotatsu_common_20261227_103214_seed1202119244.webp",
-    "size_bytes": 410536
+    "size_bytes": 395822
   },
   {
     "id": "extra_pakura_uncommon_v1",
@@ -7819,7 +7819,7 @@
     "description": "Versengen",
     "image_file": "extra_pakura_uncommon_v1.webp",
     "source_file": "pakura_naruto_11322659.png",
-    "size_bytes": 389296,
+    "size_bytes": 362280,
     "prev_source_files": [
       "Pakura_uncommon_20261227_105529_seed653093514.webp"
     ]
@@ -7833,7 +7833,7 @@
     "description": "Heldin von Suna",
     "image_file": "extra_pakura_common_v1.webp",
     "source_file": "pakura_naruto_10950306.png",
-    "size_bytes": 296208,
+    "size_bytes": 292264,
     "prev_source_files": [
       "Pakura_common_20261227_105356_seed197814185.webp"
     ]
@@ -7848,7 +7848,7 @@
     "image_file": "extra_spongebob_super_rare_v4.webp",
     "source_file": "spongebob_super_rare_eingerahmt_20261227_213039.webp",
     "pack": "spongebob",
-    "size_bytes": 657854
+    "size_bytes": 636252
   },
   {
     "id": "wix_white_queen_v1",
@@ -7883,7 +7883,7 @@
     "description": "Dominanz",
     "image_file": "extra_white_queen_ultra_rare_v1.webp",
     "source_file": "White_Queen_ultra_rare_20261228_003548_seed1668208087.webp",
-    "size_bytes": 527178,
+    "size_bytes": 529790,
     "pack": "anime_anfall"
   },
   {
@@ -7895,7 +7895,7 @@
     "description": "Eiskalt",
     "image_file": "extra_white_queen_super_rare_v1.webp",
     "source_file": "White_Queen_super_rare_20261228_003441_seed1326610354.webp",
-    "size_bytes": 538338,
+    "size_bytes": 539970,
     "pack": "anime_anfall"
   },
   {
@@ -7907,7 +7907,7 @@
     "description": "Schachfigur",
     "image_file": "extra_white_queen_rare_v1.webp",
     "source_file": "White_Queen_rare_20261228_003323_seed636399591.webp",
-    "size_bytes": 605374,
+    "size_bytes": 598152,
     "pack": "anime_anfall"
   },
   {
@@ -7919,7 +7919,7 @@
     "description": "Lucifugus",
     "image_file": "extra_white_queen_uncommon_v1.webp",
     "source_file": "White_Queen_uncommon_20261228_003202_seed1165404811.webp",
-    "size_bytes": 569014,
+    "size_bytes": 555844,
     "pack": "anime_anfall"
   },
   {
@@ -7931,7 +7931,7 @@
     "description": "Weiße Königin",
     "image_file": "extra_white_queen_common_v1.webp",
     "source_file": "White_Queen_common_20261228_003038_seed638143550.webp",
-    "size_bytes": 541012,
+    "size_bytes": 540718,
     "pack": "anime_anfall"
   },
   {
@@ -7943,7 +7943,7 @@
     "description": "Zeitlos",
     "image_file": "wix_kurumi_tokisaki_v1.webp",
     "source_file": "tokisaki_kurumi_1394163.png",
-    "size_bytes": 437700,
+    "size_bytes": 509410,
     "prev_source_files": [
       "Kurumi_Tokisaki_wix_rare_20261228_002918_seed895929232.webp"
     ],
@@ -7958,7 +7958,7 @@
     "description": "Schattenwelt",
     "image_file": "art_kurumi_tokisaki_v1.webp",
     "source_file": "tokisaki_kurumi_6374667_2.png",
-    "size_bytes": 374914,
+    "size_bytes": 378034,
     "prev_source_files": [
       "Kurumi_Tokisaki_art_rare_20261228_002800_seed770078810.webp",
       "tokisaki_kurumi_6374667.png"
@@ -7974,7 +7974,7 @@
     "description": "Zwölfte Kugel",
     "image_file": "extra_kurumi_tokisaki_ultra_rare_v1.webp",
     "source_file": "tokisaki_kurumi_spirit_10307703.png",
-    "size_bytes": 536178,
+    "size_bytes": 548748,
     "prev_source_files": [
       "Kurumi_Tokisaki_ultra_rare_20261228_002639_seed1215319974.webp"
     ],
@@ -7989,7 +7989,7 @@
     "description": "Meine Zeit",
     "image_file": "extra_kurumi_tokisaki_super_rare_v1.webp",
     "source_file": "tokisaki_kurumi_5470326.png",
-    "size_bytes": 591694,
+    "size_bytes": 591372,
     "prev_source_files": [
       "Kurumi_Tokisaki_super_rare_20261228_002521_seed1579029131.webp"
     ],
@@ -8004,7 +8004,7 @@
     "description": "Zeitraffer",
     "image_file": "extra_kurumi_tokisaki_rare_v1.webp",
     "source_file": "Kurumi_Tokisaki_rare_20261228_002400_seed547150126.webp",
-    "size_bytes": 550254,
+    "size_bytes": 530472,
     "pack": "anime_anfall"
   },
   {
@@ -8016,7 +8016,7 @@
     "description": "Zafkiel",
     "image_file": "extra_kurumi_tokisaki_uncommon_v1.webp",
     "source_file": "Kurumi_Tokisaki_uncommon_20261228_002242_seed1828827977.webp",
-    "size_bytes": 452120,
+    "size_bytes": 452618,
     "pack": "anime_anfall"
   },
   {
@@ -8028,7 +8028,7 @@
     "description": "Nightmare",
     "image_file": "extra_kurumi_tokisaki_common_v1.webp",
     "source_file": "Kurumi_Tokisaki_common_20261228_002121_seed506452994.webp",
-    "size_bytes": 451138,
+    "size_bytes": 445736,
     "pack": "anime_anfall"
   },
   {
@@ -8064,7 +8064,7 @@
     "description": "Blutrausch",
     "image_file": "extra_marceline_ultra_rare_v1.webp",
     "source_file": "Marceline_ultra_rare_20261228_001747_seed141683635.webp",
-    "size_bytes": 363188,
+    "size_bytes": 360186,
     "pack": "anime_anfall"
   },
   {
@@ -8076,7 +8076,7 @@
     "description": "Ein kleiner Biss",
     "image_file": "extra_marceline_super_rare_v1.webp",
     "source_file": "Marceline_super_rare_20261228_001641_seed604104514.webp",
-    "size_bytes": 342526,
+    "size_bytes": 343434,
     "pack": "anime_anfall"
   },
   {
@@ -8088,7 +8088,7 @@
     "description": "Durst",
     "image_file": "extra_marceline_rare_v1.webp",
     "source_file": "Marceline_rare_20261228_001535_seed388080518.webp",
-    "size_bytes": 311482,
+    "size_bytes": 308108,
     "pack": "anime_anfall"
   },
   {
@@ -8100,7 +8100,7 @@
     "description": "Rote Farbe",
     "image_file": "extra_marceline_uncommon_v1.webp",
     "source_file": "Marceline_uncommon_20261228_001439_seed1175674198.webp",
-    "size_bytes": 270090,
+    "size_bytes": 272186,
     "pack": "anime_anfall"
   },
   {
@@ -8112,7 +8112,7 @@
     "description": "Vampir-Königin",
     "image_file": "extra_marceline_common_v1.webp",
     "source_file": "Marceline_common_20261228_001331_seed644590997.webp",
-    "size_bytes": 361322,
+    "size_bytes": 361896,
     "pack": "anime_anfall"
   },
   {
@@ -8148,7 +8148,7 @@
     "description": "Verloren",
     "image_file": "extra_kaguya_shinomiya_ultra_rare_v1.webp",
     "source_file": "Kaguya_Shinomiya_ultra_rare_20261228_000932_seed22501171.webp",
-    "size_bytes": 386084,
+    "size_bytes": 383820,
     "pack": "anime_anfall"
   },
   {
@@ -8160,7 +8160,7 @@
     "description": "Geständnis",
     "image_file": "extra_kaguya_shinomiya_super_rare_v1.webp",
     "source_file": "Kaguya_Shinomiya_super_rare_20261228_000811_seed399528005.webp",
-    "size_bytes": 415268,
+    "size_bytes": 414830,
     "pack": "anime_anfall"
   },
   {
@@ -8172,7 +8172,7 @@
     "description": "Schachmatt",
     "image_file": "extra_kaguya_shinomiya_rare_v1.webp",
     "source_file": "Kaguya_Shinomiya_rare_20261228_000653_seed789033767.webp",
-    "size_bytes": 376978,
+    "size_bytes": 376346,
     "pack": "anime_anfall"
   },
   {
@@ -8184,7 +8184,7 @@
     "description": "Volltreffer",
     "image_file": "extra_kaguya_shinomiya_uncommon_v1.webp",
     "source_file": "Kaguya_Shinomiya_uncommon_20261228_000532_seed616084157.webp",
-    "size_bytes": 395140,
+    "size_bytes": 394772,
     "pack": "anime_anfall"
   },
   {
@@ -8196,7 +8196,7 @@
     "description": "O Kawaii Koto",
     "image_file": "extra_kaguya_shinomiya_common_v1.webp",
     "source_file": "Kaguya_Shinomiya_common_20261228_000401_seed474510917.webp",
-    "size_bytes": 380398,
+    "size_bytes": 376748,
     "pack": "anime_anfall"
   },
   {
@@ -8208,7 +8208,7 @@
     "description": "F*ck",
     "image_file": "wix_roxy_migurdia_v1.webp",
     "source_file": "roxy_migurdia_4348660.png",
-    "size_bytes": 347858,
+    "size_bytes": 363068,
     "prev_source_files": [
       "Roxy_Migurdia_wix_rare_20261228_000241_seed1269657295.webp"
     ],
@@ -8223,7 +8223,7 @@
     "description": "Schrein",
     "image_file": "art_roxy_migurdia_v1.webp",
     "source_file": "roxy_migurdia_4373637.png",
-    "size_bytes": 339510,
+    "size_bytes": 311138,
     "prev_source_files": [
       "Roxy_Migurdia_art_rare_20261228_000122_seed197190986.webp"
     ],
@@ -8238,7 +8238,7 @@
     "description": "Angebetet",
     "image_file": "extra_roxy_migurdia_ultra_rare_v1.webp",
     "source_file": "roxy_migurdia_5158979.png",
-    "size_bytes": 428856,
+    "size_bytes": 359190,
     "prev_source_files": [
       "Roxy_Migurdia_ultra_rare_20261228_000004_seed1175661151.webp"
     ],
@@ -8253,7 +8253,7 @@
     "description": "Geheimnis",
     "image_file": "extra_roxy_migurdia_super_rare_v1.webp",
     "source_file": "roxy_migurdia_6579320.png",
-    "size_bytes": 441152,
+    "size_bytes": 429364,
     "prev_source_files": [
       "Roxy_Migurdia_super_rare_20261227_235847_seed1795575832.webp"
     ],
@@ -8268,7 +8268,7 @@
     "description": "Heilige Reliquie",
     "image_file": "extra_roxy_migurdia_rare_v1.webp",
     "source_file": "roxy_migurdia_6877579.png",
-    "size_bytes": 468016,
+    "size_bytes": 429914,
     "prev_source_files": [
       "Roxy_Migurdia_rare_20261227_235729_seed2059325292.webp"
     ],
@@ -8283,7 +8283,7 @@
     "description": "Windstoß",
     "image_file": "extra_roxy_migurdia_uncommon_v1.webp",
     "source_file": "Roxy_Migurdia_uncommon_20261227_235601_seed711222947.webp",
-    "size_bytes": 463580,
+    "size_bytes": 461314,
     "pack": "anime_anfall"
   },
   {
@@ -8295,7 +8295,7 @@
     "description": "Wasser-Göttin",
     "image_file": "extra_roxy_migurdia_common_v1.webp",
     "source_file": "roxy_migurdia_7713977.png",
-    "size_bytes": 443452,
+    "size_bytes": 465248,
     "prev_source_files": [
       "Roxy_Migurdia_common_20261227_235438_seed2048061496.webp"
     ],
@@ -8334,7 +8334,7 @@
     "description": "Volle Härte",
     "image_file": "extra_eris_greyrat_ultra_rare_v1.webp",
     "source_file": "Eris_Greyrat_ultra_rare_20261227_235036_seed1519242951.webp",
-    "size_bytes": 498002,
+    "size_bytes": 487864,
     "pack": "anime_anfall"
   },
   {
@@ -8346,7 +8346,7 @@
     "description": "Gezähmt?",
     "image_file": "extra_eris_greyrat_super_rare_v1.webp",
     "source_file": "Eris_Greyrat_super_rare_20261227_234917_seed1126728755.webp",
-    "size_bytes": 455652,
+    "size_bytes": 452416,
     "pack": "anime_anfall"
   },
   {
@@ -8358,7 +8358,7 @@
     "description": "Mad Dog",
     "image_file": "extra_eris_greyrat_rare_v1.webp",
     "source_file": "Eris_Greyrat_rare_20261227_234756_seed788398287.webp",
-    "size_bytes": 452940,
+    "size_bytes": 447616,
     "pack": "anime_anfall"
   },
   {
@@ -8370,7 +8370,7 @@
     "description": "Hitzkopf",
     "image_file": "extra_eris_greyrat_uncommon_v1.webp",
     "source_file": "Eris_Greyrat_uncommon_20261227_234635_seed313683982.webp",
-    "size_bytes": 397544,
+    "size_bytes": 388104,
     "pack": "anime_anfall"
   },
   {
@@ -8382,7 +8382,7 @@
     "description": "Schwertheilige",
     "image_file": "extra_eris_greyrat_common_v1.webp",
     "source_file": "Eris_Greyrat_common_20261227_234432_seed1544209719.webp",
-    "size_bytes": 560072,
+    "size_bytes": 549488,
     "pack": "anime_anfall"
   },
   {
@@ -8394,7 +8394,7 @@
     "description": "Schwertheilige",
     "image_file": "extra_eris_greyrat_common_v2.webp",
     "source_file": "Eris_Greyrat_common_20261227_234213_seed1725864486.webp",
-    "size_bytes": 390210,
+    "size_bytes": 389908,
     "pack": "anime_anfall"
   },
   {
@@ -8406,7 +8406,7 @@
     "description": "Schwertheilige",
     "image_file": "extra_eris_greyrat_common_v3.webp",
     "source_file": "Eris_Greyrat_common_20261227_233246_seed1678844025.webp",
-    "size_bytes": 591724,
+    "size_bytes": 581620,
     "pack": "anime_anfall"
   },
   {
@@ -8418,7 +8418,7 @@
     "description": "Geheimnis",
     "image_file": "extra_roxy_migurdia_super_rare_v2.webp",
     "source_file": "roxy_migurdia_7793048.png",
-    "size_bytes": 420320,
+    "size_bytes": 393068,
     "prev_source_files": [
       "Roxy_Migurdia_super_rare_20261227_232301_seed1907448561.webp"
     ],
@@ -8433,7 +8433,7 @@
     "description": "Heilige Reliquie",
     "image_file": "extra_roxy_migurdia_rare_v2.webp",
     "source_file": "Roxy_Migurdia_rare_20261227_232131_seed2046347117.webp",
-    "size_bytes": 432106,
+    "size_bytes": 423904,
     "pack": "anime_anfall"
   },
   {
@@ -8445,7 +8445,7 @@
     "description": "Windstoß",
     "image_file": "extra_roxy_migurdia_uncommon_v2.webp",
     "source_file": "roxy_migurdia_9653166.png",
-    "size_bytes": 490548,
+    "size_bytes": 488648,
     "prev_source_files": [
       "Roxy_Migurdia_uncommon_20261227_232003_seed252172117.webp"
     ],
@@ -8472,7 +8472,7 @@
     "description": "Gezähmt?",
     "image_file": "extra_eris_greyrat_super_rare_v2.webp",
     "source_file": "Eris_Greyrat_super_rare_20261227_231240_seed1363172533.webp",
-    "size_bytes": 498976,
+    "size_bytes": 480224,
     "pack": "anime_anfall"
   },
   {
@@ -8484,7 +8484,7 @@
     "description": "Mad Dog",
     "image_file": "extra_eris_greyrat_rare_v2.webp",
     "source_file": "Eris_Greyrat_rare_20261227_231110_seed131783892.webp",
-    "size_bytes": 457642,
+    "size_bytes": 427478,
     "pack": "anime_anfall"
   },
   {
@@ -8496,7 +8496,7 @@
     "description": "Hitzkopf",
     "image_file": "extra_eris_greyrat_uncommon_v2.webp",
     "source_file": "Eris_Greyrat_uncommon_20261227_230940_seed1430864315.webp",
-    "size_bytes": 437502,
+    "size_bytes": 411786,
     "pack": "anime_anfall"
   },
   {
@@ -8532,7 +8532,7 @@
     "description": "Volles Risiko",
     "image_file": "extra_astolfo_ultra_rare_v1.webp",
     "source_file": "Astolfo_ultra_rare_20261228_094508_seed1782299435.webp",
-    "size_bytes": 424304,
+    "size_bytes": 425070,
     "pack": "anime_anfall"
   },
   {
@@ -8544,7 +8544,7 @@
     "description": "Überraschung!",
     "image_file": "extra_astolfo_super_rare_v1.webp",
     "source_file": "Astolfo_super_rare_20261228_094400_seed51645719.webp",
-    "size_bytes": 432578,
+    "size_bytes": 433376,
     "pack": "anime_anfall"
   },
   {
@@ -8556,7 +8556,7 @@
     "description": "Hippogriff",
     "image_file": "extra_astolfo_rare_v1.webp",
     "source_file": "Astolfo_rare_20261228_094252_seed1764309821.webp",
-    "size_bytes": 459616,
+    "size_bytes": 461052,
     "pack": "anime_anfall"
   },
   {
@@ -8568,7 +8568,7 @@
     "description": "Meister!",
     "image_file": "extra_astolfo_uncommon_v1.webp",
     "source_file": "Astolfo_uncommon_20261228_094143_seed843615090.webp",
-    "size_bytes": 402832,
+    "size_bytes": 404654,
     "pack": "anime_anfall"
   },
   {
@@ -8580,7 +8580,7 @@
     "description": "Rider of Black",
     "image_file": "extra_astolfo_common_v1.webp",
     "source_file": "Astolfo_common_20261228_094032_seed1854627188.webp",
-    "size_bytes": 544160,
+    "size_bytes": 541490,
     "pack": "anime_anfall"
   },
   {
@@ -8616,7 +8616,7 @@
     "description": "Verboten süß",
     "image_file": "extra_felix_argyle_ultra_rare_v1.webp",
     "source_file": "Felix_Argyle_ultra_rare_20261228_093707_seed1302350551.webp",
-    "size_bytes": 466984,
+    "size_bytes": 470016,
     "pack": "anime_anfall"
   },
   {
@@ -8628,7 +8628,7 @@
     "description": "Brav sein, Nya~",
     "image_file": "extra_felix_argyle_super_rare_v1.webp",
     "source_file": "Felix_Argyle_super_rare_20261228_093558_seed1456694645.webp",
-    "size_bytes": 437188,
+    "size_bytes": 435278,
     "pack": "anime_anfall"
   },
   {
@@ -8640,7 +8640,7 @@
     "description": "Heilungsmagie",
     "image_file": "extra_felix_argyle_rare_v1.webp",
     "source_file": "Felix_Argyle_rare_20261228_093450_seed1168228372.webp",
-    "size_bytes": 526184,
+    "size_bytes": 517802,
     "pack": "anime_anfall"
   },
   {
@@ -8652,7 +8652,7 @@
     "description": "Ritter der Königin",
     "image_file": "extra_felix_argyle_uncommon_v1.webp",
     "source_file": "Felix_Argyle_uncommon_20261228_093338_seed522965973.webp",
-    "size_bytes": 496848,
+    "size_bytes": 491386,
     "pack": "anime_anfall"
   },
   {
@@ -8664,7 +8664,7 @@
     "description": "Nyan~",
     "image_file": "extra_felix_argyle_common_v1.webp",
     "source_file": "Felix_Argyle_common_20261228_093230_seed45944371.webp",
-    "size_bytes": 489880,
+    "size_bytes": 482808,
     "pack": "anime_anfall"
   },
   {
@@ -8700,7 +8700,7 @@
     "description": "Kontrollverlust",
     "image_file": "extra_aura_ultra_rare_v1.webp",
     "source_file": "Aura_ultra_rare_20261228_092911_seed1972503645.webp",
-    "size_bytes": 433078,
+    "size_bytes": 434988,
     "pack": "anime_anfall"
   },
   {
@@ -8712,7 +8712,7 @@
     "description": "Mein Besitz",
     "image_file": "extra_aura_super_rare_v1.webp",
     "source_file": "Aura_super_rare_20261228_092805_seed1292110702.webp",
-    "size_bytes": 509088,
+    "size_bytes": 506604,
     "pack": "anime_anfall"
   },
   {
@@ -8724,7 +8724,7 @@
     "description": "Unterwirf dich",
     "image_file": "extra_aura_rare_v1.webp",
     "source_file": "Aura_rare_20261228_092700_seed838233581.webp",
-    "size_bytes": 439656,
+    "size_bytes": 436366,
     "pack": "anime_anfall"
   },
   {
@@ -8736,7 +8736,7 @@
     "description": "Waage der Gehorsamkeit",
     "image_file": "extra_aura_uncommon_v1.webp",
     "source_file": "Aura_uncommon_20261228_092554_seed851194676.webp",
-    "size_bytes": 416810,
+    "size_bytes": 416568,
     "pack": "anime_anfall"
   },
   {
@@ -8748,7 +8748,7 @@
     "description": "Aura die Guillotine",
     "image_file": "extra_aura_common_v1.webp",
     "source_file": "Aura_common_20261228_092446_seed1138487131.webp",
-    "size_bytes": 457590,
+    "size_bytes": 457020,
     "pack": "anime_anfall"
   },
   {
@@ -8760,7 +8760,7 @@
     "description": "Geheimnis",
     "image_file": "wix_alya_v1.webp",
     "source_file": "alisa_mikhailovna_kujou_10608878.png",
-    "size_bytes": 371260,
+    "size_bytes": 420136,
     "pack": "anime_anfall",
     "prev_source_files": [
       "Alya_wix_rare_20261228_092338_seed617171437.webp"
@@ -8775,7 +8775,7 @@
     "description": "Winterblüte",
     "image_file": "art_alya_v1.webp",
     "source_file": "alisa_mikhailovna_kujou_10348299.png",
-    "size_bytes": 354842,
+    "size_bytes": 350796,
     "pack": "anime_anfall",
     "prev_source_files": [
       "Alya_art_rare_20261228_092229_seed102502853.webp"
@@ -8790,7 +8790,7 @@
     "description": "Taupunkt",
     "image_file": "extra_alya_ultra_rare_v1.webp",
     "source_file": "Alya_ultra_rare_20261228_092118_seed669103003.webp",
-    "size_bytes": 461136,
+    "size_bytes": 461196,
     "pack": "anime_anfall"
   },
   {
@@ -8802,7 +8802,7 @@
     "description": "Nicht übersetzen!",
     "image_file": "extra_alya_super_rare_v1.webp",
     "source_file": "Alya_super_rare_20261228_092008_seed994488452.webp",
-    "size_bytes": 452080,
+    "size_bytes": 449858,
     "pack": "anime_anfall"
   },
   {
@@ -8814,7 +8814,7 @@
     "description": "Auf Russisch",
     "image_file": "extra_alya_rare_v1.webp",
     "source_file": "Alya_rare_20261228_091900_seed146443497.webp",
-    "size_bytes": 450290,
+    "size_bytes": 451238,
     "pack": "anime_anfall"
   },
   {
@@ -8826,7 +8826,7 @@
     "description": "Strumpf-Check",
     "image_file": "extra_alya_uncommon_v1.webp",
     "source_file": "Alya_uncommon_20261228_091753_seed245389561.webp",
-    "size_bytes": 413166,
+    "size_bytes": 411668,
     "pack": "anime_anfall"
   },
   {
@@ -8838,7 +8838,7 @@
     "description": "Eisprinzessin",
     "image_file": "extra_alya_common_v1.webp",
     "source_file": "Alya_common_20261228_091645_seed1873220303.webp",
-    "size_bytes": 482208,
+    "size_bytes": 482832,
     "pack": "anime_anfall"
   },
   {
@@ -8874,7 +8874,7 @@
     "description": "Überflutet",
     "image_file": "extra_aqua_ultra_rare_v1.webp",
     "source_file": "Aqua_ultra_rare_20261228_091320_seed1474381251.webp",
-    "size_bytes": 636744,
+    "size_bytes": 622250,
     "pack": "anime_anfall"
   },
   {
@@ -8886,7 +8886,7 @@
     "description": "Noch ein Glas",
     "image_file": "extra_aqua_super_rare_v1.webp",
     "source_file": "Aqua_super_rare_20261228_091211_seed1444543702.webp",
-    "size_bytes": 538126,
+    "size_bytes": 530234,
     "pack": "anime_anfall"
   },
   {
@@ -8898,7 +8898,7 @@
     "description": "Heiliges Wasser",
     "image_file": "extra_aqua_rare_v1.webp",
     "source_file": "Aqua_rare_20261228_091103_seed1914011932.webp",
-    "size_bytes": 462526,
+    "size_bytes": 456248,
     "pack": "anime_anfall"
   },
   {
@@ -8910,7 +8910,7 @@
     "description": "Nature's Beauty",
     "image_file": "extra_aqua_uncommon_v1.webp",
     "source_file": "Aqua_uncommon_20261228_090954_seed7834670.webp",
-    "size_bytes": 452162,
+    "size_bytes": 445218,
     "pack": "anime_anfall"
   },
   {
@@ -8922,7 +8922,7 @@
     "description": "Partygöttin",
     "image_file": "extra_aqua_common_v1.webp",
     "source_file": "Aqua_common_20261228_090836_seed1006978129.webp",
-    "size_bytes": 534058,
+    "size_bytes": 528302,
     "pack": "anime_anfall"
   },
   {
@@ -8967,7 +8967,7 @@
     "description": "Klebriger Rausch",
     "image_file": "extra_honig_mochi_ultra_rare_v1.webp",
     "source_file": "Honig-Mochi_ultra_rare_20261228_210614_seed306332089.webp",
-    "size_bytes": 578600
+    "size_bytes": 577338
   },
   {
     "id": "extra_honig_mochi_super_rare_v1",
@@ -8978,7 +8978,7 @@
     "description": "Süße Versuchung",
     "image_file": "extra_honig_mochi_super_rare_v1.webp",
     "source_file": "Honig-Mochi_super_rare_20261228_210550_seed952491875.webp",
-    "size_bytes": 559566
+    "size_bytes": 561240
   },
   {
     "id": "extra_honig_mochi_rare_v1",
@@ -8989,7 +8989,7 @@
     "description": "Honigsüß",
     "image_file": "extra_honig_mochi_rare_v1.webp",
     "source_file": "Honig-Mochi_rare_20261228_210527_seed1379192260.webp",
-    "size_bytes": 541010
+    "size_bytes": 542114
   },
   {
     "id": "extra_honig_mochi_uncommon_v1",
@@ -9000,7 +9000,7 @@
     "description": "Klebrige Küche",
     "image_file": "extra_honig_mochi_uncommon_v1.webp",
     "source_file": "Honig-Mochi_uncommon_20261228_210503_seed1636782581.webp",
-    "size_bytes": 527304
+    "size_bytes": 533318
   },
   {
     "id": "extra_honig_mochi_common_v1",
@@ -9011,7 +9011,7 @@
     "description": "Frisch zubereitet",
     "image_file": "extra_honig_mochi_common_v1.webp",
     "source_file": "Honig-Mochi_common_20261228_210443_seed1663638789.webp",
-    "size_bytes": 558548
+    "size_bytes": 557388
   },
   {
     "id": "wix_honig_mochi_v1",
@@ -9058,7 +9058,7 @@
     "image_file": "extra_spongebob_ultra_rare_v4.webp",
     "source_file": "SpongeBob_ultra_rare_20261228_221433_seed1437575861.webp",
     "pack": "spongebob",
-    "size_bytes": 468700
+    "size_bytes": 468752
   },
   {
     "id": "extra_spongebob_super_rare_v5",
@@ -9070,7 +9070,7 @@
     "image_file": "extra_spongebob_super_rare_v5.webp",
     "source_file": "SpongeBob_super_rare_20261228_221358_seed1244699125.webp",
     "pack": "spongebob",
-    "size_bytes": 589388
+    "size_bytes": 581638
   },
   {
     "id": "extra_spongebob_rare_v4",
@@ -9082,7 +9082,7 @@
     "image_file": "extra_spongebob_rare_v4.webp",
     "source_file": "SpongeBob_rare_20261228_221319_seed1510128540.webp",
     "pack": "spongebob",
-    "size_bytes": 546184
+    "size_bytes": 535302
   },
   {
     "id": "extra_spongebob_uncommon_v4",
@@ -9094,7 +9094,7 @@
     "image_file": "extra_spongebob_uncommon_v4.webp",
     "source_file": "SpongeBob_uncommon_20261228_221244_seed1039063589.webp",
     "pack": "spongebob",
-    "size_bytes": 570326
+    "size_bytes": 559706
   },
   {
     "id": "extra_spongebob_common_v4",
@@ -9106,7 +9106,7 @@
     "image_file": "extra_spongebob_common_v4.webp",
     "source_file": "SpongeBob_common_20261228_221208_seed1182301337.webp",
     "pack": "spongebob",
-    "size_bytes": 565962
+    "size_bytes": 557976
   },
   {
     "id": "wix_honig_mochi_v2",
@@ -9161,7 +9161,7 @@
     "description": "Klebriger Rausch",
     "image_file": "extra_honig_mochi_ultra_rare_v2.webp",
     "source_file": "Honig-Mochi_ultra_rare_20261228_214731_seed306332089.webp",
-    "size_bytes": 538290
+    "size_bytes": 543108
   },
   {
     "id": "extra_honig_mochi_super_rare_v2",
@@ -9172,7 +9172,7 @@
     "description": "Süße Versuchung",
     "image_file": "extra_honig_mochi_super_rare_v2.webp",
     "source_file": "Honig-Mochi_super_rare_20261228_214656_seed952491875.webp",
-    "size_bytes": 503796
+    "size_bytes": 504282
   },
   {
     "id": "extra_honig_mochi_rare_v2",
@@ -9183,7 +9183,7 @@
     "description": "Honigsüß",
     "image_file": "extra_honig_mochi_rare_v2.webp",
     "source_file": "Honig-Mochi_rare_20261228_214624_seed1379192260.webp",
-    "size_bytes": 538952
+    "size_bytes": 534554
   },
   {
     "id": "extra_honig_mochi_uncommon_v2",
@@ -9194,7 +9194,7 @@
     "description": "Klebrige Küche",
     "image_file": "extra_honig_mochi_uncommon_v2.webp",
     "source_file": "Honig-Mochi_uncommon_20261228_214551_seed1636782581.webp",
-    "size_bytes": 545112
+    "size_bytes": 547014
   },
   {
     "id": "extra_honig_mochi_common_v2",
@@ -9205,7 +9205,7 @@
     "description": "Frisch zubereitet",
     "image_file": "extra_honig_mochi_common_v2.webp",
     "source_file": "Honig-Mochi_common_20261228_214507_seed1663638789.webp",
-    "size_bytes": 533386
+    "size_bytes": 530394
   },
   {
     "id": "wix_honig_mochi_v3",

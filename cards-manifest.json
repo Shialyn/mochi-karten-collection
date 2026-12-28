@@ -5675,9 +5675,12 @@
     "emoji": "🐑",
     "description": "Blut-Thron",
     "image_file": "art_power_v1.webp",
-    "source_file": "Power_art_rare_20261225_204308_seed1083066088.webp",
+    "source_file": "power_chainsaw_man_10014069.png",
     "pack": "anime_anfall",
-    "size_bytes": 493184
+    "size_bytes": 489238,
+    "prev_source_files": [
+      "Power_art_rare_20261225_204308_seed1083066088.webp"
+    ]
   },
   {
     "id": "extra_power_ultra_rare_v1",
@@ -5687,9 +5690,12 @@
     "emoji": "🐑",
     "description": "Volle Macht",
     "image_file": "extra_power_ultra_rare_v1.webp",
-    "source_file": "Power_ultra_rare_20261225_204233_seed257148299.webp",
+    "source_file": "power_chainsaw_man_4856101.png",
     "pack": "anime_anfall",
-    "size_bytes": 634596
+    "size_bytes": 747310,
+    "prev_source_files": [
+      "Power_ultra_rare_20261225_204233_seed257148299.webp"
+    ]
   },
   {
     "id": "extra_power_super_rare_v1",
@@ -5699,9 +5705,12 @@
     "emoji": "🐑",
     "description": "Beste Präsidentin",
     "image_file": "extra_power_super_rare_v1.webp",
-    "source_file": "Power_super_rare_20261225_204151_seed240945789.webp",
+    "source_file": "power_chainsaw_man_5814831.png",
     "pack": "anime_anfall",
-    "size_bytes": 457014
+    "size_bytes": 625410,
+    "prev_source_files": [
+      "Power_super_rare_20261225_204151_seed240945789.webp"
+    ]
   },
   {
     "id": "extra_power_rare_v1",

@@ -3906,9 +3906,12 @@
     "emoji": "🐑",
     "description": "Entfesselt",
     "image_file": "extra_touka_kirishima_ultra_rare_v1.webp",
-    "source_file": "Touka_Kirishima_ultra_rare_20261222_194944_seed1194837516.webp",
+    "source_file": "kirishima_touka_8220660.png",
     "pack": "anime_anfall",
-    "size_bytes": 459832
+    "size_bytes": 401490,
+    "prev_source_files": [
+      "Touka_Kirishima_ultra_rare_20261222_194944_seed1194837516.webp"
+    ]
   },
   {
     "id": "extra_touka_kirishima_super_rare_v1",

@@ -5659,9 +5659,13 @@
     "emoji": "🐑",
     "description": "Teufelskönigin",
     "image_file": "wix_power_v1.webp",
-    "source_file": "Power_wix_rare_20261225_204345_seed1768623618.webp",
+    "source_file": "power_chainsaw_man_5817172.png",
     "pack": "anime_anfall",
-    "size_bytes": 436930
+    "size_bytes": 422632,
+    "prev_source_files": [
+      "Power_wix_rare_20261225_204345_seed1768623618.webp",
+      "power_chainsaw_man_6170089.png"
+    ]
   },
   {
     "id": "art_power_v1",

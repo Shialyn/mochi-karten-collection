@@ -5993,9 +5993,12 @@
     "emoji": "🐑",
     "description": "",
     "image_file": "wix_yumeko_jabami_v1.webp",
-    "source_file": "karte_wix_rare_20261225_192943_seed1632886550.webp",
+    "source_file": "jabami_yumeko_2987718.png",
     "pack": "anime_anfall",
-    "size_bytes": 612438
+    "size_bytes": 422814,
+    "prev_source_files": [
+      "karte_wix_rare_20261225_192943_seed1632886550.webp"
+    ]
   },
   {
     "id": "art_yumeko_jabami_v1",

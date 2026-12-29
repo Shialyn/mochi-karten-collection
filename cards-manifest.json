@@ -3920,13 +3920,14 @@
     "emoji": "🐑",
     "description": "Entfesselt",
     "image_file": "extra_touka_kirishima_ultra_rare_v1.webp",
-    "source_file": "kirishima_touka_1793384.png",
+    "source_file": "touka_art_1798580808183.jpg",
     "pack": "anime_anfall",
-    "size_bytes": 493238,
+    "size_bytes": 461910,
     "prev_source_files": [
       "Touka_Kirishima_ultra_rare_20261222_194944_seed1194837516.webp",
       "kirishima_touka_8220660.png",
-      "kirishima_touka_8669069.png"
+      "kirishima_touka_8669069.png",
+      "kirishima_touka_1793384.png"
     ]
   },
   {
@@ -6071,9 +6072,12 @@
     "emoji": "🐑",
     "description": "All-In",
     "image_file": "extra_yumeko_jabami_super_rare_v1.webp",
-    "source_file": "Yumeko_Jabami_super_rare_20261225_192325_seed1236118349.webp",
+    "source_file": "jabami_yumeko_6289569.png",
     "pack": "anime_anfall",
-    "size_bytes": 702400
+    "size_bytes": 437382,
+    "prev_source_files": [
+      "Yumeko_Jabami_super_rare_20261225_192325_seed1236118349.webp"
+    ]
   },
   {
     "id": "extra_yumeko_jabami_rare_v1",

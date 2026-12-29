@@ -3207,9 +3207,12 @@
     "emoji": "🐑",
     "description": "Scharfe Klinge",
     "image_file": "extra_yor_forger_ultra_rare_v1.webp",
-    "source_file": "Yor_Forger_ultra_rare_20261115_170934_seed355263638.webp",
+    "source_file": "yor_briar_8337860.png",
     "pack": "anime_anfall",
-    "size_bytes": 566074
+    "size_bytes": 594816,
+    "prev_source_files": [
+      "Yor_Forger_ultra_rare_20261115_170934_seed355263638.webp"
+    ]
   },
   {
     "id": "extra_yor_forger_super_rare_v1",
@@ -3219,11 +3222,13 @@
     "emoji": "🐑",
     "description": "Verlegene Seite",
     "image_file": "extra_yor_forger_super_rare_v1.webp",
-    "source_file": "yor_briar_5382554.png",
+    "source_file": "yor_briar_8547234_2.png",
     "pack": "anime_anfall",
-    "size_bytes": 361180,
+    "size_bytes": 381372,
     "prev_source_files": [
-      "Yor_Forger_super_rare_20261115_170811_seed601058460.webp"
+      "Yor_Forger_super_rare_20261115_170811_seed601058460.webp",
+      "yor_briar_5382554.png",
+      "yor_briar_5484709.png"
     ]
   },
   {

@@ -5336,9 +5336,12 @@
     "emoji": "🐑",
     "description": "Ewiger Pakt",
     "image_file": "art_pochita_v1.webp",
-    "source_file": "Pochita_art_rare_20261225_212442_seed1217039992.webp",
+    "source_file": "pochita_chainsaw_man_5765042.png",
     "pack": "anime_anfall",
-    "size_bytes": 557796
+    "size_bytes": 349556,
+    "prev_source_files": [
+      "Pochita_art_rare_20261225_212442_seed1217039992.webp"
+    ]
   },
   {
     "id": "extra_pochita_ultra_rare_v1",

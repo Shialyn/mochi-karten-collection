@@ -7291,8 +7291,11 @@
     "emoji": "🐑",
     "description": "Yin-Magie",
     "image_file": "extra_beatrice_ultra_rare_v1.webp",
-    "source_file": "Beatrice_ultra_rare_20261226_210608_seed1984834676.webp",
-    "size_bytes": 492956
+    "source_file": "__beatrice_re_zero_kara_hajimeru_isekai_seikatsu_and_1_more_drawn_by_nashigasukidaa__sample-ca42bbf81928d73e4b97502da5a9e623.jpg",
+    "size_bytes": 413490,
+    "prev_source_files": [
+      "Beatrice_ultra_rare_20261226_210608_seed1984834676.webp"
+    ]
   },
   {
     "id": "art_beatrice_v1",

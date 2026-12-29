@@ -9259,5 +9259,27 @@
     "image_file": "nig_yoruichi_shihouin_v1.webp",
     "source_file": "yoruichi_shihouin_nig_rare_eingerahmt_20261229_100325.webp",
     "size_bytes": 777118
+  },
+  {
+    "id": "art_silver_mage_sd15_peakwarm_v1",
+    "name": "Silver_Mage_SD15_PeakWarm",
+    "rarity": "ART RARE",
+    "price": 10000,
+    "emoji": "🐑",
+    "description": "SD 1.5 Anime Peak Warm",
+    "image_file": "art_silver_mage_sd15_peakwarm_v1.webp",
+    "source_file": "Silver_Mage_SD15_PeakWarm_art_rare_20261228_213432_seed151517.webp",
+    "size_bytes": 485340
+  },
+  {
+    "id": "art_silver_mage_sd15_peak_v1",
+    "name": "Silver_Mage_SD15_Peak",
+    "rarity": "ART RARE",
+    "price": 10000,
+    "emoji": "🐑",
+    "description": "SD 1.5 Anime Peak Test",
+    "image_file": "art_silver_mage_sd15_peak_v1.webp",
+    "source_file": "Silver_Mage_SD15_Peak_art_rare_20261228_213212_seed151515.webp",
+    "size_bytes": 523036
   }
 ]

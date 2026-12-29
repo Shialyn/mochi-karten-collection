@@ -9813,14 +9813,18 @@
   {
     "id": "nig_yoruichi_shihouin_v2",
     "name": "Yoruichi Shihouin",
-    "rarity": "NIG RARE",
+    "rarity": "COSPLAY SPECIAL RARE",
     "price": 24000,
     "emoji": "🐑",
     "description": "",
     "image_file": "nig_yoruichi_shihouin_v2.webp",
-    "source_file": "Yoruichi_Shihouin_nig_rare_20261229_133917_seed85623544.webp",
+    "source_file": "Bildschirmfoto_2026-12-29_um_18.41.56.png",
     "pack": "anime_anfall",
-    "size_bytes": 241188
+    "size_bytes": 444456,
+    "prev_source_files": [
+      "Yoruichi_Shihouin_nig_rare_20261229_133917_seed85623544.webp",
+      "image.png"
+    ]
   },
   {
     "id": "extra_echidna_ultra_rare_v2",

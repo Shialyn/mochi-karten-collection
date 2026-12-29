@@ -9229,5 +9229,27 @@
     "source_file": "taiga_aisaka_nig_rare_eingerahmt_20261228_222816.webp",
     "pack": "anime_anfall",
     "size_bytes": 725326
+  },
+  {
+    "id": "nig_konan_v1",
+    "name": "Konan",
+    "rarity": "NIG RARE",
+    "price": 24000,
+    "emoji": "🐑",
+    "description": "Sexy Paper Jutsu",
+    "image_file": "nig_konan_v1.webp",
+    "source_file": "konan_nig_rare_eingerahmt_20261229_105109.webp",
+    "size_bytes": 420702
+  },
+  {
+    "id": "nig_yoruichi_shihouin_v1",
+    "name": "Yoruichi Shihouin",
+    "rarity": "NIG RARE",
+    "price": 24000,
+    "emoji": "🐑",
+    "description": "Bankai",
+    "image_file": "nig_yoruichi_shihouin_v1.webp",
+    "source_file": "yoruichi_shihouin_nig_rare_eingerahmt_20261229_100325.webp",
+    "size_bytes": 777118
   }
 ]

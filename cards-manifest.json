@@ -3072,9 +3072,12 @@
     "emoji": "🐑",
     "description": "Späte Lektüre",
     "image_file": "extra_frieren_super_rare_v1.webp",
-    "source_file": "Frieren_super_rare_20261115_172444_seed1160722134.webp",
+    "source_file": "frieren_9414296.png",
     "pack": "anime_anfall",
-    "size_bytes": 552442
+    "size_bytes": 447936,
+    "prev_source_files": [
+      "Frieren_super_rare_20261115_172444_seed1160722134.webp"
+    ]
   },
   {
     "id": "extra_frieren_rare_v1",
@@ -3216,9 +3219,12 @@
     "emoji": "🐑",
     "description": "Verlegene Seite",
     "image_file": "extra_yor_forger_super_rare_v1.webp",
-    "source_file": "Yor_Forger_super_rare_20261115_170811_seed601058460.webp",
+    "source_file": "yor_briar_5382554.png",
     "pack": "anime_anfall",
-    "size_bytes": 479896
+    "size_bytes": 361180,
+    "prev_source_files": [
+      "Yor_Forger_super_rare_20261115_170811_seed601058460.webp"
+    ]
   },
   {
     "id": "extra_yor_forger_rare_v1",
@@ -3909,12 +3915,13 @@
     "emoji": "🐑",
     "description": "Entfesselt",
     "image_file": "extra_touka_kirishima_ultra_rare_v1.webp",
-    "source_file": "kirishima_touka_8669069.png",
+    "source_file": "kirishima_touka_1793384.png",
     "pack": "anime_anfall",
-    "size_bytes": 382788,
+    "size_bytes": 493238,
     "prev_source_files": [
       "Touka_Kirishima_ultra_rare_20261222_194944_seed1194837516.webp",
-      "kirishima_touka_8220660.png"
+      "kirishima_touka_8220660.png",
+      "kirishima_touka_8669069.png"
     ]
   },
   {

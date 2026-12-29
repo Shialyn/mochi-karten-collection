@@ -3882,9 +3882,12 @@
     "emoji": "🐑",
     "description": "",
     "image_file": "wix_touka_kirishima_v1.webp",
-    "source_file": "kirishima_touka_5424922.png",
+    "source_file": "kirishima_touka_3406393.png",
     "pack": "anime_anfall",
-    "size_bytes": 310902
+    "size_bytes": 293730,
+    "prev_source_files": [
+      "kirishima_touka_5424922.png"
+    ]
   },
   {
     "id": "art_touka_kirishima_v1",
@@ -3906,11 +3909,12 @@
     "emoji": "🐑",
     "description": "Entfesselt",
     "image_file": "extra_touka_kirishima_ultra_rare_v1.webp",
-    "source_file": "kirishima_touka_8220660.png",
+    "source_file": "kirishima_touka_8669069.png",
     "pack": "anime_anfall",
-    "size_bytes": 389276,
+    "size_bytes": 382788,
     "prev_source_files": [
-      "Touka_Kirishima_ultra_rare_20261222_194944_seed1194837516.webp"
+      "Touka_Kirishima_ultra_rare_20261222_194944_seed1194837516.webp",
+      "kirishima_touka_8220660.png"
     ]
   },
   {

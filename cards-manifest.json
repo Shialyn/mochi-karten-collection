@@ -2928,9 +2928,12 @@
     "emoji": "🐑",
     "description": "Frostige Verführung",
     "image_file": "extra_esdeath_super_rare_v1.webp",
-    "source_file": "esdeath_7400959.png",
+    "source_file": "esdeath_5763828.png",
     "pack": "anime_anfall",
-    "size_bytes": 681990
+    "size_bytes": 445406,
+    "prev_source_files": [
+      "esdeath_7400959.png"
+    ]
   },
   {
     "id": "extra_esdeath_rare_v1",

@@ -3239,9 +3239,12 @@
     "emoji": "🐑",
     "description": "Dornenprinzessin",
     "image_file": "extra_yor_forger_rare_v1.webp",
-    "source_file": "Yor_Forger_rare_20261115_170653_seed777569197.webp",
+    "source_file": "yor_briar_5925306.png",
     "pack": "anime_anfall",
-    "size_bytes": 503530
+    "size_bytes": 574652,
+    "prev_source_files": [
+      "Yor_Forger_rare_20261115_170653_seed777569197.webp"
+    ]
   },
   {
     "id": "extra_yor_forger_uncommon_v1",

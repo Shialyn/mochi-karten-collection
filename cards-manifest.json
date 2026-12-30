@@ -9766,9 +9766,12 @@
     "emoji": "🐑",
     "description": "Kostprobe",
     "image_file": "wix_echidna_v1.webp",
-    "source_file": "Echidna_wix_rare_20261229_142554_seed1309538575.webp",
+    "source_file": "echidna_re_zero_6423928.png",
     "pack": "anime_anfall",
-    "size_bytes": 412562
+    "size_bytes": 340420,
+    "prev_source_files": [
+      "Echidna_wix_rare_20261229_142554_seed1309538575.webp"
+    ]
   },
   {
     "id": "art_echidna_v1",
@@ -9864,11 +9867,14 @@
     "rarity": "ULTRA RARE",
     "price": 2500,
     "emoji": "🐑",
-    "description": "",
+    "description": "In Pisse Baden",
     "image_file": "extra_echidna_ultra_rare_v2.webp",
-    "source_file": "Echidna_ultra_rare_20261229_133728_seed904938654.webp",
+    "source_file": "echidna_re_zero_6697051.png",
     "pack": "anime_anfall",
-    "size_bytes": 0
+    "size_bytes": 374742,
+    "prev_source_files": [
+      "Echidna_ultra_rare_20261229_133728_seed904938654.webp"
+    ]
   },
   {
     "id": "extra_echidna_super_rare_v2",
@@ -9876,11 +9882,14 @@
     "rarity": "SUPER RARE",
     "price": 1500,
     "emoji": "🐑",
-    "description": "Ein kleiner Pakt",
+    "description": "Lust auf Tee?",
     "image_file": "extra_echidna_super_rare_v2.webp",
-    "source_file": "Echidna_super_rare_20261229_133610_seed1204714913.webp",
+    "source_file": "echidna_re_zero_4156217.png",
     "pack": "anime_anfall",
-    "size_bytes": 408396
+    "size_bytes": 470546,
+    "prev_source_files": [
+      "Echidna_super_rare_20261229_133610_seed1204714913.webp"
+    ]
   },
   {
     "id": "extra_echidna_rare_v2",
@@ -9890,9 +9899,12 @@
     "emoji": "🐑",
     "description": "Verbotenes Wissen",
     "image_file": "extra_echidna_rare_v2.webp",
-    "source_file": "Echidna_rare_20261229_133456_seed622397063.webp",
+    "source_file": "echidna_re_zero_7166758.png",
     "pack": "anime_anfall",
-    "size_bytes": 407846
+    "size_bytes": 628382,
+    "prev_source_files": [
+      "Echidna_rare_20261229_133456_seed622397063.webp"
+    ]
   },
   {
     "id": "wix_princess_hibana_v1",
@@ -10058,8 +10070,11 @@
     "emoji": "🐑",
     "description": "Tee gefällig?",
     "image_file": "extra_echidna_common_v2.webp",
-    "source_file": "Echidna_common_20261229_133220_seed2080682089.webp",
+    "source_file": "echidna_re_zero_4998127.png",
     "pack": "anime_anfall",
-    "size_bytes": 352514
+    "size_bytes": 397792,
+    "prev_source_files": [
+      "Echidna_common_20261229_133220_seed2080682089.webp"
+    ]
   }
 ]

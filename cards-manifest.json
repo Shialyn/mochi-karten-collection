@@ -12256,5 +12256,101 @@
     "source_file": "Auberginen-Mochi_common_20261229_194634_seed1181447376.webp",
     "pack": "anime_anfall",
     "size_bytes": 584790
+  },
+  {
+    "id": "wix_sponge_girl_v1",
+    "name": "Sponge Girl",
+    "rarity": "WIX RARE",
+    "price": 10000,
+    "emoji": "🐑",
+    "description": "Tentakel-Angriff. Nass, gefesselt, voller Blasen. Die Saugkraft gewinnt.",
+    "image_file": "wix_sponge_girl_v1.webp",
+    "source_file": "Sponge_Girl_wix_rare_20261230_234349_seed1647826537.webp",
+    "pack": "spongebob",
+    "size_bytes": 554560
+  },
+  {
+    "id": "art_sponge_girl_v1",
+    "name": "Sponge Girl",
+    "rarity": "ART RARE",
+    "price": 10000,
+    "emoji": "🐑",
+    "description": "",
+    "image_file": "art_sponge_girl_v1.webp",
+    "source_file": "Sponge_Girl_art_rare_20261230_234219_seed1038601233.webp",
+    "pack": "spongebob",
+    "size_bytes": 451312
+  },
+  {
+    "id": "extra_sponge_girl_ultra_rare_v1",
+    "name": "Sponge Girl",
+    "rarity": "ULTRA RARE",
+    "price": 2500,
+    "emoji": "🐑",
+    "description": "String, Blasen, Blick zurück. Alles tropft.",
+    "image_file": "extra_sponge_girl_ultra_rare_v1.webp",
+    "source_file": "Sponge_Girl_ultra_rare_20261230_234044_seed224886681.webp",
+    "pack": "spongebob",
+    "size_bytes": 609832
+  },
+  {
+    "id": "extra_sponge_girl_super_rare_v1",
+    "name": "Sponge Girl",
+    "rarity": "SUPER RARE",
+    "price": 1500,
+    "emoji": "🐑",
+    "description": "Nass, porös, Lingerie. Die Saugkraft ist jetzt spürbar.",
+    "image_file": "extra_sponge_girl_super_rare_v1.webp",
+    "source_file": "Sponge_Girl_super_rare_20261230_233919_seed1105882469.webp",
+    "pack": "spongebob",
+    "size_bytes": 541130
+  },
+  {
+    "id": "extra_sponge_girl_rare_v1",
+    "name": "Sponge Girl",
+    "rarity": "RARE",
+    "price": 850,
+    "emoji": "🐑",
+    "description": "Das Shirt rutscht. Alles glänzt nass. Die Blasen steigen schneller.",
+    "image_file": "extra_sponge_girl_rare_v1.webp",
+    "source_file": "Sponge_Girl_rare_20261230_233752_seed1270725622.webp",
+    "pack": "spongebob",
+    "size_bytes": 554150
+  },
+  {
+    "id": "extra_sponge_girl_uncommon_v1",
+    "name": "Sponge Girl",
+    "rarity": "UNCOMMON",
+    "price": 450,
+    "emoji": "🐑",
+    "description": "Feucht und voller Blasen. Die Saugkraft beginnt zu wirken.",
+    "image_file": "extra_sponge_girl_uncommon_v1.webp",
+    "source_file": "Sponge_Girl_uncommon_20261230_233626_seed423115394.webp",
+    "pack": "spongebob",
+    "size_bytes": 590814
+  },
+  {
+    "id": "extra_sponge_girl_common_v1",
+    "name": "Sponge Girl",
+    "rarity": "COMMON",
+    "price": 250,
+    "emoji": "🐑",
+    "description": "Gelb, porös, voller Blasen. Die Saugkraft wartet noch.",
+    "image_file": "extra_sponge_girl_common_v1.webp",
+    "source_file": "Sponge_Girl_common_20261230_233502_seed1545405747.webp",
+    "pack": "spongebob",
+    "size_bytes": 522868
+  },
+  {
+    "id": "wix_casino_bunny_wix_rare_v1",
+    "name": "Casino Bunny · Wix Rare",
+    "rarity": "WIX RARE",
+    "price": 10000,
+    "emoji": "🐑",
+    "description": "Handabdruck, Speichel, Handschellen. Alles auf dem Tisch.",
+    "image_file": "wix_casino_bunny_wix_rare_v1.webp",
+    "source_file": "Casino_Bunny_·_Wix_Rare_wix_rare_20261230_233050_seed900982517.webp",
+    "pack": "spongebob",
+    "size_bytes": 479982
   }
 ]

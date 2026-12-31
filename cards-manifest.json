@@ -6062,9 +6062,12 @@
     "emoji": "🐑",
     "description": "",
     "image_file": "art_yumeko_jabami_v1.webp",
-    "source_file": "karte_art_rare_20261225_192737_seed2002892887.webp",
+    "source_file": "jabami_yumeko_5427404.png",
     "pack": "anime_anfall",
-    "size_bytes": 676666
+    "size_bytes": 308390,
+    "prev_source_files": [
+      "karte_art_rare_20261225_192737_seed2002892887.webp"
+    ]
   },
   {
     "id": "extra_yumeko_jabami_ultra_rare_v1",
@@ -6074,9 +6077,12 @@
     "emoji": "🐑",
     "description": "Spielrausch",
     "image_file": "extra_yumeko_jabami_ultra_rare_v1.webp",
-    "source_file": "Yumeko_Jabami_ultra_rare_20261225_192516_seed387771877.webp",
+    "source_file": "jabami_yumeko_3397530.png",
     "pack": "anime_anfall",
-    "size_bytes": 704762
+    "size_bytes": 476312,
+    "prev_source_files": [
+      "Yumeko_Jabami_ultra_rare_20261225_192516_seed387771877.webp"
+    ]
   },
   {
     "id": "extra_yumeko_jabami_super_rare_v1",
@@ -6101,9 +6107,12 @@
     "emoji": "🐑",
     "description": "Nervenkitzel",
     "image_file": "extra_yumeko_jabami_rare_v1.webp",
-    "source_file": "Yumeko_Jabami_rare_20261225_192113_seed893536560.webp",
+    "source_file": "jabami_yumeko_3573711.png",
     "pack": "anime_anfall",
-    "size_bytes": 702098
+    "size_bytes": 386624,
+    "prev_source_files": [
+      "Yumeko_Jabami_rare_20261225_192113_seed893536560.webp"
+    ]
   },
   {
     "id": "extra_yumeko_jabami_uncommon_v1",
@@ -6113,9 +6122,12 @@
     "emoji": "🐑",
     "description": "Einsatz verdoppelt",
     "image_file": "extra_yumeko_jabami_uncommon_v1.webp",
-    "source_file": "Yumeko_Jabami_uncommon_20261225_191904_seed1298224205.webp",
+    "source_file": "jabami_yumeko_5901647.png",
     "pack": "anime_anfall",
-    "size_bytes": 791116
+    "size_bytes": 393416,
+    "prev_source_files": [
+      "Yumeko_Jabami_uncommon_20261225_191904_seed1298224205.webp"
+    ]
   },
   {
     "id": "extra_yumeko_jabami_common_v1",
@@ -6125,9 +6137,12 @@
     "emoji": "🐑",
     "description": "Ein kleines Spiel?",
     "image_file": "extra_yumeko_jabami_common_v1.webp",
-    "source_file": "Yumeko_Jabami_common_20261225_191655_seed651227540.webp",
+    "source_file": "jabami_yumeko_3186400.png",
     "pack": "anime_anfall",
-    "size_bytes": 732428
+    "size_bytes": 356236,
+    "prev_source_files": [
+      "Yumeko_Jabami_common_20261225_191655_seed651227540.webp"
+    ]
   },
   {
     "id": "wix_faye_valentine_v1",

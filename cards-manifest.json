@@ -13151,5 +13151,82 @@
     "source_file": "Kasane_Teto_wix_rare_20270101_021306_seed1675491034.webp",
     "pack": "anime_anfall",
     "size_bytes": 312306
+  },
+  {
+    "id": "wix_hatsune_miku_v2",
+    "name": "Hatsune Miku",
+    "rarity": "WIX RARE",
+    "price": 10000,
+    "emoji": "🐑",
+    "description": "Letzter Akkord",
+    "image_file": "wix_hatsune_miku_v2.webp",
+    "source_file": "Hatsune_Miku_wix_rare_20270101_020255_seed1769763610.webp",
+    "size_bytes": 328154
+  },
+  {
+    "id": "art_hatsune_miku_v2",
+    "name": "Hatsune Miku",
+    "rarity": "ART RARE",
+    "price": 10000,
+    "emoji": "🐑",
+    "description": "",
+    "image_file": "art_hatsune_miku_v2.webp",
+    "source_file": "Hatsune_Miku_art_rare_20270101_020132_seed1502284501.webp",
+    "size_bytes": 318422
+  },
+  {
+    "id": "extra_hatsune_miku_ultra_rare_v2",
+    "name": "Hatsune Miku",
+    "rarity": "ULTRA RARE",
+    "price": 2500,
+    "emoji": "🐑",
+    "description": "Volle Lautstärke",
+    "image_file": "extra_hatsune_miku_ultra_rare_v2.webp",
+    "source_file": "Hatsune_Miku_ultra_rare_20270101_020007_seed1413029319.webp",
+    "size_bytes": 357940
+  },
+  {
+    "id": "extra_hatsune_miku_super_rare_v2",
+    "name": "Hatsune Miku",
+    "rarity": "SUPER RARE",
+    "price": 1500,
+    "emoji": "🐑",
+    "description": "Backstage aber von Vorne",
+    "image_file": "extra_hatsune_miku_super_rare_v2.webp",
+    "source_file": "Hatsune_Miku_super_rare_20270101_015843_seed215191131.webp",
+    "size_bytes": 372728
+  },
+  {
+    "id": "extra_hatsune_miku_rare_v2",
+    "name": "Hatsune Miku",
+    "rarity": "RARE",
+    "price": 850,
+    "emoji": "🐑",
+    "description": "Zugabe",
+    "image_file": "extra_hatsune_miku_rare_v2.webp",
+    "source_file": "Hatsune_Miku_rare_20270101_015701_seed510734469.webp",
+    "size_bytes": 343172
+  },
+  {
+    "id": "extra_hatsune_miku_uncommon_v2",
+    "name": "Hatsune Miku",
+    "rarity": "UNCOMMON",
+    "price": 450,
+    "emoji": "🐑",
+    "description": "Bühnenzauber",
+    "image_file": "extra_hatsune_miku_uncommon_v2.webp",
+    "source_file": "Hatsune_Miku_uncommon_20270101_015546_seed1409269814.webp",
+    "size_bytes": 370528
+  },
+  {
+    "id": "extra_hatsune_miku_common_v2",
+    "name": "Hatsune Miku",
+    "rarity": "COMMON",
+    "price": 250,
+    "emoji": "🐑",
+    "description": "Erste Note",
+    "image_file": "extra_hatsune_miku_common_v2.webp",
+    "source_file": "Hatsune_Miku_common_20270101_015425_seed1341916562.webp",
+    "size_bytes": 345106
   }
 ]

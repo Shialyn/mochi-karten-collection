@@ -13067,5 +13067,89 @@
     "source_file": "Hatsune_Miku_common_20270101_012950_seed944673393.webp",
     "pack": "anime_anfall",
     "size_bytes": 488812
+  },
+  {
+    "id": "extra_kasane_teto_common_v2",
+    "name": "Kasane Teto",
+    "rarity": "COMMON",
+    "price": 250,
+    "emoji": "🐑",
+    "description": "Kein Witz",
+    "image_file": "extra_kasane_teto_common_v2.webp",
+    "source_file": "Kasane_Teto_common_20270101_020416_seed1921550349.webp",
+    "pack": "anime_anfall",
+    "size_bytes": 330232
+  },
+  {
+    "id": "extra_kasane_teto_uncommon_v2",
+    "name": "Kasane Teto",
+    "rarity": "UNCOMMON",
+    "price": 450,
+    "emoji": "🐑",
+    "description": "Falscher Ton?",
+    "image_file": "extra_kasane_teto_uncommon_v2.webp",
+    "source_file": "Kasane_Teto_uncommon_20270101_020546_seed1567960979.webp",
+    "pack": "anime_anfall",
+    "size_bytes": 353984
+  },
+  {
+    "id": "extra_kasane_teto_rare_v2",
+    "name": "Kasane Teto",
+    "rarity": "RARE",
+    "price": 850,
+    "emoji": "🐑",
+    "description": "Hauptact",
+    "image_file": "extra_kasane_teto_rare_v2.webp",
+    "source_file": "Kasane_Teto_rare_20270101_020709_seed1244076001.webp",
+    "pack": "anime_anfall",
+    "size_bytes": 338118
+  },
+  {
+    "id": "extra_kasane_teto_super_rare_v2",
+    "name": "Kasane Teto",
+    "rarity": "SUPER RARE",
+    "price": 1500,
+    "emoji": "🐑",
+    "description": "Heißer Auftritt",
+    "image_file": "extra_kasane_teto_super_rare_v2.webp",
+    "source_file": "Kasane_Teto_super_rare_20270101_020848_seed892323135.webp",
+    "pack": "anime_anfall",
+    "size_bytes": 347938
+  },
+  {
+    "id": "extra_kasane_teto_ultra_rare_v2",
+    "name": "Kasane Teto",
+    "rarity": "ULTRA RARE",
+    "price": 2500,
+    "emoji": "🐑",
+    "description": "Übersteuert",
+    "image_file": "extra_kasane_teto_ultra_rare_v2.webp",
+    "source_file": "Kasane_Teto_ultra_rare_20270101_021015_seed2019129562.webp",
+    "pack": "anime_anfall",
+    "size_bytes": 370942
+  },
+  {
+    "id": "art_kasane_teto_v2",
+    "name": "Kasane Teto",
+    "rarity": "ART RARE",
+    "price": 10000,
+    "emoji": "🐑",
+    "description": "",
+    "image_file": "art_kasane_teto_v2.webp",
+    "source_file": "Kasane_Teto_art_rare_20270101_021139_seed436460063.webp",
+    "pack": "anime_anfall",
+    "size_bytes": 291274
+  },
+  {
+    "id": "wix_kasane_teto_v2",
+    "name": "Kasane Teto",
+    "rarity": "WIX RARE",
+    "price": 10000,
+    "emoji": "🐑",
+    "description": "Diva der Nacht",
+    "image_file": "wix_kasane_teto_v2.webp",
+    "source_file": "Kasane_Teto_wix_rare_20270101_021306_seed1675491034.webp",
+    "pack": "anime_anfall",
+    "size_bytes": 312306
   }
 ]

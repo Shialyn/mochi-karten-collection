@@ -12871,5 +12871,201 @@
     "source_file": "Hanako_Girl_common_20261231_113730_seed1760404580.webp",
     "pack": "monster_mythen",
     "size_bytes": 363720
+  },
+  {
+    "id": "wix_kasane_teto_v1",
+    "name": "Kasane Teto",
+    "rarity": "WIX RARE",
+    "price": 10000,
+    "emoji": "🐑",
+    "description": "Diva der Nacht",
+    "image_file": "wix_kasane_teto_v1.webp",
+    "source_file": "kasane_teto_10808413.png",
+    "pack": "anime_anfall",
+    "size_bytes": 432940,
+    "prev_source_files": [
+      "Kasane_Teto_wix_rare_20270101_013451_seed446103875.webp"
+    ]
+  },
+  {
+    "id": "art_kasane_teto_v1",
+    "name": "Kasane Teto",
+    "rarity": "ART RARE",
+    "price": 10000,
+    "emoji": "🐑",
+    "description": "",
+    "image_file": "art_kasane_teto_v1.webp",
+    "source_file": "kasane_teto_11066468.png",
+    "pack": "anime_anfall",
+    "size_bytes": 570226,
+    "prev_source_files": [
+      "Kasane_Teto_art_rare_20270101_013431_seed1458439919.webp"
+    ]
+  },
+  {
+    "id": "extra_kasane_teto_ultra_rare_v1",
+    "name": "Kasane Teto",
+    "rarity": "ULTRA RARE",
+    "price": 2500,
+    "emoji": "🐑",
+    "description": "Übersteuert",
+    "image_file": "extra_kasane_teto_ultra_rare_v1.webp",
+    "source_file": "Kasane_Teto_ultra_rare_20270101_013410_seed1027003355.webp",
+    "pack": "anime_anfall",
+    "size_bytes": 431454
+  },
+  {
+    "id": "extra_kasane_teto_super_rare_v1",
+    "name": "Kasane Teto",
+    "rarity": "SUPER RARE",
+    "price": 1500,
+    "emoji": "🐑",
+    "description": "Heißer Auftritt",
+    "image_file": "extra_kasane_teto_super_rare_v1.webp",
+    "source_file": "kasane_teto_8273549.png",
+    "pack": "anime_anfall",
+    "size_bytes": 393012,
+    "prev_source_files": [
+      "Kasane_Teto_super_rare_20270101_013344_seed769502533.webp"
+    ]
+  },
+  {
+    "id": "extra_kasane_teto_rare_v1",
+    "name": "Kasane Teto",
+    "rarity": "RARE",
+    "price": 850,
+    "emoji": "🐑",
+    "description": "Hauptact",
+    "image_file": "extra_kasane_teto_rare_v1.webp",
+    "source_file": "kasane_teto_9183553.png",
+    "pack": "anime_anfall",
+    "size_bytes": 417236,
+    "prev_source_files": [
+      "Kasane_Teto_rare_20270101_013323_seed882539760.webp"
+    ]
+  },
+  {
+    "id": "extra_kasane_teto_uncommon_v1",
+    "name": "Kasane Teto",
+    "rarity": "UNCOMMON",
+    "price": 450,
+    "emoji": "🐑",
+    "description": "Falscher Ton?",
+    "image_file": "extra_kasane_teto_uncommon_v1.webp",
+    "source_file": "kasane_teto_10332996.png",
+    "pack": "anime_anfall",
+    "size_bytes": 378976,
+    "prev_source_files": [
+      "Kasane_Teto_uncommon_20270101_013302_seed289747272.webp"
+    ]
+  },
+  {
+    "id": "extra_kasane_teto_common_v1",
+    "name": "Kasane Teto",
+    "rarity": "COMMON",
+    "price": 250,
+    "emoji": "🐑",
+    "description": "Kein Witz",
+    "image_file": "extra_kasane_teto_common_v1.webp",
+    "source_file": "kasane_teto_10016867.png",
+    "pack": "anime_anfall",
+    "size_bytes": 941900,
+    "prev_source_files": [
+      "Kasane_Teto_common_20270101_013242_seed691305164.webp"
+    ]
+  },
+  {
+    "id": "wix_hatsune_miku_v1",
+    "name": "Hatsune Miku",
+    "rarity": "WIX RARE",
+    "price": 10000,
+    "emoji": "🐑",
+    "description": "Letzter Akkord",
+    "image_file": "wix_hatsune_miku_v1.webp",
+    "source_file": "hatsune_miku_10144825.png",
+    "pack": "anime_anfall",
+    "size_bytes": 474080,
+    "prev_source_files": [
+      "Hatsune_Miku_wix_rare_20270101_013222_seed320473918.webp"
+    ]
+  },
+  {
+    "id": "art_hatsune_miku_v1",
+    "name": "Hatsune Miku",
+    "rarity": "ART RARE",
+    "price": 10000,
+    "emoji": "🐑",
+    "description": "",
+    "image_file": "art_hatsune_miku_v1.webp",
+    "source_file": "Hatsune_Miku_art_rare_20270101_013201_seed2096344020.webp",
+    "pack": "anime_anfall",
+    "size_bytes": 505430
+  },
+  {
+    "id": "extra_hatsune_miku_ultra_rare_v1",
+    "name": "Hatsune Miku",
+    "rarity": "ULTRA RARE",
+    "price": 2500,
+    "emoji": "🐑",
+    "description": "Volle Lautstärke",
+    "image_file": "extra_hatsune_miku_ultra_rare_v1.webp",
+    "source_file": "Hatsune_Miku_ultra_rare_20270101_013141_seed1627109674.webp",
+    "pack": "anime_anfall",
+    "size_bytes": 459008
+  },
+  {
+    "id": "extra_hatsune_miku_super_rare_v1",
+    "name": "Hatsune Miku",
+    "rarity": "SUPER RARE",
+    "price": 1500,
+    "emoji": "🐑",
+    "description": "Backstage",
+    "image_file": "extra_hatsune_miku_super_rare_v1.webp",
+    "source_file": "hatsune_miku_9620237.png",
+    "pack": "anime_anfall",
+    "size_bytes": 646820,
+    "prev_source_files": [
+      "Hatsune_Miku_super_rare_20270101_013120_seed1911249975.webp",
+      "hatsune_miku_6843920.png"
+    ]
+  },
+  {
+    "id": "extra_hatsune_miku_rare_v1",
+    "name": "Hatsune Miku",
+    "rarity": "RARE",
+    "price": 850,
+    "emoji": "🐑",
+    "description": "Zugabe",
+    "image_file": "extra_hatsune_miku_rare_v1.webp",
+    "source_file": "hatsune_miku_8063674.png",
+    "pack": "anime_anfall",
+    "size_bytes": 392620,
+    "prev_source_files": [
+      "Hatsune_Miku_rare_20270101_013059_seed1236587566.webp"
+    ]
+  },
+  {
+    "id": "extra_hatsune_miku_uncommon_v1",
+    "name": "Hatsune Miku",
+    "rarity": "UNCOMMON",
+    "price": 450,
+    "emoji": "🐑",
+    "description": "Bühnenzauber",
+    "image_file": "extra_hatsune_miku_uncommon_v1.webp",
+    "source_file": "Hatsune_Miku_uncommon_20270101_013039_seed1119389471.webp",
+    "pack": "anime_anfall",
+    "size_bytes": 519840
+  },
+  {
+    "id": "extra_hatsune_miku_common_v1",
+    "name": "Hatsune Miku",
+    "rarity": "COMMON",
+    "price": 250,
+    "emoji": "🐑",
+    "description": "Erste Note",
+    "image_file": "extra_hatsune_miku_common_v1.webp",
+    "source_file": "Hatsune_Miku_common_20270101_012950_seed944673393.webp",
+    "pack": "anime_anfall",
+    "size_bytes": 488812
   }
 ]

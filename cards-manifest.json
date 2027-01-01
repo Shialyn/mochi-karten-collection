@@ -3765,9 +3765,12 @@
     "emoji": "🐑",
     "description": "Mondtraum",
     "image_file": "extra_lucy_super_rare_v2.webp",
-    "source_file": "Lucy_super_rare_20261222_201229_seed1519789664.webp",
+    "source_file": "lucy_cyberpunk_5729180.png",
     "pack": "anime_anfall",
-    "size_bytes": 574790
+    "size_bytes": 492246,
+    "prev_source_files": [
+      "Lucy_super_rare_20261222_201229_seed1519789664.webp"
+    ]
   },
   {
     "id": "extra_lucy_rare_v1",

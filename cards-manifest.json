@@ -2991,9 +2991,12 @@
     "emoji": "🐑",
     "description": "Nach dem Gefecht",
     "image_file": "extra_mikasa_ackerman_ultra_rare_v1.webp",
-    "source_file": "Mikasa_Ackerman_ultra_rare_20261115_173409_seed521795025.webp",
+    "source_file": "mikasa_ackerman_4908099.png",
     "pack": "anime_anfall",
-    "size_bytes": 503742
+    "size_bytes": 400138,
+    "prev_source_files": [
+      "Mikasa_Ackerman_ultra_rare_20261115_173409_seed521795025.webp"
+    ]
   },
   {
     "id": "extra_mikasa_ackerman_super_rare_v1",

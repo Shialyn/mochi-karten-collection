@@ -9962,9 +9962,12 @@
     "emoji": "🐑",
     "description": "Feuerblüte",
     "image_file": "art_princess_hibana_v1.webp",
-    "source_file": "Princess_Hibana_art_rare_20261229_153633_seed449531389.webp",
+    "source_file": "hibana_en_en_no_shouboutai_3933798.png",
     "pack": "anime_anfall",
-    "size_bytes": 415984
+    "size_bytes": 605538,
+    "prev_source_files": [
+      "Princess_Hibana_art_rare_20261229_153633_seed449531389.webp"
+    ]
   },
   {
     "id": "extra_princess_hibana_ultra_rare_v1",

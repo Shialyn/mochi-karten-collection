@@ -2616,9 +2616,12 @@
     "emoji": "🐑",
     "description": "",
     "image_file": "art_lucy_heartfilia_v1.webp",
-    "source_file": "karte_art_rare_20261115_181709_seed154556235.webp",
+    "source_file": "lucy_heartfilia_6393061.png",
     "pack": "anime_anfall",
-    "size_bytes": 606114
+    "size_bytes": 372802,
+    "prev_source_files": [
+      "karte_art_rare_20261115_181709_seed154556235.webp"
+    ]
   },
   {
     "id": "extra_lucy_heartfilia_ultra_rare_v1",
@@ -2628,9 +2631,12 @@
     "emoji": "🐑",
     "description": "Astral-Bund",
     "image_file": "extra_lucy_heartfilia_ultra_rare_v1.webp",
-    "source_file": "Lucy_Heartfilia_ultra_rare_20261115_181536_seed497913723.webp",
+    "source_file": "lucy_heartfilia_9603549.png",
     "pack": "anime_anfall",
-    "size_bytes": 561382
+    "size_bytes": 573722,
+    "prev_source_files": [
+      "Lucy_Heartfilia_ultra_rare_20261115_181536_seed497913723.webp"
+    ]
   },
   {
     "id": "extra_lucy_heartfilia_super_rare_v1",

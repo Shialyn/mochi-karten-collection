@@ -2602,7 +2602,7 @@
     "rarity": "WIX RARE",
     "price": 10000,
     "emoji": "🐑",
-    "description": "",
+    "description": "Guild Girl Bathwater",
     "image_file": "wix_lucy_heartfilia_v1.webp",
     "source_file": "karte_wix_rare_20261115_181847_seed644530146.webp",
     "pack": "anime_anfall",
@@ -2614,7 +2614,7 @@
     "rarity": "ART RARE",
     "price": 10000,
     "emoji": "🐑",
-    "description": "",
+    "description": "Dicke Stange",
     "image_file": "art_lucy_heartfilia_v1.webp",
     "source_file": "lucy_heartfilia_6393061.png",
     "pack": "anime_anfall",
@@ -2629,11 +2629,11 @@
     "rarity": "ULTRA RARE",
     "price": 2500,
     "emoji": "🐑",
-    "description": "Astral-Bund",
+    "description": "Astral-Bund Gemini",
     "image_file": "extra_lucy_heartfilia_ultra_rare_v1.webp",
     "source_file": "lucy_heartfilia_9603549.png",
     "pack": "anime_anfall",
-    "size_bytes": 573722,
+    "size_bytes": 575312,
     "prev_source_files": [
       "Lucy_Heartfilia_ultra_rare_20261115_181536_seed497913723.webp"
     ]
@@ -9919,11 +9919,12 @@
     "emoji": "🐑",
     "description": "Lust auf Tee?",
     "image_file": "extra_echidna_super_rare_v2.webp",
-    "source_file": "echidna_re_zero_4156217.png",
+    "source_file": "echidna_re_zero_4322376.png",
     "pack": "anime_anfall",
-    "size_bytes": 470546,
+    "size_bytes": 396502,
     "prev_source_files": [
-      "Echidna_super_rare_20261229_133610_seed1204714913.webp"
+      "Echidna_super_rare_20261229_133610_seed1204714913.webp",
+      "echidna_re_zero_4156217.png"
     ]
   },
   {

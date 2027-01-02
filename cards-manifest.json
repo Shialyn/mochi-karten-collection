@@ -4864,11 +4864,12 @@
     "emoji": "🐑",
     "description": "Heiße Quelle",
     "image_file": "extra_mitsuri_kanroji_ultra_rare_v1.webp",
-    "source_file": "kanroji_mitsuri_6170299.png",
+    "source_file": "kanroji_mitsuri_bikini_4653997.png",
     "pack": "anime_anfall",
-    "size_bytes": 484882,
+    "size_bytes": 421736,
     "prev_source_files": [
-      "Mitsuri_Kanroji_ultra_rare_20261224_215455_seed865444527.webp"
+      "Mitsuri_Kanroji_ultra_rare_20261224_215455_seed865444527.webp",
+      "kanroji_mitsuri_6170299.png"
     ]
   },
   {

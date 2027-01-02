@@ -5641,9 +5641,12 @@
     "emoji": "🐑",
     "description": "Hingegeben",
     "image_file": "extra_hinata_hyuga_ultra_rare_v1.webp",
-    "source_file": "Hinata_Hyuga_ultra_rare_20261225_204705_seed509236801.webp",
+    "source_file": "hyuuga_hinata_bikini_9730655.png",
     "pack": "anime_anfall",
-    "size_bytes": 387674
+    "size_bytes": 489992,
+    "prev_source_files": [
+      "Hinata_Hyuga_ultra_rare_20261225_204705_seed509236801.webp"
+    ]
   },
   {
     "id": "extra_hinata_hyuga_super_rare_v1",
@@ -9962,11 +9965,12 @@
     "emoji": "🐑",
     "description": "Feuerblüte",
     "image_file": "art_princess_hibana_v1.webp",
-    "source_file": "hibana_en_en_no_shouboutai_3933798.png",
+    "source_file": "hibana_en_en_no_shouboutai_6064683.png",
     "pack": "anime_anfall",
-    "size_bytes": 605538,
+    "size_bytes": 497674,
     "prev_source_files": [
-      "Princess_Hibana_art_rare_20261229_153633_seed449531389.webp"
+      "Princess_Hibana_art_rare_20261229_153633_seed449531389.webp",
+      "hibana_en_en_no_shouboutai_3933798.png"
     ]
   },
   {
